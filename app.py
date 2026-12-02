@@ -73,7 +73,7 @@ def load_artifact(path: str) -> dict:
 def build_model_input(
     city: str,
     neighborhood: str,
-    reference_month: str,
+    estimate_month: str,
     area_m2: Real,
     features: list[str] | None = None,
 ) -> pd.DataFrame:
@@ -89,9 +89,9 @@ def build_model_input(
         raise ValueError("Selecione uma cidade e um bairro disponíveis.")
 
     try:
-        month_date = pd.to_datetime(reference_month, format="%Y-%m", errors="raise")
+        month_date = pd.to_datetime(estimate_month, format="%Y-%m", errors="raise")
     except (TypeError, ValueError) as exc:
-        raise ValueError("Selecione um mês de referência disponível.") from exc
+        raise ValueError("Não foi possível determinar o mês da estimativa.") from exc
 
     month_number = int(month_date.month)
     values = {
@@ -132,13 +132,13 @@ def historical_records_before(
     data: pd.DataFrame,
     city: str,
     neighborhood: str,
-    reference_month: str,
+    last_complete_month: str,
 ) -> pd.DataFrame:
-    """Retorna somente observações da combinação anteriores ao mês de referência."""
+    """Retorna observações da combinação até o último mês completo informado."""
     try:
-        reference_period = pd.Period(reference_month, freq="M")
+        cutoff_period = pd.Period(last_complete_month, freq="M")
     except (TypeError, ValueError) as exc:
-        raise ValueError("O mês de referência precisa estar no formato AAAA-MM.") from exc
+        raise ValueError("O último mês completo precisa estar no formato AAAA-MM.") from exc
 
     row_periods = pd.to_datetime(
         data["mes"].astype("string").str.slice(0, 7),
@@ -148,7 +148,7 @@ def historical_records_before(
     mask = (
         data["cidade"].astype(str).eq(city)
         & data["bairro"].astype(str).eq(neighborhood)
-        & row_periods.lt(reference_period)
+        & row_periods.le(cutoff_period)
     )
     history = data.loc[mask].copy()
     history["mediana_m2"] = pd.to_numeric(history["mediana_m2"], errors="coerce")
@@ -221,19 +221,6 @@ def find_last_complete_month(
     return None
 
 
-def divergence_percent(model_value: float, historical_value: float | None) -> float | None:
-    """Calcula a divergência percentual com valores não arredondados."""
-    if historical_value is None or not math.isfinite(float(historical_value)) or historical_value == 0:
-        return None
-    return abs(float(model_value) - float(historical_value)) / abs(float(historical_value)) * 100
-
-
-def has_significant_divergence(model_value: float, historical_value: float | None) -> bool:
-    """A divergência é significativa somente quando supera 25%."""
-    difference = divergence_percent(model_value, historical_value)
-    return difference is not None and difference > 25
-
-
 def create_history_figure(
     history_records: pd.DataFrame,
     reference_month: str,
@@ -241,8 +228,15 @@ def create_history_figure(
     neighborhood: str,
     max_points: int = 12,
 ):
-    """Cria gráfico que diferencia registros históricos da estimativa do modelo."""
-    chart_history = history_records.tail(max_points)
+    """Mostra medianas, média móvel histórica e estimativa do mês seguinte."""
+    chart_history = history_records.copy()
+    if not chart_history.empty:
+        chart_history["mediana_m2"] = chart_history["mediana_m2"].astype(float)
+        chart_history["media_movel_3m"] = chart_history["mediana_m2"].rolling(
+            window=3, min_periods=3
+        ).mean()
+        chart_history = chart_history.tail(max_points)
+
     figure, axis = plt.subplots(figsize=(8.5, 3.8))
     if not chart_history.empty:
         history_dates = pd.to_datetime(chart_history["mes"].astype(str) + "-01")
@@ -254,7 +248,17 @@ def create_history_figure(
             marker="o",
             linewidth=2,
             markersize=5,
-            label="Histórico observado",
+            label="Mediana mensal observada",
+        )
+        axis.plot(
+            history_dates,
+            chart_history["media_movel_3m"],
+            color="#2e8b57",
+            linestyle="--",
+            linewidth=2,
+            marker=".",
+            markersize=6,
+            label="Média móvel (3 meses)",
         )
         axis.scatter(
             history_dates.iloc[-1],
@@ -286,6 +290,7 @@ def create_history_figure(
     axis.set_title(f"Histórico e estimativa — {neighborhood}")
     axis.set_xlabel("Mês")
     axis.set_ylabel("Valor por m² (R$)")
+    axis.set_ylim(bottom=0)
     axis.grid(axis="y", alpha=0.25)
     axis.legend(frameon=False, loc="best")
     figure.tight_layout()
@@ -308,18 +313,6 @@ def format_brl(value: Real | Decimal) -> str:
     return f"R$ {rounded:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".")
 
 
-def known_categories(artifact: dict, feature_index: int) -> set[str]:
-    """Retorna categorias aprendidas pelo OneHotEncoder para cidade ou bairro."""
-    try:
-        categorical_pipeline = artifact["modelo"].named_steps["preprocessamento"].named_transformers_[
-            "categoricas"
-        ]
-        encoder = categorical_pipeline.named_steps["onehot"]
-        return {str(value) for value in encoder.categories_[feature_index]}
-    except (AttributeError, KeyError, IndexError, TypeError):
-        return set()
-
-
 st.set_page_config(page_title="Estimador de Aluguel", page_icon="🏠", layout="centered")
 st.markdown(
     """
@@ -333,8 +326,9 @@ st.markdown(
 )
 st.title("Estimador de Aluguel")
 st.markdown(
-    '<p class="intro">Consulte uma estimativa de aluguel por metro quadrado a partir de dados '
-    "agregados de cidades e bairros brasileiros.</p>",
+    '<p class="intro">Consulte uma estimativa de aluguel por metro quadrado para cidades e bairros '
+    "brasileiros. Informe a localização e a área do imóvel para obter uma estimativa mensal baseada "
+    "em dados históricos de mercado. O resultado não representa uma avaliação individual do imóvel.</p>",
     unsafe_allow_html=True,
 )
 
@@ -348,26 +342,17 @@ except Exception as exc:
     st.error(f"Não foi possível preparar o estimador: {exc}")
     st.stop()
 
-period_start = str(artifact["periodo_teste"]["inicio"])
-period_end = str(artifact["periodo_teste"]["fim"])
-last_complete_month = find_last_complete_month(data, period_end)
+last_complete_month = find_last_complete_month(data, str(data["mes"].astype(str).max()))
+if last_complete_month is None:
+    st.error("Não foi possível identificar um mês completo na base; a estimativa não pode ser calculada.")
+    st.stop()
+estimate_month = (pd.Period(last_complete_month, freq="M") + 1).strftime("%Y-%m")
 city_options = sorted(data["cidade"].dropna().astype(str).unique())
 if not city_options:
     st.error("A base não contém cidades disponíveis para consulta.")
     st.stop()
 
 st.subheader("Dados para a estimativa")
-st.caption(
-    f"O modelo foi ajustado até {artifact['periodo_treinamento']['fim']} e sua avaliação temporal "
-    f"abrange {period_start} a {period_end}. A consulta fica restrita aos meses desse intervalo "
-    "que possuem registros para a cidade e o bairro selecionados. "
-    + (
-        f"O último mês com cobertura considerada completa é {last_complete_month}; ele será usado "
-        "como padrão quando houver dados para o bairro."
-        if last_complete_month
-        else "Não foi possível identificar automaticamente um mês completo na base."
-    )
-)
 
 selected_city = st.selectbox(
     "Cidade",
@@ -376,42 +361,47 @@ selected_city = st.selectbox(
     help="As cidades são obtidas diretamente da base processada.",
 )
 
-available_city_data = data.loc[data["cidade"].astype(str).eq(selected_city)].copy()
-available_city_data = available_city_data.loc[
-    available_city_data["mes"].astype(str).between(period_start, period_end)
-]
-neighborhood_options = sorted(available_city_data["bairro"].dropna().astype(str).unique())
+city_history = data.loc[
+    data["cidade"].astype(str).eq(selected_city)
+    & data["mes"].astype(str).le(last_complete_month)
+].copy()
+latest_month_neighborhoods = set(
+    city_history.loc[city_history["mes"].astype(str).eq(last_complete_month), "bairro"]
+    .dropna().astype(str)
+)
+latest_by_neighborhood = city_history.groupby("bairro")["mes"].max().astype(str).to_dict()
+neighborhood_options = sorted(
+    city_history["bairro"].dropna().astype(str).unique(),
+    key=lambda neighborhood: (
+        neighborhood not in latest_month_neighborhoods,
+        -int(latest_by_neighborhood[neighborhood].replace("-", "")),
+        neighborhood.casefold(),
+    ),
+)
 
 if not neighborhood_options:
-    st.warning("Não há bairros dessa cidade com observações no período avaliado pelo modelo.")
+    st.warning("Não há bairros dessa cidade com histórico utilizável até o último mês completo.")
     st.stop()
 
 selected_neighborhood = st.selectbox(
     "Bairro",
     options=neighborhood_options,
-    help="A lista mostra bairros da cidade selecionada com registros no período suportado.",
+    help="Bairros com registro no último mês completo aparecem primeiro; os demais têm histórico anterior.",
 )
 
-neighborhood_data = available_city_data.loc[
-    available_city_data["bairro"].astype(str).eq(selected_neighborhood)
-]
-month_options = sorted(neighborhood_data["mes"].dropna().astype(str).unique())
-if not month_options:
-    st.warning("Não há mês disponível para essa combinação de cidade e bairro.")
+neighborhood_history = historical_records_before(
+    city_history, selected_city, selected_neighborhood, last_complete_month
+)
+if neighborhood_history.empty:
+    st.warning("Não há histórico utilizável para essa combinação de cidade e bairro.")
     st.stop()
-
-complete_options = [
-    month for month in month_options
-    if last_complete_month is not None and month <= last_complete_month
-]
-default_month = complete_options[-1] if complete_options else month_options[-1]
-
-selected_month = st.selectbox(
-    "Mês de referência",
-    options=month_options,
-    index=month_options.index(default_month),
-    help="Use um mês observado na base e dentro do intervalo temporal avaliado.",
-)
+if selected_neighborhood not in latest_month_neighborhoods:
+    last_neighborhood_month = str(neighborhood_history.iloc[-1]["mes"])
+    st.info(
+        f"Este bairro não tem registro em {format_month_pt(last_complete_month)}. "
+        f"A referência histórica mais recente é de {format_month_pt(last_neighborhood_month)}; "
+        "os dados deste bairro são mais antigos."
+    )
 area_m2 = st.number_input(
     "Área do imóvel (m²)",
     min_value=0.1,
@@ -421,11 +411,16 @@ area_m2 = st.number_input(
     help="A área só multiplica a estimativa por m²; ela não é uma variável do modelo.",
 )
 
-unknown_neighborhood = selected_neighborhood not in known_categories(artifact, 1)
+training_end = str(artifact["periodo_treinamento"]["fim"])
+training_data = data.loc[data["mes"].astype(str).le(training_end)]
+known_city_neighborhoods = set(
+    zip(training_data["cidade"].astype(str), training_data["bairro"].astype(str))
+)
+unknown_neighborhood = (selected_city, selected_neighborhood) not in known_city_neighborhoods
 if unknown_neighborhood:
     st.warning(
-        "Este bairro aparece na base de consulta, mas não foi visto durante o treinamento. "
-        "O pipeline consegue processá-lo, porém não aprendeu um efeito específico para esse bairro."
+        "Esta combinação de cidade e bairro não apareceu no treinamento. "
+        "O pipeline consegue processá-la, porém não aprendeu esse padrão conjunto."
     )
 
 if st.button("Calcular estimativa", type="primary", use_container_width=True):
@@ -433,7 +428,7 @@ if st.button("Calcular estimativa", type="primary", use_container_width=True):
         model_input = build_model_input(
             selected_city,
             selected_neighborhood,
-            selected_month,
+            estimate_month,
             area_m2,
             artifact["features"],
         )
@@ -450,20 +445,12 @@ if st.button("Calcular estimativa", type="primary", use_container_width=True):
     except Exception as exc:
         st.error(f"Ocorreu um erro ao executar o pipeline salvo: {exc}")
     else:
-        history_records = historical_records_before(
-            data,
-            selected_city,
-            selected_neighborhood,
-            selected_month,
-        )
-        historical = history_records.iloc[-1] if not history_records.empty else None
-        historical_raw_rate = (
-            float(historical["mediana_m2"]) if historical is not None else None
-        )
+        history_records = neighborhood_history
+        historical = history_records.iloc[-1]
         city_mae = get_city_mae(artifact, selected_city)
 
         st.divider()
-        st.subheader("Estimativa do modelo de IA")
+        st.subheader(f"Estimativa para {format_month_pt(estimate_month)}")
         st.caption("Previsão produzida pelo Random Forest salvo no projeto.")
         with st.container(border=True):
             col_monthly, col_per_m2, col_mae = st.columns([1.2, 1, 1])
@@ -473,7 +460,7 @@ if st.button("Calcular estimativa", type="primary", use_container_width=True):
                 st.metric("Estimativa por m²", f"{format_brl(estimate_per_m2_display)}/m²")
             with col_mae:
                 mae_label = f"{format_brl(city_mae)}/m²" if city_mae is not None else "Indisponível"
-                st.metric("MAE observado na cidade", mae_label)
+                st.metric("MAE absoluto médio na avaliação (cidade)", mae_label)
         st.caption(
             "O MAE resume o erro médio absoluto observado para esta cidade no conjunto de teste. "
             "É uma referência de desempenho médio, não uma margem de erro garantida nem um intervalo de confiança."
@@ -484,52 +471,40 @@ if st.button("Calcular estimativa", type="primary", use_container_width=True):
         result_details[1].write(f"**Bairro**\n\n{selected_neighborhood}")
         area_label = f"{float(area_m2):,.2f} m²".replace(",", "_").replace(".", ",").replace("_", ".")
         result_details[2].write(f"**Área informada**\n\n{area_label}")
-        st.write(f"**Período de referência:** {selected_month}")
+        st.write(f"**Período da estimativa:** {format_month_pt(estimate_month)}")
         st.caption(
             "O aluguel mensal ilustrativo é uma multiplicação matemática da estimativa por m² "
             "pela área informada; não é uma avaliação individual do imóvel."
         )
 
-        if has_significant_divergence(estimate_per_m2, historical_raw_rate):
-            st.warning(
-                "O modelo e o último valor histórico apresentam uma divergência significativa. "
-                "Isso pode estar relacionado a oscilações dos dados, poucas observações ou características do bairro."
-            )
-
         st.subheader("Referência histórica")
-        if historical is None:
-            st.info(
-                "Não há registro histórico anterior ao mês de referência para esta combinação "
-                "de cidade e bairro."
-            )
-        else:
-            historical_month = str(historical["mes"])[:7]
-            historical_rate, historical_total = calculate_display_estimates(
-                float(historical["mediana_m2"]), area_m2
-            )
-            with st.container(border=True):
-                historic_rate_col, historic_total_col = st.columns(2)
-                with historic_rate_col:
-                    st.metric("Último valor observado por m²", f"{format_brl(historical_rate)}/m²")
-                with historic_total_col:
-                    st.metric("Valor para a área informada", format_brl(historical_total))
-                st.write(f"**Mês e ano da observação:** {format_month_pt(historical_month)}")
-            st.caption(
-                "Esta referência é o último valor histórico disponível antes do mês selecionado. "
-                "Serve apenas para comparação e não é uma previsão produzida pelo Random Forest."
-            )
+        historical_month = str(historical["mes"])[:7]
+        historical_rate, historical_total = calculate_display_estimates(
+            float(historical["mediana_m2"]), area_m2
+        )
+        with st.container(border=True):
+            historic_rate_col, historic_total_col = st.columns(2)
+            with historic_rate_col:
+                st.metric("Último valor observado por m²", f"{format_brl(historical_rate)}/m²")
+            with historic_total_col:
+                st.metric("Valor para a área informada", format_brl(historical_total))
+            st.write(f"**Mês e ano da observação:** {format_month_pt(historical_month)}")
+        st.caption(
+            "Esta referência é o último valor histórico disponível até o último mês completo. "
+            "Serve apenas para comparação e não é uma previsão produzida pelo Random Forest."
+        )
 
         figure = create_history_figure(
             history_records,
-            selected_month,
+            estimate_month,
             estimate_per_m2,
             selected_neighborhood,
         )
         st.pyplot(figure)
         plt.close(figure)
         st.caption(
-            "O gráfico mostra até os 12 registros históricos mais recentes anteriores ao mês selecionado. "
-            "A estrela representa a estimativa do Random Forest para esse mês, não um valor observado."
+            "O gráfico mostra até os 12 registros históricos mais recentes até o último mês completo. "
+            "A estrela representa a estimativa do Random Forest para o mês seguinte, não um valor observado."
         )
 
 st.divider()
