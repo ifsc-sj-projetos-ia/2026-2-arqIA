@@ -82,8 +82,8 @@ As métricas e tabelas acima pertencem exclusivamente à avaliação experimenta
 Requisitos: Git e Python 3.12. No Linux:
 
 ```bash
-git clone https://github.com/ifsc-sj-projetos-ia/2026-2-arqIA.git
-cd 2026-2-arqIA
+git clone https://github.com/ifsc-sj-projetos-ia/2026-2-estima-aluguel.git
+cd 2026-2-estima-aluguel
 
 python3 -m venv .venv
 source .venv/bin/activate
