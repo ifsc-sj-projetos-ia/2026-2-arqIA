@@ -1,5 +1,6 @@
 
 # Estimador de Aluguel no Brasil
+Haydée Murara e Isaac Kozuchovski
 
 ## 1. Sobre o projeto
 
