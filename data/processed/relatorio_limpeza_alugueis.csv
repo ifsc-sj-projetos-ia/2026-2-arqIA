@@ -1,0 +1,14 @@
+arquivo(s),cidade,registros_originais_aluguel,valores_ausentes_mediana_m2,valores_invalidos_mediana_m2,outliers_iqr_removidos,percentis_incoerentes_removidos,q1_mediana_m2,q3_mediana_m2,limite_inferior_iqr_m2,limite_superior_iqr_m2,duplicatas_exatas_removidas,registros_restantes,bairros_restantes,meses_restantes
+guru-dados-belem-pa.csv,belem-pa,341,76,0,1,0,30.0,58.0,-12.0,100.0,0,264,27,16
+guru-dados-belo-horizonte-mg.csv,belo-horizonte-mg,1453,247,0,65,0,23.0,53.0,-22.0,98.0,0,1141,116,16
+guru-dados-campo-grande-ms.csv,campo-grande-ms,527,167,12,9,0,23.0,54.0,-23.5,100.5,0,339,57,16
+guru-dados-cuiaba-mt.csv,cuiaba-mt,1052,108,0,9,0,34.0,59.0,-3.5,96.5,0,935,92,16
+guru-dados-curitiba-pr.csv,curitiba-pr,941,50,0,32,0,30.0,56.0,-9.0,95.0,0,859,66,16
+guru-dados-florianopolis-sc.csv,florianopolis-sc,719,55,0,24,0,38.0,67.0,-5.5,110.5,0,640,54,16
+guru-dados-fortaleza-ce.csv,fortaleza-ce,515,70,0,35,0,20.0,45.0,-17.5,82.5,0,410,47,16
+guru-dados-goiania-go.csv,goiania-go,1216,109,20,41,0,20.0,48.0,-22.0,90.0,0,1046,153,16
+guru-dados-joao-pessoa-pb.csv,joao-pessoa-pb,415,84,0,2,0,31.0,62.0,-15.5,108.5,0,329,37,16
+guru-dados-porto-alegre-rs.csv,porto-alegre-rs,965,56,0,43,0,30.0,57.0,-10.5,97.5,0,866,83,15
+guru-dados-recife-pe.csv,recife-pe,758,39,0,11,0,25.0,74.0,-48.5,147.5,0,708,57,16
+guru-dados-salvador-ba.csv,salvador-ba,1359,98,0,93,0,29.0,64.0,-23.5,116.5,0,1168,108,16
+guru-dados-sao-paulo-sp.csv,sao-paulo-sp,11660,1926,0,623,0,27.0,51.0,-9.0,87.0,0,9111,882,15

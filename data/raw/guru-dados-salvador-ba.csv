@@ -1,0 +1,3891 @@
+# Guru dos Imóveis – dados abertos (CC-BY 4.0) · Salvador/BA · https://gurudosimoveis.com.br/dados
+mes,bairro,transacao,mediana_m2,p25_m2,p75_m2,anuncios_ativos_media_dia,novos_anuncios,dias_no_mercado_medio
+2025-09,Acupe de Brotas,aluguel,,,,3,0,809
+2025-09,Acupe de Brotas,venda,5084,3999,7357,19,0,554
+2025-09,Águas Claras,venda,1600,1600,1600,1,0,2017
+2025-09,ALPHAVILLE2,venda,5853,5829,6219,10,0,429
+2025-09,Alphaville I,aluguel,67,62,77,37,3,254
+2025-09,Alphaville I,venda,10798,9361,11935,213,20,230
+2025-09,Alphaville II,aluguel,43,43,44,7,1,276
+2025-09,Alphaville II,venda,7745,6644,8527,118,2,252
+2025-09,Alto das Pombas,venda,5569,5569,5569,2,0,513
+2025-09,Alto do Cabrito,venda,1633,1633,1633,1,0,1462
+2025-09,Alto do Coqueirinho,aluguel,,,,1,0,982
+2025-09,Alto do Coqueirinho,venda,2000,2000,2000,3,0,1053
+2025-09,Alto do Peru,venda,2320,2320,2320,3,0,42
+2025-09,Amaralina,aluguel,116,88,134,7,0,526
+2025-09,Amaralina,venda,11998,5535,13962,39,2,309
+2025-09,Aquarius,venda,10135,9286,10692,13,0,125
+2025-09,Areia Branca,venda,4851,3850,4895,11,0,540
+2025-09,Armação,aluguel,55,51,76,18,0,212
+2025-09,Armação,venda,9267,8001,12011,254,11,286
+2025-09,Arraial do Retiro,venda,2642,2642,2642,2,0,1003
+2025-09,Baixa de Quintas,aluguel,,,,1,0,1449
+2025-09,Baixa de Quintas,venda,1828,1828,1828,1,0,859
+2025-09,Barbalho,venda,4482,3653,5207,7,0,704
+2025-09,Barra,aluguel,159,114,200,252,0,1904
+2025-09,Barra,venda,15354,10680,18155,344,6,336
+2025-09,Barragem de Ipitanga,venda,280,280,280,2,0,743
+2025-09,Barreiras,aluguel,35,35,35,1,0,28
+2025-09,Barreiras,venda,2500,2500,2500,2,0,697
+2025-09,Barris,aluguel,239,239,239,2,0,263
+2025-09,Barris,venda,3406,3406,3406,4,0,1119
+2025-09,Barroquinha,venda,,,,1,0,1623
+2025-09,Boa Viagem,venda,2579,2579,2579,1,0,652
+2025-09,Boa Vista De Brotas,venda,4658,4658,5777,3,0,74
+2025-09,Boa Vista de São Caetano,venda,,,,1,0,784
+2025-09,Boa Vista do Lobato,venda,1765,1765,1765,1,0,482
+2025-09,Boca da Mata,venda,1595,1595,1595,2,0,1196
+2025-09,Boca da Mata de Valéria,venda,1800,1800,1800,1,0,1405
+2025-09,Boca do Rio,aluguel,42,34,47,8,0,279
+2025-09,Boca do Rio,venda,4148,3284,4796,10,0,1013
+2025-09,Bonfim,venda,3848,3510,4186,4,0,496
+2025-09,Brotas,aluguel,23,23,23,7,0,884
+2025-09,Brotas,venda,5215,3994,6878,94,5,346
+2025-09,Cabula,aluguel,57,55,62,4,0,107
+2025-09,Cabula,venda,5882,3750,7164,33,1,972
+2025-09,Cabula VI,aluguel,25,25,25,1,0,250
+2025-09,Cabula VI,venda,2339,2251,2622,7,1,435
+2025-09,caixa d´agua,aluguel,,,,1,0,1644
+2025-09,caixa d´agua,venda,,,,1,0,1609
+2025-09,Cajazeiras,venda,4484,3640,4535,6,0,1034
+2025-09,Cajazeiras VI,aluguel,15,15,15,1,0,36
+2025-09,Cajazeiras VIII,venda,4688,4688,4688,3,0,1428
+2025-09,Cajazeiras XI,venda,3750,3750,3750,3,0,1097
+2025-09,Calçada,venda,1525,1525,1525,1,0,1232
+2025-09,Caminho das Árvores,aluguel,72,55,97,75,1,330
+2025-09,Caminho das Árvores,venda,10104,7838,12306,431,10,348
+2025-09,Caminho de Areia,venda,3679,3526,3839,4,0,222
+2025-09,Campinas de Brotas,venda,6822,6235,8079,3,0,306
+2025-09,Campinas de Pirajá,aluguel,4,4,4,1,0,83
+2025-09,Campo Grande,aluguel,170,167,185,9,0,2642
+2025-09,Campo Grande,venda,5324,4118,6532,14,0,366
+2025-09,Canabrava,aluguel,36,36,36,1,0,60
+2025-09,Canabrava,venda,2880,2551,3301,10,0,363
+2025-09,Candeal,aluguel,29,28,31,4,2,153
+2025-09,Candeal,venda,7192,5887,7871,101,2,391
+2025-09,Canela,venda,5443,4338,9578,50,0,363
+2025-09,Capelinha,venda,1204,1204,1204,1,0,882
+2025-09,Cassange,venda,2538,2538,2538,2,0,414
+2025-09,Castelo Branco,venda,5825,5357,6250,9,0,763
+2025-09,Centro,aluguel,28,28,28,2,0,468
+2025-09,Centro,venda,2871,2383,3759,20,0,464
+2025-09,Centro Administrativo da Bahia,venda,,,,1,0,124
+2025-09,Centro Histórico,venda,3750,3750,3750,1,1,14
+2025-09,Chame-Chame,aluguel,56,31,67,3,0,846
+2025-09,Chame-Chame,venda,5577,5577,6962,10,0,492
+2025-09,Chapada do Rio Vermelho,venda,1633,1633,1633,3,0,1276
+2025-09,Cidade Jardim,venda,8487,7409,11026,46,1,259
+2025-09,Cidade Nova,venda,1254,1254,1254,2,0,765
+2025-09,Comércio,aluguel,28,23,33,4,0,724
+2025-09,Comércio,venda,13039,9157,17931,17,0,445
+2025-09,Corredor Da Vitória,venda,10444,7855,13033,2,0,98
+2025-09,Cosme de Farias,venda,4566,4476,4753,5,0,412
+2025-09,Costa Azul,aluguel,45,38,53,6,0,129
+2025-09,Costa Azul,venda,6997,4765,9613,112,1,426
+2025-09,Coutos,venda,1101,1101,1101,1,0,271
+2025-09,Curuzu,venda,,,,2,0,1369
+2025-09,Daniel Lisboa,aluguel,,,,1,0,204
+2025-09,Daniel Lisboa,venda,4920,4800,5648,7,0,1161
+2025-09,Dois de Julho,aluguel,51,51,51,2,0,1483
+2025-09,Dois de Julho,venda,12290,8971,13543,19,0,681
+2025-09,Dom Avelar,venda,5328,5214,5442,2,0,775
+2025-09,Doron,venda,2889,2889,2889,4,0,1053
+2025-09,Engenho Velho da Federação,venda,3542,3542,3542,5,0,907
+2025-09,Engenho Velho de Brotas,aluguel,21,21,21,1,0,973
+2025-09,Engenho Velho de Brotas,venda,2665,2526,3148,14,0,975
+2025-09,Fazenda Grande 2,venda,4404,4214,4593,3,0,1399
+2025-09,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,1054
+2025-09,Fazenda Grande I,venda,4022,4022,4022,4,0,1203
+2025-09,Fazenda Grande III,venda,,,,2,0,658
+2025-09,Fazenda Grande IV,venda,3804,3804,3804,1,0,85
+2025-09,Federação,aluguel,55,49,68,6,0,309
+2025-09,Federação,venda,8077,6512,8783,61,1,259
+2025-09,Garcia,venda,4480,4317,4728,8,1,651
+2025-09,Graça,aluguel,113,39,148,25,0,1225
+2025-09,Graça,venda,5992,4501,10211,153,1,366
+2025-09,Granjas Rurais Presidente Vargas,venda,3955,3790,4121,2,0,62
+2025-09,HORTO BELA VISTA,aluguel,28,28,28,1,0,236
+2025-09,HORTO BELA VISTA,venda,7724,7236,8567,56,0,452
+2025-09,Horto Florestal,aluguel,56,29,92,8,0,282
+2025-09,Horto Florestal,venda,12398,10617,14376,291,2,357
+2025-09,IAPI,aluguel,,,,1,0,3474
+2025-09,IAPI,venda,4871,3406,4885,7,0,795
+2025-09,Iguatemi,venda,7340,6843,7837,2,0,1371
+2025-09,Imbuí,aluguel,58,51,63,4,0,235
+2025-09,Imbuí,venda,7208,6302,8114,186,9,397
+2025-09,Ipitanga,venda,4724,4724,4724,1,1,14
+2025-09,Itaigara,aluguel,48,39,59,12,1,367
+2025-09,Itaigara,venda,8147,6071,10440,178,4,297
+2025-09,Itapuã,aluguel,90,47,95,10,0,74
+2025-09,Itapuã,venda,7305,5094,9849,169,2,384
+2025-09,Jaguaribe,aluguel,54,51,58,4,0,257
+2025-09,Jaguaribe,venda,11013,9892,12916,154,1,398
+2025-09,Jaguaripe I,venda,,,,2,0,1279
+2025-09,Jardim Apipema,aluguel,36,23,37,7,0,365
+2025-09,Jardim Apipema,venda,6575,5464,7791,68,0,419
+2025-09,Jardim Armacao,venda,9190,8407,13567,27,8,138
+2025-09,Jardim Cajazeiras,venda,5837,5347,6424,8,0,718
+2025-09,Jardim das Margaridas,aluguel,,,,1,0,735
+2025-09,Jardim das Margaridas,venda,4595,4169,5155,59,1,801
+2025-09,Jardim Nova Esperança,venda,3531,3335,3657,5,0,1211
+2025-09,Jardim Placaford,aluguel,26,26,26,1,0,70
+2025-09,Jardim Placaford,venda,4312,3572,5348,8,0,489
+2025-09,Jardim Tropical,venda,5638,5606,5669,3,0,279
+2025-09,Liberdade,aluguel,45,45,45,2,0,801
+2025-09,Liberdade,venda,2893,2520,2994,8,1,995
+2025-09,Lobato,aluguel,,,,1,0,1649
+2025-09,Lobato,venda,1129,1129,1129,2,0,525
+2025-09,Luís Anselmo,aluguel,85,85,85,1,0,74
+2025-09,Luís Anselmo,venda,7600,7429,8337,11,0,109
+2025-09,Luiz Anselmo,aluguel,49,46,53,3,0,84
+2025-09,Luiz Anselmo,venda,7448,5788,8831,17,0,494
+2025-09,Macaúbas,venda,2645,2459,2831,4,0,298
+2025-09,Marechal Rondon,venda,2529,2529,2529,1,0,730
+2025-09,Mares,aluguel,35,35,35,1,1,12
+2025-09,Mares,venda,1980,1980,1980,2,0,317
+2025-09,Massaranduba,venda,,,,3,0,959
+2025-09,Mata Escura,aluguel,19,19,19,1,0,986
+2025-09,Mata Escura,venda,5974,3812,6066,7,1,426
+2025-09,Matatu,aluguel,23,21,26,3,0,694
+2025-09,Matatu,venda,5314,3301,5440,21,0,381
+2025-09,Monte Serrat,venda,,,,1,0,584
+2025-09,MUSSURUNGA,aluguel,40,40,40,1,1,12
+2025-09,MUSSURUNGA,venda,6175,5566,6353,9,0,207
+2025-09,Mussurunga I,aluguel,,,,2,0,883
+2025-09,Mussurunga I,venda,3753,3642,3872,4,0,1192
+2025-09,Mussurunga II,venda,6422,6300,6422,6,0,267
+2025-09,Narandiba,aluguel,40,33,47,2,0,66
+2025-09,Narandiba,venda,7987,7059,8739,14,0,262
+2025-09,Nazaré,aluguel,34,31,38,13,0,686
+2025-09,Nazaré,venda,3166,2623,3505,39,0,651
+2025-09,Neves (Ilha de Maré),venda,145,145,145,1,0,927
+2025-09,Nordeste de Amaralina,venda,3011,3011,3011,1,0,106
+2025-09,Nova Brasília,venda,4298,3735,4542,14,1,554
+2025-09,Nova Brasília de Itapuã,venda,2325,2213,2438,2,0,307
+2025-09,Novo Horizonte,venda,5505,5372,5637,3,0,1180
+2025-09,Novo Marotinho,venda,,,,1,0,435
+2025-09,Ondina,aluguel,182,149,220,202,0,2234
+2025-09,Ondina,venda,11476,8260,16858,193,3,368
+2025-09,Paralela,aluguel,72,58,79,18,0,237
+2025-09,Paralela,venda,9946,8067,11470,143,6,292
+2025-09,Paripe,venda,,,,3,0,1062
+2025-09,Parque Bela Vista,aluguel,43,41,53,10,1,413
+2025-09,Parque Bela Vista,venda,6814,5257,8272,66,2,582
+2025-09,Patamares,aluguel,64,55,81,20,2,176
+2025-09,Patamares,venda,10114,9116,11418,400,14,278
+2025-09,Pau da Lima,aluguel,41,41,41,1,0,691
+2025-09,Pau da Lima,venda,2749,2749,2749,3,0,706
+2025-09,Pau Miúdo,venda,2898,2883,2912,3,0,398
+2025-09,Pernambués,venda,4893,2867,6094,37,0,831
+2025-09,Pero Vaz,aluguel,42,42,42,1,0,195
+2025-09,Pero Vaz,venda,,,,2,0,971
+2025-09,Piatã,aluguel,39,35,48,17,1,135
+2025-09,Piatã,venda,6785,5802,9276,320,17,374
+2025-09,Pirajá,aluguel,40,40,40,1,0,1520
+2025-09,Pirajá,venda,5308,3684,6350,13,0,991
+2025-09,Pituaçu,aluguel,33,31,34,2,1,294
+2025-09,Pituaçu,venda,9806,8303,10940,148,3,371
+2025-09,Pituba,aluguel,51,36,65,49,3,445
+2025-09,Pituba,venda,7572,5745,9320,650,25,314
+2025-09,Plataforma,venda,2198,2198,2198,1,0,1307
+2025-09,Politeama,aluguel,28,28,28,1,0,1413
+2025-09,Politeama,venda,5274,4359,5274,5,0,388
+2025-09,Porto Seco Pirajá,aluguel,4,4,4,2,0,754
+2025-09,Porto Seco Pirajá,venda,6583,6240,6681,6,0,520
+2025-09,Praia do Flamengo,aluguel,26,26,26,1,0,30
+2025-09,Praia do Flamengo,venda,6765,5704,8242,68,3,383
+2025-09,Praia Grande,venda,3833,3833,3833,3,0,902
+2025-09,Resgate,venda,3945,3945,3945,2,0,1261
+2025-09,Retiro,aluguel,64,64,64,1,0,482
+2025-09,Retiro,venda,5730,5240,6220,2,0,602
+2025-09,Ribeira,aluguel,21,21,21,1,0,92
+2025-09,Ribeira,venda,7627,7627,7627,4,0,1429
+2025-09,Rio Vermelho,aluguel,64,41,99,28,0,833
+2025-09,Rio Vermelho,venda,8674,6021,11147,201,10,394
+2025-09,Roma,aluguel,19,19,19,1,0,154
+2025-09,Roma,venda,4389,4389,4389,2,0,868
+2025-09,Saboeiro,aluguel,,,,1,0,790
+2025-09,Saboeiro,venda,6273,3943,6725,12,1,698
+2025-09,Santa Cruz,venda,5615,5615,5615,1,0,231
+2025-09,Santa Mônica,venda,,,,1,0,1060
+2025-09,Santa Teresa,aluguel,78,78,79,1,0,103
+2025-09,Santa Teresa,venda,7031,6596,7898,25,1,638
+2025-09,Santo Antônio,aluguel,25,25,25,1,0,69
+2025-09,Santo Antônio,venda,6818,6818,6818,1,0,1029
+2025-09,Santo Antônio Além do Carmo,venda,,,,2,0,1226
+2025-09,São Caetano,venda,2301,1991,2387,5,0,469
+2025-09,São Cristóvão,aluguel,36,29,36,6,0,1031
+2025-09,São Cristóvão,venda,6042,4453,6420,35,0,564
+2025-09,São João do Cabrito,venda,,,,1,0,1400
+2025-09,São Marcos,venda,3716,3211,4593,5,0,593
+2025-09,São Rafael,venda,5193,4281,7274,13,0,223
+2025-09,São Tomé,venda,844,844,844,1,0,776
+2025-09,São Tomé de Paripe,venda,,,,2,0,1203
+2025-09,Saúde,aluguel,33,33,33,1,0,806
+2025-09,Saúde,venda,3064,2703,3215,5,0,545
+2025-09,Sete de Abril,venda,3042,3042,3042,3,1,422
+2025-09,Stella Maris,aluguel,44,37,46,9,2,408
+2025-09,Stella Maris,venda,6731,5330,8740,155,4,323
+2025-09,Stiep,aluguel,49,49,68,6,0,68
+2025-09,Stiep,venda,7273,6033,8362,77,1,332
+2025-09,Sussuarana,aluguel,22,22,22,1,0,102
+2025-09,Sussuarana,venda,5102,3426,5794,21,0,481
+2025-09,Tancredo Neves,aluguel,34,34,34,1,0,2199
+2025-09,Tancredo Neves,venda,2830,2495,3772,3,0,304
+2025-09,Tororó,aluguel,28,28,28,1,0,638
+2025-09,Tororó,venda,2459,2459,2459,3,0,1693
+2025-09,Trobogy,aluguel,24,24,24,1,1,12
+2025-09,Trobogy,venda,6667,3601,8263,18,0,371
+2025-09,Uruguai,aluguel,31,31,31,1,0,56
+2025-09,Uruguai,venda,1484,1484,1484,3,0,646
+2025-09,Vale dos Lagos,venda,2947,2947,2947,2,0,290
+2025-09,Valéria,aluguel,8,8,8,1,0,1455
+2025-09,Valéria,venda,804,804,804,2,0,765
+2025-09,Vila Canária,venda,5959,5453,6199,4,0,1261
+2025-09,Vila Laura,aluguel,40,40,40,4,0,764
+2025-09,Vila Laura,venda,8309,4801,9147,69,2,417
+2025-09,Vila Ruy Barbosa,venda,1948,1704,2040,6,0,618
+2025-09,Vitória,aluguel,152,135,166,23,0,1068
+2025-09,Vitória,venda,18488,10578,23956,79,3,264
+2025-10,Acupe de Brotas,aluguel,34,34,34,3,2,801
+2025-10,Acupe de Brotas,venda,5083,4003,7265,19,2,576
+2025-10,Águas Claras,venda,1600,1600,1600,1,0,2047
+2025-10,ALPHAVILLE2,venda,5853,5829,6219,10,0,459
+2025-10,Alphaville I,aluguel,68,63,77,35,10,285
+2025-10,Alphaville I,venda,10803,9385,11956,213,41,254
+2025-10,Alphaville II,aluguel,44,43,45,7,1,292
+2025-10,Alphaville II,venda,7736,6646,8513,119,15,279
+2025-10,Alto das Pombas,venda,5569,5569,5569,2,0,543
+2025-10,Alto do Cabrito,venda,1633,1633,1633,1,0,1492
+2025-10,Alto do Coqueirinho,aluguel,,,,1,0,1012
+2025-10,Alto do Coqueirinho,venda,2000,2000,2000,3,0,1083
+2025-10,Alto do Peru,venda,2320,2320,2320,3,0,72
+2025-10,Amaralina,aluguel,115,87,133,7,0,560
+2025-10,Amaralina,venda,11996,5817,13865,39,8,331
+2025-10,Aquarius,venda,10170,9306,10863,13,0,156
+2025-10,Areia Branca,venda,4851,3866,4899,11,2,555
+2025-10,Armação,aluguel,55,51,74,17,4,238
+2025-10,Armação,venda,9274,7978,12024,250,42,314
+2025-10,Arraial do Retiro,venda,2642,2642,2642,2,0,1033
+2025-10,Baixa de Quintas,aluguel,13,13,13,1,1,1383
+2025-10,Baixa de Quintas,venda,1828,1828,1828,1,0,889
+2025-10,Barbalho,venda,4429,3664,5105,7,0,761
+2025-10,Barra,aluguel,158,114,200,252,4,1934
+2025-10,Barra,venda,15341,10736,18165,337,44,366
+2025-10,Barragem de Ipitanga,venda,298,298,298,2,0,782
+2025-10,Barreiras,aluguel,31,31,31,1,1,48
+2025-10,Barreiras,venda,2500,2500,2500,2,0,727
+2025-10,Barris,aluguel,207,207,207,2,0,277
+2025-10,Barris,venda,3406,3406,3406,4,0,1149
+2025-10,Barroquinha,venda,,,,1,0,1653
+2025-10,Boa Viagem,venda,2579,2579,2579,1,0,682
+2025-10,Boa Vista De Brotas,venda,4838,4748,5868,3,0,99
+2025-10,Boa Vista de São Caetano,venda,,,,1,0,814
+2025-10,Boa Vista do Lobato,venda,1765,1765,1765,1,0,511
+2025-10,Boca da Mata,venda,1595,1595,1595,2,0,1226
+2025-10,Boca da Mata de Valéria,venda,1800,1800,1800,1,0,1435
+2025-10,Boca do Rio,aluguel,42,34,46,7,2,279
+2025-10,Boca do Rio,venda,4316,3498,4968,10,1,1074
+2025-10,Bonfim,venda,3880,3527,4233,4,0,543
+2025-10,Brotas,aluguel,23,23,23,7,0,880
+2025-10,Brotas,venda,5193,3960,6866,94,17,365
+2025-10,Cabula,aluguel,58,56,62,4,0,150
+2025-10,Cabula,venda,5914,3733,7185,33,13,954
+2025-10,Cabula VI,aluguel,25,25,25,1,0,280
+2025-10,Cabula VI,venda,2353,2266,2646,7,2,446
+2025-10,caixa d´agua,aluguel,,,,1,0,1674
+2025-10,caixa d´agua,venda,,,,1,0,1639
+2025-10,Cajazeiras,venda,4484,3640,4535,6,0,1064
+2025-10,Cajazeiras VI,aluguel,15,15,15,1,0,66
+2025-10,Cajazeiras VIII,venda,4688,4688,4688,3,0,1458
+2025-10,Cajazeiras XI,venda,3750,3750,3750,3,0,1127
+2025-10,Calçada,venda,1525,1525,1525,1,0,1262
+2025-10,Caminho das Árvores,aluguel,72,56,100,71,12,342
+2025-10,Caminho das Árvores,venda,10109,7820,12333,428,88,371
+2025-10,Caminho de Areia,venda,3679,3526,3839,4,0,252
+2025-10,Campinas de Brotas,venda,6822,6235,8079,3,0,336
+2025-10,Campinas de Pirajá,aluguel,4,4,4,1,0,113
+2025-10,Campo Grande,aluguel,170,167,185,9,0,2672
+2025-10,Campo Grande,venda,5462,4274,6540,14,2,396
+2025-10,Canabrava,aluguel,36,36,36,1,0,90
+2025-10,Canabrava,venda,2882,2589,3267,10,3,379
+2025-10,Candeal,aluguel,30,28,31,4,0,236
+2025-10,Candeal,venda,7201,5835,7910,99,15,420
+2025-10,Canela,venda,5407,4295,9543,50,7,386
+2025-10,Capelinha,venda,1204,1204,1204,1,0,912
+2025-10,Cassange,venda,2556,2545,2567,2,2,407
+2025-10,Castelo Branco,venda,5825,5357,6250,9,0,793
+2025-10,Centro,aluguel,28,28,28,2,0,498
+2025-10,Centro,venda,2872,2405,3908,20,2,491
+2025-10,Centro Administrativo da Bahia,venda,,,,1,0,154
+2025-10,Centro Histórico,venda,3912,3908,3916,1,2,37
+2025-10,Chame-Chame,aluguel,52,29,63,3,0,935
+2025-10,Chame-Chame,venda,5662,5577,7008,10,1,525
+2025-10,Chapada do Rio Vermelho,venda,1633,1633,1633,3,0,1306
+2025-10,Cidade Jardim,venda,8496,7412,10997,45,10,286
+2025-10,Cidade Nova,venda,1254,1254,1254,2,0,795
+2025-10,Comércio,aluguel,28,23,33,4,1,729
+2025-10,Comércio,venda,12241,8918,17181,17,3,459
+2025-10,Corredor Da Vitória,venda,10561,7914,13091,2,1,126
+2025-10,Cosme de Farias,venda,4566,4476,4753,5,0,442
+2025-10,Costa Azul,aluguel,45,38,53,6,0,159
+2025-10,Costa Azul,venda,7057,4773,9636,111,22,452
+2025-10,Coutos,venda,1101,1101,1101,1,0,301
+2025-10,Curuzu,venda,,,,2,0,1399
+2025-10,Daniel Lisboa,aluguel,,,,1,1,202
+2025-10,Daniel Lisboa,venda,4920,4800,5648,7,0,1191
+2025-10,Dois de Julho,aluguel,51,51,51,2,0,1626
+2025-10,Dois de Julho,venda,11987,8709,13266,18,3,729
+2025-10,Dom Avelar,venda,5328,5214,5442,2,0,821
+2025-10,Doron,venda,2898,2893,2902,4,1,1048
+2025-10,Engenho Velho da Federação,venda,3542,3542,3542,5,0,937
+2025-10,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1003
+2025-10,Engenho Velho de Brotas,venda,2665,2525,3145,14,3,980
+2025-10,Fazenda Grande 2,venda,4404,4214,4593,3,0,1429
+2025-10,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,1084
+2025-10,Fazenda Grande I,venda,4022,4022,4022,4,0,1233
+2025-10,Fazenda Grande III,venda,,,,2,0,696
+2025-10,Fazenda Grande IV,venda,3874,3826,3922,1,2,102
+2025-10,Federação,aluguel,56,50,67,6,0,348
+2025-10,Federação,venda,8077,6606,8907,61,9,287
+2025-10,Garcia,aluguel,39,39,39,1,1,2
+2025-10,Garcia,venda,4496,4303,5034,8,4,633
+2025-10,Graça,aluguel,113,40,148,25,1,1271
+2025-10,Graça,venda,5984,4496,10286,154,37,387
+2025-10,Granjas Rurais Presidente Vargas,venda,3955,3790,4121,2,0,92
+2025-10,HORTO BELA VISTA,aluguel,28,28,28,1,0,264
+2025-10,HORTO BELA VISTA,venda,7724,7250,8543,55,1,489
+2025-10,Horto Florestal,aluguel,55,32,95,8,2,295
+2025-10,Horto Florestal,venda,12415,10625,14382,289,48,383
+2025-10,IAPI,aluguel,,,,1,0,3504
+2025-10,IAPI,venda,4871,3406,4885,7,0,825
+2025-10,Iguatemi,venda,7340,6843,7837,2,0,1401
+2025-10,Imbuí,aluguel,54,49,60,4,2,262
+2025-10,Imbuí,venda,7212,6345,8120,182,31,423
+2025-10,Ipitanga,venda,4724,4724,4724,1,0,43
+2025-10,Itaigara,aluguel,48,38,59,12,4,367
+2025-10,Itaigara,venda,8116,6037,10402,175,25,324
+2025-10,Itapuã,aluguel,91,51,96,11,6,97
+2025-10,Itapuã,venda,7299,5114,9883,167,24,414
+2025-10,Jaguaribe,aluguel,54,51,57,4,1,285
+2025-10,Jaguaribe,venda,11027,9868,12892,152,22,430
+2025-10,Jaguaripe I,venda,,,,2,0,1309
+2025-10,Jardim Apipema,aluguel,36,22,37,7,2,382
+2025-10,Jardim Apipema,venda,6547,5388,7840,67,11,437
+2025-10,Jardim Armacao,venda,9217,8425,14418,27,0,163
+2025-10,Jardim Cajazeiras,venda,5837,5347,6424,8,0,748
+2025-10,Jardim das Margaridas,aluguel,36,36,36,1,1,727
+2025-10,Jardim das Margaridas,venda,4591,4152,5148,61,15,802
+2025-10,Jardim Nova Esperança,venda,3531,3335,3657,5,0,1241
+2025-10,Jardim Placaford,aluguel,26,26,26,1,0,100
+2025-10,Jardim Placaford,venda,4204,3542,5186,8,1,503
+2025-10,Jardim Tropical,venda,5638,5606,5669,3,0,309
+2025-10,Liberdade,aluguel,45,45,45,2,0,831
+2025-10,Liberdade,venda,2875,2438,2985,8,1,960
+2025-10,Lobato,aluguel,,,,1,1,1570
+2025-10,Lobato,venda,1129,1129,1129,2,0,486
+2025-10,Luís Anselmo,aluguel,85,85,85,1,0,104
+2025-10,Luís Anselmo,venda,7600,7415,8260,10,0,138
+2025-10,Luiz Anselmo,aluguel,49,46,53,3,0,106
+2025-10,Luiz Anselmo,venda,7419,5786,8833,17,2,519
+2025-10,Macaúbas,venda,2585,2429,2741,4,0,342
+2025-10,Marechal Rondon,venda,2529,2529,2529,1,0,760
+2025-10,Mares,aluguel,35,35,35,1,1,36
+2025-10,Mares,venda,1980,1980,1980,2,0,347
+2025-10,Massaranduba,venda,,,,3,0,1007
+2025-10,Mata Escura,aluguel,19,19,19,1,0,1016
+2025-10,Mata Escura,venda,5919,3689,6002,7,2,434
+2025-10,Matatu,aluguel,23,21,26,3,0,724
+2025-10,Matatu,venda,5335,3324,5444,21,2,407
+2025-10,Monte Serrat,venda,,,,1,0,614
+2025-10,MUSSURUNGA,aluguel,40,40,40,1,0,39
+2025-10,MUSSURUNGA,venda,6168,5627,6336,9,0,241
+2025-10,Mussurunga I,aluguel,,,,2,0,913
+2025-10,Mussurunga I,venda,3753,3642,3872,4,0,1222
+2025-10,Mussurunga II,venda,6422,6300,6422,6,0,297
+2025-10,Narandiba,aluguel,42,34,49,2,3,86
+2025-10,Narandiba,venda,7968,7095,8697,14,3,286
+2025-10,Nazaré,aluguel,33,29,36,12,3,682
+2025-10,Nazaré,venda,3179,2649,3510,38,2,673
+2025-10,Neves (Ilha de Maré),venda,145,145,145,1,0,957
+2025-10,Nordeste de Amaralina,venda,3011,3011,3011,1,0,136
+2025-10,Nova Brasília,venda,4310,3746,4545,14,3,574
+2025-10,Nova Brasília de Itapuã,venda,2289,2194,2383,2,0,362
+2025-10,Novo Horizonte,venda,5517,5370,5660,3,2,1131
+2025-10,Novo Marotinho,venda,,,,1,0,465
+2025-10,Ondina,aluguel,182,150,221,202,5,2267
+2025-10,Ondina,venda,11471,8266,16861,191,21,399
+2025-10,Paralela,aluguel,72,59,79,18,4,265
+2025-10,Paralela,venda,9850,8068,11451,139,16,322
+2025-10,Paripe,venda,,,,3,0,1146
+2025-10,Parque Bela Vista,aluguel,45,42,54,10,5,407
+2025-10,Parque Bela Vista,venda,6824,5255,8287,66,5,609
+2025-10,Patamares,aluguel,64,54,81,19,8,201
+2025-10,Patamares,venda,10105,9092,11436,390,75,307
+2025-10,Pau da Lima,aluguel,41,41,41,1,0,721
+2025-10,Pau da Lima,venda,2749,2749,2749,3,0,736
+2025-10,Pau Miúdo,venda,2898,2883,2912,3,0,428
+2025-10,Pernambués,venda,4999,2984,6193,37,4,853
+2025-10,Pero Vaz,aluguel,42,42,42,1,0,225
+2025-10,Pero Vaz,venda,,,,2,0,1001
+2025-10,Piatã,aluguel,40,36,49,15,4,159
+2025-10,Piatã,venda,6798,5836,9279,322,68,396
+2025-10,Pirajá,aluguel,40,40,40,1,0,1550
+2025-10,Pirajá,venda,5364,3867,6380,13,1,1017
+2025-10,Pituaçu,aluguel,32,32,32,2,1,271
+2025-10,Pituaçu,venda,9824,8312,11034,147,21,400
+2025-10,Pituba,aluguel,52,36,66,48,10,467
+2025-10,Pituba,venda,7592,5743,9355,639,109,340
+2025-10,Plataforma,venda,2198,2198,2198,1,0,1337
+2025-10,Politeama,aluguel,28,28,28,1,0,1443
+2025-10,Politeama,venda,4917,4067,5075,5,2,405
+2025-10,Porto Seco Pirajá,aluguel,4,4,4,2,0,784
+2025-10,Porto Seco Pirajá,venda,6583,6240,6681,6,0,550
+2025-10,Praia do Flamengo,aluguel,27,27,27,1,1,53
+2025-10,Praia do Flamengo,venda,6740,5652,8254,68,10,409
+2025-10,Praia Grande,venda,3833,3833,3833,3,0,932
+2025-10,Resgate,venda,3945,3945,3945,2,0,1291
+2025-10,Retiro,aluguel,64,64,64,1,0,512
+2025-10,Retiro,venda,5730,5240,6220,2,0,632
+2025-10,Ribeira,aluguel,21,21,21,1,0,122
+2025-10,Ribeira,venda,7154,7154,7154,4,1,1412
+2025-10,Rio Vermelho,aluguel,63,41,101,28,6,850
+2025-10,Rio Vermelho,venda,8710,6020,11147,201,30,417
+2025-10,Roma,aluguel,19,19,19,1,0,184
+2025-10,Roma,venda,4054,4036,4073,2,1,880
+2025-10,Saboeiro,aluguel,31,31,31,1,1,807
+2025-10,Saboeiro,venda,6236,3793,6695,11,0,716
+2025-10,Santa Cruz,venda,5615,5615,5615,1,0,259
+2025-10,Santa Mônica,venda,,,,1,0,1090
+2025-10,Santa Teresa,aluguel,79,79,79,1,0,133
+2025-10,Santa Teresa,venda,7059,6627,7963,24,1,673
+2025-10,Santo Antônio,aluguel,28,28,28,1,2,88
+2025-10,Santo Antônio,venda,6818,6818,6818,1,0,1059
+2025-10,Santo Antônio Além do Carmo,venda,4298,4298,4298,2,1,1188
+2025-10,São Caetano,venda,2301,1991,2387,5,0,499
+2025-10,São Cristóvão,aluguel,36,28,39,6,2,981
+2025-10,São Cristóvão,venda,6027,4478,6401,35,2,589
+2025-10,São João do Cabrito,venda,,,,1,0,1430
+2025-10,São Marcos,venda,3702,3209,4550,5,0,629
+2025-10,São Rafael,venda,5471,4330,7314,13,3,243
+2025-10,São Tomé,venda,844,844,844,1,0,806
+2025-10,São Tomé de Paripe,venda,,,,2,0,1231
+2025-10,Saúde,aluguel,33,33,33,1,0,834
+2025-10,Saúde,venda,3074,2760,3212,5,0,570
+2025-10,Sete de Abril,venda,3300,3300,3300,3,0,415
+2025-10,Stella Maris,aluguel,43,36,45,9,3,423
+2025-10,Stella Maris,venda,6840,5356,8813,153,24,352
+2025-10,Stiep,aluguel,49,48,67,6,2,93
+2025-10,Stiep,venda,7281,6037,8370,76,11,358
+2025-10,Sussuarana,aluguel,22,22,22,1,0,132
+2025-10,Sussuarana,venda,5138,3497,5839,21,5,498
+2025-10,Tancredo Neves,aluguel,34,34,34,1,0,2229
+2025-10,Tancredo Neves,venda,2830,2495,3772,3,0,334
+2025-10,Tororó,aluguel,28,28,28,1,0,668
+2025-10,Tororó,venda,2459,2459,2459,3,0,1723
+2025-10,Trobogy,aluguel,24,24,24,1,0,39
+2025-10,Trobogy,venda,6440,3590,8280,18,7,387
+2025-10,Uruguai,aluguel,50,50,50,1,1,70
+2025-10,Uruguai,venda,1484,1484,1484,3,0,676
+2025-10,Vale dos Lagos,venda,2947,2947,2947,2,0,320
+2025-10,Valéria,aluguel,8,8,8,1,1,1388
+2025-10,Valéria,venda,804,804,804,2,0,747
+2025-10,Vila Canária,venda,5929,5296,6189,4,1,1249
+2025-10,Vila Laura,aluguel,40,40,40,4,0,810
+2025-10,Vila Laura,venda,7871,4726,9083,68,9,446
+2025-10,Vila Ruy Barbosa,aluguel,13,13,13,1,1,2
+2025-10,Vila Ruy Barbosa,venda,1935,1671,2034,6,0,660
+2025-10,Vitória,aluguel,151,134,165,22,0,1141
+2025-10,Vitória,venda,18350,10781,23741,77,14,291
+2025-11,Acupe de Brotas,aluguel,49,49,49,5,0,529
+2025-11,Acupe de Brotas,venda,5199,4042,7108,20,2,527
+2025-11,Águas Claras,venda,1600,1600,1600,1,0,2078
+2025-11,ALPHAVILLE2,venda,5853,5829,6219,10,0,490
+2025-11,Alphaville I,aluguel,70,63,79,24,4,295
+2025-11,Alphaville I,venda,10752,9439,11984,210,16,253
+2025-11,Alphaville II,aluguel,49,46,52,7,1,246
+2025-11,Alphaville II,venda,7713,6720,8486,124,5,285
+2025-11,Alto das Pombas,venda,5569,5569,5569,2,0,574
+2025-11,Alto do Cabrito,venda,1633,1633,1633,1,0,1523
+2025-11,Alto do Coqueirinho,aluguel,,,,1,0,1043
+2025-11,Alto do Coqueirinho,venda,2000,2000,2000,3,0,1114
+2025-11,Alto do Peru,venda,2320,2320,2320,3,0,103
+2025-11,Amaralina,aluguel,89,64,122,4,1,665
+2025-11,Amaralina,venda,12077,6263,13424,33,1,305
+2025-11,Aquarius,venda,10301,9344,11636,11,2,182
+2025-11,Areia Branca,venda,4536,3888,4881,12,1,544
+2025-11,Armação,aluguel,54,50,58,10,2,209
+2025-11,Armação,venda,9131,7894,11749,233,23,322
+2025-11,Arraial do Retiro,venda,2645,2643,2647,2,1,1016
+2025-11,Baixa de Quintas,aluguel,13,13,13,2,0,765
+2025-11,Baixa de Quintas,venda,1828,1828,1828,1,0,920
+2025-11,Barbalho,venda,3767,3226,4527,5,1,763
+2025-11,Barra,aluguel,159,118,199,247,5,2001
+2025-11,Barra,venda,15370,11306,18197,295,19,386
+2025-11,Barragem de Ipitanga,venda,393,393,393,1,0,857
+2025-11,Barreiras,aluguel,11,11,11,1,0,19
+2025-11,Barreiras,venda,2500,2500,2500,2,0,758
+2025-11,Barris,aluguel,38,38,38,1,0,223
+2025-11,Barris,venda,3406,3406,3406,4,0,1180
+2025-11,Barroquinha,venda,,,,1,0,1684
+2025-11,Boa Viagem,venda,2579,2579,2579,1,0,713
+2025-11,Boa Vista De Brotas,venda,6748,6673,6822,1,0,109
+2025-11,Boa Vista de São Caetano,venda,,,,1,0,845
+2025-11,Boca da Mata,aluguel,23,23,23,1,1,3
+2025-11,Boca da Mata,venda,1595,1595,1595,2,0,1257
+2025-11,Boca da Mata de Valéria,venda,1800,1800,1800,1,0,1466
+2025-11,Boca do Rio,aluguel,27,27,27,2,0,204
+2025-11,Boca do Rio,venda,5174,4783,5333,7,4,1341
+2025-11,Bonfim,venda,4051,3351,4750,4,1,537
+2025-11,Brotas,aluguel,23,23,23,6,1,761
+2025-11,Brotas,venda,4969,3821,6965,83,2,359
+2025-11,Cabula,aluguel,58,58,58,1,0,169
+2025-11,Cabula,venda,6018,3977,7116,41,8,648
+2025-11,Cabula VI,aluguel,25,25,25,1,0,311
+2025-11,Cabula VI,venda,2438,2331,2749,9,1,377
+2025-11,caixa d´agua,aluguel,,,,1,0,1705
+2025-11,caixa d´agua,venda,,,,1,0,1670
+2025-11,Cajazeiras,venda,4331,3602,4611,6,1,1054
+2025-11,Cajazeiras VI,aluguel,15,15,15,1,0,84
+2025-11,Cajazeiras VIII,venda,4688,4688,4688,3,0,1489
+2025-11,Cajazeiras XI,venda,3750,3750,3750,3,0,1158
+2025-11,Calçada,venda,1525,1525,1525,1,0,1293
+2025-11,Caminho das Árvores,aluguel,72,57,106,42,11,235
+2025-11,Caminho das Árvores,venda,10191,7732,12546,408,20,352
+2025-11,Caminho de Areia,venda,3580,3480,3695,3,1,293
+2025-11,Campinas de Brotas,venda,6822,6235,8079,3,0,367
+2025-11,Campinas de Pirajá,aluguel,4,4,4,1,0,144
+2025-11,Campo Grande,aluguel,170,167,185,9,0,2703
+2025-11,Campo Grande,venda,6312,5222,6667,12,0,470
+2025-11,Canabrava,aluguel,36,36,36,1,0,121
+2025-11,Canabrava,venda,2876,2822,3069,12,1,227
+2025-11,Candeal,aluguel,36,36,36,1,1,258
+2025-11,Candeal,venda,7216,5659,8494,84,4,441
+2025-11,Canela,venda,5425,4190,9294,50,2,382
+2025-11,Capelinha,venda,1204,1204,1204,1,0,943
+2025-11,Cassange,venda,2648,2578,2718,4,0,247
+2025-11,Castelo Branco,venda,5575,5201,6136,10,2,741
+2025-11,Centro,aluguel,32,32,32,1,0,903
+2025-11,Centro,venda,2999,2498,4539,16,0,600
+2025-11,Centro Administrativo da Bahia,venda,,,,1,0,185
+2025-11,Centro Histórico,venda,4806,4783,4829,3,1,33
+2025-11,Chame-Chame,aluguel,31,18,43,2,0,1271
+2025-11,Chame-Chame,venda,5946,5577,8105,9,1,582
+2025-11,Chapada do Rio Vermelho,venda,1633,1633,1633,3,0,1337
+2025-11,Cidade Jardim,venda,8711,7481,10596,42,2,299
+2025-11,Cidade Nova,venda,1254,1254,1254,2,0,826
+2025-11,Comércio,aluguel,27,23,31,5,0,631
+2025-11,Comércio,venda,8170,7705,13514,16,1,377
+2025-11,Corredor Da Vitória,venda,14764,11644,23525,4,1,89
+2025-11,Cosme de Farias,venda,4566,4476,4753,5,0,473
+2025-11,Costa Azul,aluguel,51,47,57,4,1,209
+2025-11,Costa Azul,venda,7481,4856,9762,112,10,429
+2025-11,Coutos,venda,1101,1101,1101,1,0,332
+2025-11,Curuzu,venda,,,,2,0,1430
+2025-11,Daniel Lisboa,aluguel,,,,1,0,19
+2025-11,Daniel Lisboa,venda,4920,4800,5648,7,0,1222
+2025-11,Dois de Julho,aluguel,52,52,52,1,0,2245
+2025-11,Dois de Julho,venda,9380,5515,11181,18,2,759
+2025-11,Dom Avelar,venda,5328,5214,5442,2,0,852
+2025-11,Doron,venda,2944,2917,2972,5,0,895
+2025-11,Engenho Velho da Federação,venda,3542,3542,3542,5,0,968
+2025-11,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1034
+2025-11,Engenho Velho de Brotas,venda,2707,2523,3142,17,0,881
+2025-11,Fazenda Grande 2,venda,4404,4214,4593,3,0,1460
+2025-11,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,1115
+2025-11,Fazenda Grande I,venda,4022,4022,4022,4,1,1230
+2025-11,Fazenda Grande III,venda,,,,1,0,769
+2025-11,Fazenda Grande IV,venda,4164,3886,4443,3,1,57
+2025-11,Federação,aluguel,53,51,55,4,0,385
+2025-11,Federação,venda,8017,7200,9651,57,3,299
+2025-11,Garcia,aluguel,39,39,39,1,0,18
+2025-11,Garcia,venda,4563,3955,6625,10,1,442
+2025-11,Graça,aluguel,117,51,151,23,4,1377
+2025-11,Graça,venda,6046,4489,10581,160,17,344
+2025-11,Granjas Rurais Presidente Vargas,venda,4143,4071,4214,1,0,147
+2025-11,HORTO BELA VISTA,venda,7737,7377,8564,48,3,534
+2025-11,Horto Florestal,aluguel,72,58,117,8,2,202
+2025-11,Horto Florestal,venda,12568,10774,14484,284,9,375
+2025-11,IAPI,aluguel,,,,1,0,3535
+2025-11,IAPI,venda,4766,3390,4881,7,0,868
+2025-11,Iguatemi,venda,7340,6843,7837,2,0,1432
+2025-11,Imbuí,aluguel,43,41,45,4,5,227
+2025-11,Imbuí,venda,7198,6283,8206,162,26,441
+2025-11,Ipitanga,venda,4724,4724,4724,1,0,74
+2025-11,Itaigara,aluguel,48,38,58,10,3,285
+2025-11,Itaigara,venda,8111,5992,10583,150,7,339
+2025-11,Itapuã,aluguel,98,91,104,12,2,80
+2025-11,Itapuã,venda,7077,5085,10093,161,15,416
+2025-11,Jaguaribe,aluguel,56,51,62,6,1,228
+2025-11,Jaguaribe,venda,11000,9763,12673,148,20,440
+2025-11,Jaguaripe I,venda,,,,2,0,1340
+2025-11,Jardim Apipema,aluguel,36,19,37,9,1,328
+2025-11,Jardim Apipema,venda,6415,5179,8318,57,2,406
+2025-11,Jardim Armacao,venda,8845,8131,12993,18,1,263
+2025-11,Jardim Cajazeiras,venda,5641,5181,6089,7,0,916
+2025-11,Jardim das Margaridas,aluguel,35,35,35,2,1,469
+2025-11,Jardim das Margaridas,venda,4617,4054,5048,71,5,664
+2025-11,Jardim Nova Esperança,venda,3531,3335,3657,5,0,1272
+2025-11,Jardim Placaford,aluguel,26,26,26,1,0,131
+2025-11,Jardim Placaford,venda,3572,3362,4061,7,0,436
+2025-11,Jardim Tropical,venda,5638,5606,5669,3,0,340
+2025-11,Liberdade,aluguel,45,45,45,2,0,862
+2025-11,Liberdade,venda,2875,2438,2985,7,0,749
+2025-11,Lobato,aluguel,,,,2,0,864
+2025-11,Lobato,venda,1129,1129,1129,1,0,161
+2025-11,Luís Anselmo,aluguel,85,85,85,1,0,135
+2025-11,Luís Anselmo,venda,7607,7371,7821,7,0,164
+2025-11,Luiz Anselmo,aluguel,51,47,54,2,0,84
+2025-11,Luiz Anselmo,venda,6919,4974,9000,15,0,554
+2025-11,Macaúbas,venda,2273,2273,2273,3,0,446
+2025-11,Marechal Rondon,venda,2529,2529,2529,1,0,791
+2025-11,Mares,aluguel,35,35,35,2,0,44
+2025-11,Mares,venda,1980,1980,1980,2,0,378
+2025-11,Massaranduba,venda,,,,2,0,1133
+2025-11,Mata Escura,aluguel,19,19,19,1,1,976
+2025-11,Mata Escura,venda,5557,1951,5603,10,2,340
+2025-11,Matatu,aluguel,17,13,21,3,1,665
+2025-11,Matatu,venda,4919,3721,5276,20,3,397
+2025-11,Monte Serrat,venda,,,,1,0,645
+2025-11,MUSSURUNGA,aluguel,37,37,37,1,1,60
+2025-11,MUSSURUNGA,venda,4450,4338,4517,5,0,409
+2025-11,Mussurunga I,aluguel,,,,2,0,944
+2025-11,Mussurunga I,venda,3753,3642,3872,4,0,1253
+2025-11,Mussurunga II,venda,6422,6300,6422,6,0,328
+2025-11,Narandiba,aluguel,53,44,57,3,0,65
+2025-11,Narandiba,venda,7676,7000,8575,11,0,338
+2025-11,Nazaré,aluguel,31,29,33,9,1,324
+2025-11,Nazaré,venda,3287,2947,3623,31,2,646
+2025-11,Neves (Ilha de Maré),venda,145,145,145,1,0,988
+2025-11,Nordeste de Amaralina,venda,3011,3011,3011,1,0,167
+2025-11,Nova Brasília,venda,4330,3743,4561,16,2,530
+2025-11,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,521
+2025-11,Novo Horizonte,venda,5637,5383,5790,5,2,706
+2025-11,Novo Marotinho,venda,,,,1,0,496
+2025-11,Ondina,aluguel,185,156,224,199,4,2321
+2025-11,Ondina,venda,11382,8348,16819,170,5,434
+2025-11,Paralela,aluguel,70,66,77,17,4,241
+2025-11,Paralela,venda,9386,8097,11319,116,14,350
+2025-11,Paripe,venda,,,,2,0,1455
+2025-11,Parque Bela Vista,aluguel,54,48,64,12,1,261
+2025-11,Parque Bela Vista,venda,6921,4856,8447,64,3,628
+2025-11,Patamares,aluguel,68,56,74,17,6,179
+2025-11,Patamares,venda,10026,8896,11498,362,41,307
+2025-11,Pau da Lima,aluguel,41,41,41,1,0,752
+2025-11,Pau da Lima,venda,2749,2749,2749,3,0,767
+2025-11,Pau Miúdo,venda,2898,2883,2912,3,0,459
+2025-11,Pernambués,venda,5457,3326,6379,34,1,858
+2025-11,Pero Vaz,aluguel,42,42,42,1,0,256
+2025-11,Pero Vaz,venda,,,,2,0,1032
+2025-11,Piatã,aluguel,47,41,53,8,4,177
+2025-11,Piatã,venda,6775,6043,9296,323,33,379
+2025-11,Pirajá,aluguel,40,40,40,1,0,1581
+2025-11,Pirajá,venda,5582,4807,6249,11,0,1097
+2025-11,Pituaçu,aluguel,62,58,63,2,5,7
+2025-11,Pituaçu,venda,9907,8307,11663,150,9,396
+2025-11,Pituba,aluguel,57,39,69,43,2,469
+2025-11,Pituba,venda,7718,5753,9577,573,55,333
+2025-11,Plataforma,venda,2198,2198,2198,1,0,1368
+2025-11,Politeama,aluguel,28,28,28,1,0,1474
+2025-11,Politeama,venda,2966,2453,3956,6,0,353
+2025-11,Porto Seco Pirajá,aluguel,4,4,4,2,0,815
+2025-11,Porto Seco Pirajá,venda,6583,6240,6681,6,0,581
+2025-11,Praia do Flamengo,aluguel,34,34,34,1,0,18
+2025-11,Praia do Flamengo,venda,6578,5297,8281,74,8,393
+2025-11,Praia Grande,venda,3833,3833,3833,3,0,963
+2025-11,Resgate,venda,3945,3945,3945,2,0,1322
+2025-11,Retiro,aluguel,64,64,64,1,0,543
+2025-11,Retiro,venda,5730,5240,6220,2,0,663
+2025-11,Ribeira,venda,2826,2717,2935,6,2,915
+2025-11,Rio Vermelho,aluguel,70,43,124,26,1,924
+2025-11,Rio Vermelho,venda,8696,5979,11175,189,12,422
+2025-11,Roma,aluguel,19,19,19,1,0,215
+2025-11,Roma,venda,2083,2083,2083,2,0,865
+2025-11,Saboeiro,aluguel,31,31,31,2,0,434
+2025-11,Saboeiro,venda,6019,3173,6517,7,0,723
+2025-11,Santa Mônica,venda,,,,1,0,1121
+2025-11,Santa Teresa,venda,7365,6791,8837,19,2,765
+2025-11,Santo Antônio,aluguel,42,42,42,3,0,56
+2025-11,Santo Antônio,venda,6818,6818,6818,1,0,1090
+2025-11,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,864
+2025-11,São Caetano,venda,2301,1991,2387,5,0,530
+2025-11,São Cristóvão,aluguel,43,29,67,8,1,517
+2025-11,São Cristóvão,venda,5927,4625,6273,33,0,605
+2025-11,São João do Cabrito,venda,,,,1,0,1461
+2025-11,São Marcos,venda,3702,3209,4550,5,0,660
+2025-11,São Rafael,venda,6413,4640,7448,12,1,217
+2025-11,São Tomé,venda,844,844,844,1,0,837
+2025-11,Saúde,venda,3126,3055,3196,4,0,572
+2025-11,Sete de Abril,venda,3300,3300,3300,3,0,446
+2025-11,Stella Maris,aluguel,41,34,46,10,1,386
+2025-11,Stella Maris,venda,7060,5340,9038,146,17,351
+2025-11,Stiep,aluguel,53,45,64,4,0,75
+2025-11,Stiep,venda,7259,6070,8423,65,2,364
+2025-11,Sussuarana,aluguel,22,22,22,1,0,163
+2025-11,Sussuarana,venda,5076,3317,5913,20,1,476
+2025-11,Tancredo Neves,aluguel,34,34,34,1,0,2260
+2025-11,Tancredo Neves,venda,2830,2495,3772,3,0,365
+2025-11,Tororó,aluguel,28,28,28,1,0,699
+2025-11,Tororó,venda,2459,2459,2459,3,0,1754
+2025-11,Trobogy,aluguel,61,55,63,2,2,35
+2025-11,Trobogy,venda,5228,3453,8385,19,3,354
+2025-11,Uruguai,aluguel,150,150,150,1,0,20
+2025-11,Uruguai,venda,1484,1484,1484,3,0,790
+2025-11,Vale dos Lagos,venda,2947,2947,2947,2,0,351
+2025-11,Valéria,aluguel,8,8,8,2,0,767
+2025-11,Valéria,venda,804,804,804,2,0,778
+2025-11,Vila Canária,venda,5518,4409,6031,5,0,1143
+2025-11,Vila Laura,aluguel,,,,3,0,947
+2025-11,Vila Laura,venda,5507,4186,8737,61,2,475
+2025-11,Vila Ruy Barbosa,aluguel,13,13,13,1,0,20
+2025-11,Vila Ruy Barbosa,venda,1867,1500,2005,5,0,752
+2025-11,Vitória,aluguel,154,136,165,15,0,1648
+2025-11,Vitória,venda,17512,11174,23443,62,7,304
+2025-12,Acupe de Brotas,aluguel,51,51,51,5,0,608
+2025-12,Acupe de Brotas,venda,5305,4044,7238,20,0,539
+2025-12,Águas Claras,venda,1600,1600,1600,1,0,2108
+2025-12,ALPHAVILLE2,venda,5853,5829,6219,10,0,520
+2025-12,Alphaville I,aluguel,67,62,79,25,2,308
+2025-12,Alphaville I,venda,10732,9418,12026,203,7,282
+2025-12,Alphaville II,aluguel,49,46,51,7,0,258
+2025-12,Alphaville II,venda,7855,6798,8610,124,2,312
+2025-12,Alto das Pombas,venda,5569,5569,5569,2,0,604
+2025-12,Alto do Cabrito,venda,1633,1633,1633,1,0,1553
+2025-12,Alto do Coqueirinho,aluguel,,,,1,0,1073
+2025-12,Alto do Coqueirinho,venda,2000,2000,2000,3,0,1144
+2025-12,Alto do Peru,venda,2320,2320,2320,3,0,133
+2025-12,Amaralina,aluguel,88,63,124,4,0,689
+2025-12,Amaralina,venda,12155,7064,13467,31,1,322
+2025-12,Aquarius,venda,10138,9187,11070,12,0,188
+2025-12,Areia Branca,venda,3981,3098,4779,12,2,525
+2025-12,Armação,aluguel,54,51,59,9,0,244
+2025-12,Armação,venda,9084,7999,11618,230,6,332
+2025-12,Arraial do Retiro,venda,2667,2654,2680,3,0,736
+2025-12,Baixa de Quintas,aluguel,13,13,13,2,0,795
+2025-12,Baixa de Quintas,venda,1828,1828,1828,1,0,950
+2025-12,Barbalho,venda,3745,3195,4528,5,0,781
+2025-12,Barra,aluguel,159,120,199,246,0,2033
+2025-12,Barra,venda,15469,10942,18365,291,9,386
+2025-12,Barragem de Ipitanga,venda,393,393,393,1,0,887
+2025-12,Barreiras,aluguel,11,11,11,1,0,49
+2025-12,Barreiras,venda,2500,2500,2500,2,0,788
+2025-12,Barris,aluguel,38,38,38,1,0,253
+2025-12,Barris,venda,3406,3406,3406,4,0,1210
+2025-12,Barroquinha,venda,,,,1,0,1714
+2025-12,Boa Viagem,venda,2579,2579,2579,1,0,743
+2025-12,Boa Vista De Brotas,venda,6897,6897,6897,1,0,140
+2025-12,Boa Vista de São Caetano,venda,,,,1,0,875
+2025-12,Boca da Mata,aluguel,23,23,23,1,0,22
+2025-12,Boca da Mata,venda,1595,1595,1595,2,0,1287
+2025-12,Boca da Mata de Valéria,venda,1800,1800,1800,1,0,1496
+2025-12,Boca do Rio,aluguel,18,18,18,1,0,284
+2025-12,Boca do Rio,venda,6413,6382,6445,7,0,1150
+2025-12,Bonfim,venda,4046,3319,4773,4,0,551
+2025-12,Brotas,aluguel,23,23,23,5,0,889
+2025-12,Brotas,venda,4920,3674,6884,78,1,396
+2025-12,Cabula,aluguel,58,58,58,1,0,141
+2025-12,Cabula,venda,6103,4328,7116,41,2,630
+2025-12,Cabula VI,aluguel,25,25,25,1,0,341
+2025-12,Cabula VI,venda,2463,2340,2797,9,1,387
+2025-12,caixa d´agua,aluguel,,,,1,0,1735
+2025-12,caixa d´agua,venda,,,,1,0,1700
+2025-12,Cajazeiras,venda,4062,3515,4684,6,0,1088
+2025-12,Cajazeiras VIII,venda,4688,4688,4688,3,0,1519
+2025-12,Cajazeiras XI,venda,3750,3750,3750,3,0,1188
+2025-12,Calçada,venda,1525,1525,1525,1,0,1323
+2025-12,Caminho das Árvores,aluguel,73,58,98,41,5,226
+2025-12,Caminho das Árvores,venda,10328,7900,12767,400,16,369
+2025-12,Caminho de Areia,venda,3479,3410,3559,4,0,259
+2025-12,Campinas de Brotas,venda,6822,6235,8079,3,0,397
+2025-12,Campinas de Pirajá,aluguel,4,4,4,1,0,174
+2025-12,Campo Grande,aluguel,170,167,185,9,0,2733
+2025-12,Campo Grande,venda,5874,5178,6563,10,0,550
+2025-12,Canabrava,aluguel,36,36,36,1,0,151
+2025-12,Canabrava,venda,2870,2819,3058,12,0,200
+2025-12,Candeal,aluguel,39,39,39,1,0,33
+2025-12,Candeal,venda,7146,5547,8508,83,3,468
+2025-12,Canela,venda,5456,4244,9331,46,0,425
+2025-12,Capelinha,venda,1204,1204,1204,1,0,973
+2025-12,Cassange,venda,2648,2578,2718,4,0,277
+2025-12,Castelo Branco,venda,5357,5111,6037,11,0,704
+2025-12,Centro,aluguel,33,33,33,1,0,991
+2025-12,Centro,venda,2961,2460,4483,15,0,659
+2025-12,Centro Administrativo da Bahia,venda,,,,1,0,215
+2025-12,Centro Histórico,venda,4865,4846,4884,4,0,58
+2025-12,Chame-Chame,aluguel,31,18,43,2,0,1301
+2025-12,Chame-Chame,venda,6105,5577,8695,9,0,590
+2025-12,Chapada do Rio Vermelho,venda,1633,1633,1633,3,0,1367
+2025-12,Cidade Jardim,venda,8595,7487,10227,40,5,329
+2025-12,Cidade Nova,venda,1212,1212,1212,1,0,892
+2025-12,Comércio,aluguel,27,23,31,5,0,661
+2025-12,Comércio,venda,8937,8426,14871,16,0,401
+2025-12,Corredor Da Vitória,venda,14842,11864,24490,4,0,117
+2025-12,Cosme de Farias,venda,4566,4476,4753,5,0,503
+2025-12,Costa Azul,aluguel,53,51,59,3,1,230
+2025-12,Costa Azul,venda,7484,4838,9863,108,5,457
+2025-12,Coutos,venda,1101,1101,1101,1,0,362
+2025-12,Curuzu,venda,,,,2,0,1460
+2025-12,Daniel Lisboa,aluguel,,,,1,0,49
+2025-12,Daniel Lisboa,venda,4920,4800,5648,7,0,1252
+2025-12,Dois de Julho,aluguel,47,47,47,2,2,1784
+2025-12,Dois de Julho,venda,9293,5297,11150,18,0,779
+2025-12,Dom Avelar,venda,5328,5214,5442,2,0,882
+2025-12,Doron,venda,2944,2917,2972,5,0,925
+2025-12,Engenho Velho da Federação,venda,3542,3542,3542,5,0,998
+2025-12,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1064
+2025-12,Engenho Velho de Brotas,venda,2814,2458,3119,15,0,935
+2025-12,Fazenda Grande 2,venda,4404,4214,4593,3,0,1490
+2025-12,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,1145
+2025-12,Fazenda Grande I,venda,4022,4022,4022,5,0,1039
+2025-12,Fazenda Grande III,venda,,,,1,0,799
+2025-12,Fazenda Grande IV,venda,4260,3954,4566,4,0,73
+2025-12,Federação,aluguel,50,50,50,4,0,389
+2025-12,Federação,venda,7829,6581,9627,54,5,327
+2025-12,Garcia,venda,4480,3445,6623,11,0,444
+2025-12,Graça,aluguel,116,57,151,23,0,1395
+2025-12,Graça,venda,6124,4540,10970,148,1,340
+2025-12,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,1,0,197
+2025-12,HORTO BELA VISTA,venda,7724,7378,8537,47,2,557
+2025-12,Horto Florestal,aluguel,124,93,135,8,0,184
+2025-12,Horto Florestal,venda,12732,10883,14569,282,6,402
+2025-12,IAPI,aluguel,,,,1,0,3565
+2025-12,IAPI,venda,4089,3281,4856,6,0,978
+2025-12,Iguatemi,venda,7340,6843,7837,2,0,1462
+2025-12,Imbuí,aluguel,45,41,48,5,0,188
+2025-12,Imbuí,venda,7108,6052,8196,165,9,452
+2025-12,Ipitanga,venda,4724,4724,4724,1,0,104
+2025-12,Itaigara,aluguel,55,42,62,10,1,282
+2025-12,Itaigara,venda,8105,6045,10693,146,8,350
+2025-12,Itapuã,aluguel,99,94,105,12,0,107
+2025-12,Itapuã,venda,6949,5047,10079,158,6,440
+2025-12,Jaguaribe,aluguel,65,57,74,5,1,277
+2025-12,Jaguaribe,venda,10958,9762,12614,158,14,424
+2025-12,Jaguaripe I,venda,,,,2,0,1370
+2025-12,Jardim Apipema,aluguel,36,19,37,10,1,331
+2025-12,Jardim Apipema,venda,6509,5319,8339,54,2,412
+2025-12,Jardim Armacao,venda,8275,7569,8925,11,3,352
+2025-12,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1153
+2025-12,Jardim das Margaridas,aluguel,30,30,30,2,0,423
+2025-12,Jardim das Margaridas,venda,4603,4024,5000,63,1,748
+2025-12,Jardim Nova Esperança,venda,3470,3279,3640,6,2,1198
+2025-12,Jardim Placaford,aluguel,26,26,26,1,0,161
+2025-12,Jardim Placaford,venda,3231,3046,3661,8,1,412
+2025-12,Jardim Tropical,venda,5638,5606,5669,3,0,370
+2025-12,Liberdade,aluguel,45,45,45,2,0,892
+2025-12,Liberdade,venda,2875,2438,2985,7,0,779
+2025-12,Lobato,aluguel,,,,2,0,894
+2025-12,Lobato,venda,1129,1129,1129,1,0,191
+2025-12,Luís Anselmo,aluguel,85,85,85,1,0,165
+2025-12,Luís Anselmo,venda,7662,7583,7942,5,0,207
+2025-12,Luiz Anselmo,venda,5948,4010,7804,12,0,630
+2025-12,Macaúbas,venda,2273,2273,2273,3,0,476
+2025-12,Marechal Rondon,venda,2529,2529,2529,1,0,821
+2025-12,Mares,aluguel,35,35,35,2,0,74
+2025-12,Mares,venda,1980,1980,1980,2,0,408
+2025-12,Massaranduba,venda,,,,2,0,1163
+2025-12,Mata Escura,aluguel,19,19,19,2,0,548
+2025-12,Mata Escura,venda,5580,1949,5612,11,0,338
+2025-12,Matatu,aluguel,16,13,20,3,0,686
+2025-12,Matatu,venda,4825,3563,5250,20,0,437
+2025-12,Monte Serrat,venda,,,,1,0,675
+2025-12,MUSSURUNGA,aluguel,28,28,28,2,0,61
+2025-12,MUSSURUNGA,venda,1927,1927,1927,2,0,617
+2025-12,Mussurunga I,aluguel,,,,2,0,974
+2025-12,Mussurunga I,venda,3753,3642,3872,4,0,1283
+2025-12,Mussurunga II,venda,6422,6300,6422,6,0,358
+2025-12,Narandiba,aluguel,54,46,57,3,0,95
+2025-12,Narandiba,venda,7481,6439,7760,8,1,405
+2025-12,Nazaré,aluguel,36,36,36,8,0,201
+2025-12,Nazaré,venda,3355,3004,3728,30,0,670
+2025-12,Neves (Ilha de Maré),venda,145,145,145,1,0,1018
+2025-12,Nordeste de Amaralina,venda,3011,3011,3011,1,0,197
+2025-12,Nova Brasília,venda,4295,3766,4561,14,0,562
+2025-12,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,551
+2025-12,Novo Horizonte,venda,5793,5492,5816,7,0,565
+2025-12,Novo Marotinho,venda,,,,1,0,526
+2025-12,Ondina,aluguel,185,158,224,202,5,2316
+2025-12,Ondina,venda,11253,8386,16815,158,3,473
+2025-12,Paralela,aluguel,70,67,77,18,1,247
+2025-12,Paralela,venda,9104,8101,11286,117,4,361
+2025-12,Paripe,venda,,,,2,0,1485
+2025-12,Parque Bela Vista,aluguel,52,42,64,13,1,276
+2025-12,Parque Bela Vista,venda,7033,4962,8580,64,4,643
+2025-12,Patamares,aluguel,71,62,76,17,3,194
+2025-12,Patamares,venda,10092,8978,11524,369,15,319
+2025-12,Pau da Lima,aluguel,41,41,41,1,0,782
+2025-12,Pau da Lima,venda,2749,2749,2749,3,0,797
+2025-12,Pau Miúdo,venda,4658,3969,5347,2,1,388
+2025-12,Pernambués,venda,4974,3020,6236,31,0,893
+2025-12,Pero Vaz,aluguel,42,42,42,1,0,286
+2025-12,Pero Vaz,venda,,,,2,0,1062
+2025-12,Piatã,aluguel,43,38,48,8,1,162
+2025-12,Piatã,venda,6725,6003,9336,312,8,407
+2025-12,Pirajá,aluguel,40,40,40,1,0,1611
+2025-12,Pirajá,venda,5417,4563,5745,10,0,1231
+2025-12,Pituaçu,aluguel,70,64,72,4,1,30
+2025-12,Pituaçu,venda,9871,8294,11648,145,4,432
+2025-12,Pituba,aluguel,57,37,68,38,3,537
+2025-12,Pituba,venda,7753,5715,9668,562,27,345
+2025-12,Plataforma,venda,2198,2198,2198,1,0,1398
+2025-12,Politeama,aluguel,28,28,28,1,0,1504
+2025-12,Politeama,venda,2966,2453,3956,6,0,383
+2025-12,Porto Seco Pirajá,aluguel,9,7,10,3,2,680
+2025-12,Porto Seco Pirajá,venda,6583,6240,6681,6,0,611
+2025-12,Praia do Flamengo,aluguel,34,34,34,1,0,48
+2025-12,Praia do Flamengo,venda,6500,5166,8143,77,3,404
+2025-12,Praia Grande,venda,3833,3833,3833,3,0,993
+2025-12,Resgate,venda,3945,3945,3945,2,0,1352
+2025-12,Retiro,aluguel,64,64,64,1,0,573
+2025-12,Retiro,venda,5730,5240,6220,2,0,693
+2025-12,Ribeira,venda,2037,1899,2175,6,0,856
+2025-12,Rio Vermelho,aluguel,67,41,117,25,1,976
+2025-12,Rio Vermelho,venda,8595,5849,11062,181,4,443
+2025-12,Roma,aluguel,19,19,19,1,0,245
+2025-12,Roma,venda,2083,2083,2083,2,0,895
+2025-12,Saboeiro,aluguel,31,31,31,2,0,464
+2025-12,Saboeiro,venda,6253,3983,6708,8,1,667
+2025-12,Santa Mônica,venda,,,,1,0,1151
+2025-12,Santa Teresa,venda,7748,6925,9931,20,0,748
+2025-12,Santo Antônio,aluguel,42,42,42,3,0,86
+2025-12,Santo Antônio,venda,6818,6818,6818,1,0,1120
+2025-12,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,894
+2025-12,São Caetano,venda,2301,1991,2387,5,0,560
+2025-12,São Cristóvão,aluguel,45,29,69,8,0,538
+2025-12,São Cristóvão,venda,5914,4609,6231,30,0,677
+2025-12,São João do Cabrito,venda,,,,1,0,1491
+2025-12,São Marcos,venda,3756,3254,4605,5,0,692
+2025-12,São Rafael,venda,5549,4578,7193,10,0,237
+2025-12,São Tomé,venda,844,844,844,1,0,867
+2025-12,Saúde,venda,3126,3055,3196,4,0,602
+2025-12,Sete de Abril,venda,3300,3300,3300,3,0,476
+2025-12,Stella Maris,aluguel,43,40,49,9,1,461
+2025-12,Stella Maris,venda,7147,5452,9044,151,7,361
+2025-12,Stiep,aluguel,55,46,64,3,0,88
+2025-12,Stiep,venda,7221,6089,8393,62,1,381
+2025-12,Sussuarana,aluguel,22,22,22,1,0,193
+2025-12,Sussuarana,venda,4476,2663,5663,19,0,514
+2025-12,Tancredo Neves,aluguel,34,34,34,1,0,2290
+2025-12,Tancredo Neves,venda,2517,2338,2734,2,0,465
+2025-12,Tororó,aluguel,28,28,28,1,0,729
+2025-12,Tororó,venda,2459,2459,2459,3,0,1784
+2025-12,Trobogy,aluguel,90,87,92,2,0,32
+2025-12,Trobogy,venda,7392,3454,8386,17,3,401
+2025-12,Uruguai,aluguel,150,150,150,1,0,50
+2025-12,Uruguai,venda,1484,1484,1484,2,0,1051
+2025-12,Vale dos Lagos,venda,2947,2947,2947,2,0,381
+2025-12,Valéria,aluguel,8,8,8,2,0,797
+2025-12,Valéria,venda,804,804,804,2,0,808
+2025-12,Vila Canária,venda,5129,4303,5868,4,0,1298
+2025-12,Vila Laura,aluguel,,,,3,0,977
+2025-12,Vila Laura,venda,5453,3965,8736,61,6,476
+2025-12,Vila Ruy Barbosa,aluguel,13,13,13,1,0,50
+2025-12,Vila Ruy Barbosa,venda,1867,1500,2005,5,0,782
+2025-12,Vitória,aluguel,154,136,166,15,1,1670
+2025-12,Vitória,venda,17677,12323,24030,64,2,319
+2026-01,Acupe de Brotas,aluguel,55,55,55,4,0,717
+2026-01,Acupe de Brotas,venda,5477,4078,7339,19,1,570
+2026-01,Águas Claras,venda,1600,1600,1600,1,0,2139
+2026-01,ALPHAVILLE2,venda,5979,5829,6219,12,3,475
+2026-01,Alphaville I,aluguel,67,62,76,25,3,341
+2026-01,Alphaville I,venda,10865,9645,12137,203,25,292
+2026-01,Alphaville II,aluguel,46,43,47,7,3,269
+2026-01,Alphaville II,venda,7657,6697,8341,113,5,337
+2026-01,Alto das Pombas,venda,5569,5569,5569,2,0,635
+2026-01,Alto do Cabrito,venda,1633,1633,1633,1,0,1584
+2026-01,Alto do Coqueirinho,aluguel,,,,1,0,1104
+2026-01,Alto do Coqueirinho,venda,2000,2000,2000,3,0,1205
+2026-01,Alto do Peru,venda,2320,2320,2320,3,0,164
+2026-01,Amaralina,aluguel,60,48,74,3,5,991
+2026-01,Amaralina,venda,12446,8356,13883,30,11,334
+2026-01,Aquarius,venda,9847,9140,11045,12,3,189
+2026-01,Areia Branca,venda,4007,3233,4792,12,1,537
+2026-01,Armação,aluguel,61,54,87,7,15,134
+2026-01,Armação,venda,9128,8005,11643,222,30,348
+2026-01,Arraial do Retiro,venda,2646,2644,2648,2,0,1067
+2026-01,Baixa de Quintas,aluguel,13,13,13,2,0,826
+2026-01,Baixa de Quintas,venda,1828,1828,1828,1,0,981
+2026-01,Barbalho,venda,3811,3262,4614,5,0,769
+2026-01,Barra,aluguel,159,117,200,252,46,2009
+2026-01,Barra,venda,21141,16321,24054,282,49,401
+2026-01,Barragem de Ipitanga,venda,393,393,393,1,0,918
+2026-01,Barreiras,aluguel,11,11,11,1,0,80
+2026-01,Barreiras,venda,2500,2500,2500,2,0,819
+2026-01,Barris,aluguel,38,38,38,1,1,274
+2026-01,Barris,venda,3422,3410,3433,4,2,1178
+2026-01,Barroquinha,venda,,,,1,0,1745
+2026-01,Boa Viagem,venda,2579,2579,2579,1,0,774
+2026-01,Boa Vista De Brotas,venda,6209,5865,6553,2,1,120
+2026-01,Boa Vista de São Caetano,venda,,,,1,0,906
+2026-01,Boca da Mata,aluguel,23,23,23,1,0,53
+2026-01,Boca da Mata,venda,1595,1595,1595,2,0,1318
+2026-01,Boca da Mata de Valéria,venda,1800,1800,1800,1,0,1523
+2026-01,Boca do Rio,aluguel,18,18,18,1,0,315
+2026-01,Boca do Rio,venda,5980,5648,6180,7,4,1211
+2026-01,Bonfim,venda,4046,3319,4773,4,1,574
+2026-01,Brotas,aluguel,23,23,23,6,9,881
+2026-01,Brotas,venda,4925,3902,7150,73,13,423
+2026-01,Cabula,aluguel,29,29,29,1,1,8
+2026-01,Cabula,venda,6142,4371,7214,41,6,642
+2026-01,Cabula VI,aluguel,24,24,24,1,1,360
+2026-01,Cabula VI,venda,2526,2357,2931,10,0,358
+2026-01,caixa d´agua,aluguel,,,,1,0,1766
+2026-01,caixa d´agua,venda,1833,1833,1833,1,1,1492
+2026-01,Cajazeiras,venda,4062,3515,4684,6,0,1119
+2026-01,Cajazeiras VIII,venda,4688,4688,4688,3,0,1574
+2026-01,Cajazeiras XI,venda,3750,3750,3750,3,0,1219
+2026-01,Calçada,venda,1529,1529,1529,1,2,1295
+2026-01,Caminho das Árvores,aluguel,73,60,95,44,21,221
+2026-01,Caminho das Árvores,venda,10388,7995,12829,406,62,371
+2026-01,Caminho de Areia,venda,3428,3381,3481,3,0,295
+2026-01,Campinas de Brotas,venda,6822,6235,8079,3,0,428
+2026-01,Campinas de Pirajá,aluguel,4,4,4,1,0,205
+2026-01,Campo Grande,aluguel,170,159,184,9,4,2709
+2026-01,Campo Grande,venda,5440,5041,6601,9,9,624
+2026-01,Canabrava,aluguel,36,36,36,1,0,175
+2026-01,Canabrava,venda,2870,2800,3058,12,4,227
+2026-01,Candeal,aluguel,37,37,37,2,9,59
+2026-01,Candeal,venda,7127,5526,7964,83,20,482
+2026-01,Canela,aluguel,18,15,22,3,3,1
+2026-01,Canela,venda,5647,4223,9276,44,8,451
+2026-01,Capelinha,venda,1204,1204,1204,1,0,1004
+2026-01,Cassange,venda,2648,2578,2718,4,0,308
+2026-01,Castelo Branco,venda,5357,5111,6037,11,0,735
+2026-01,Centro,aluguel,31,31,31,1,4,933
+2026-01,Centro,venda,2983,2469,4523,15,7,673
+2026-01,Centro Administrativo da Bahia,venda,,,,1,0,246
+2026-01,Centro Histórico,venda,4869,4779,4892,4,1,86
+2026-01,Chame-Chame,aluguel,27,16,41,3,2,1032
+2026-01,Chame-Chame,venda,5680,5407,7984,10,6,546
+2026-01,Chapada do Rio Vermelho,venda,1633,1633,1633,2,0,1250
+2026-01,Cidade Jardim,aluguel,20,18,21,2,2,1
+2026-01,Cidade Jardim,venda,8518,7460,10019,40,10,340
+2026-01,Cidade Nova,aluguel,25,25,25,1,1,1
+2026-01,Cidade Nova,venda,1331,1270,1392,1,2,885
+2026-01,Comércio,aluguel,27,23,31,5,0,630
+2026-01,Comércio,venda,8965,8451,14919,16,0,433
+2026-01,Corredor Da Vitória,venda,14842,11864,24490,4,0,148
+2026-01,Cosme de Farias,venda,4548,4457,4736,5,1,528
+2026-01,Costa Azul,aluguel,42,41,49,5,6,176
+2026-01,Costa Azul,venda,7336,4887,9690,110,24,467
+2026-01,Coutos,venda,1101,1101,1101,1,0,393
+2026-01,Curuzu,venda,,,,2,0,1491
+2026-01,Daniel Lisboa,aluguel,,,,1,1,55
+2026-01,Daniel Lisboa,venda,4920,4800,5648,7,0,1283
+2026-01,Dois de Julho,aluguel,43,43,2623,2,5,1398
+2026-01,Dois de Julho,venda,9328,5305,11727,18,10,830
+2026-01,Dom Avelar,venda,5328,5214,5442,2,0,913
+2026-01,Doron,venda,2944,2917,2972,5,0,956
+2026-01,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1029
+2026-01,Engenho Velho de Brotas,aluguel,21,21,21,1,1,1059
+2026-01,Engenho Velho de Brotas,venda,2850,2530,3153,16,5,871
+2026-01,Fazenda Grande 2,venda,4404,4214,4593,3,0,1521
+2026-01,Fazenda Grande do Retiro,venda,1288,1288,1288,6,2,1079
+2026-01,Fazenda Grande I,venda,4022,4022,4022,5,0,1070
+2026-01,Fazenda Grande III,venda,,,,1,0,827
+2026-01,Fazenda Grande IV,venda,4260,3954,4566,4,0,104
+2026-01,Federação,aluguel,49,49,49,4,3,408
+2026-01,Federação,venda,8389,6540,9976,53,12,317
+2026-01,Garcia,aluguel,14,14,14,1,2,3
+2026-01,Garcia,venda,4488,3462,6601,11,1,472
+2026-01,Graça,aluguel,126,86,150,23,9,1404
+2026-01,Graça,venda,6195,4748,11582,136,28,363
+2026-01,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,1,1,220
+2026-01,HORTO BELA VISTA,aluguel,34,34,34,1,1,1
+2026-01,HORTO BELA VISTA,venda,7724,7400,8548,45,1,603
+2026-01,Horto Florestal,aluguel,108,77,133,8,5,184
+2026-01,Horto Florestal,venda,12809,10928,14566,289,40,402
+2026-01,IAPI,aluguel,,,,1,0,3596
+2026-01,IAPI,venda,3902,3191,4843,6,2,964
+2026-01,Iguatemi,aluguel,19,19,19,1,1,1
+2026-01,Iguatemi,venda,7276,6749,7804,2,1,1461
+2026-01,Imbuí,aluguel,43,39,48,6,4,185
+2026-01,Imbuí,venda,7094,6092,8184,172,36,450
+2026-01,Ipitanga,venda,4724,4724,4724,1,0,135
+2026-01,Itaigara,aluguel,51,40,62,12,12,273
+2026-01,Itaigara,venda,8213,6229,10761,148,25,349
+2026-01,Itapuã,aluguel,99,93,109,13,4,129
+2026-01,Itapuã,venda,7119,5091,10292,162,17,454
+2026-01,Jaguaribe,aluguel,76,66,83,7,6,158
+2026-01,Jaguaribe,venda,11082,9907,12849,160,9,416
+2026-01,Jaguaripe I,venda,,,,2,0,1401
+2026-01,Jardim Apipema,aluguel,36,22,37,11,2,328
+2026-01,Jardim Apipema,venda,6529,5274,8327,54,12,420
+2026-01,Jardim Armacao,venda,8367,8066,8969,14,3,291
+2026-01,Jardim Cajazeiras,venda,5341,4871,5579,5,1,1171
+2026-01,Jardim das Margaridas,aluguel,30,30,30,2,1,409
+2026-01,Jardim das Margaridas,venda,4638,4072,5010,61,3,797
+2026-01,Jardim Nova Esperança,venda,3304,3119,3589,7,1,951
+2026-01,Jardim Placaford,aluguel,26,26,26,1,0,192
+2026-01,Jardim Placaford,venda,3395,3072,3940,9,1,399
+2026-01,Jardim Santo Inácio,venda,2667,2583,2750,1,2,3
+2026-01,Jardim Tropical,venda,5638,5606,5669,3,0,401
+2026-01,Liberdade,aluguel,60,53,68,2,1,937
+2026-01,Liberdade,venda,2875,2438,2985,7,0,843
+2026-01,Lobato,aluguel,,,,2,0,925
+2026-01,Lobato,venda,1129,1129,1129,1,0,222
+2026-01,Luís Anselmo,aluguel,68,60,77,2,1,132
+2026-01,Luís Anselmo,venda,7766,7633,8475,4,1,220
+2026-01,Luiz Anselmo,aluguel,14,14,14,2,2,1
+2026-01,Luiz Anselmo,venda,5940,3963,7778,12,2,655
+2026-01,Macaúbas,venda,2273,2273,2273,3,1,499
+2026-01,Marechal Rondon,venda,2529,2529,2529,1,0,852
+2026-01,Mares,aluguel,34,34,34,2,1,102
+2026-01,Mares,venda,1980,1980,1980,2,0,439
+2026-01,Massaranduba,venda,,,,2,0,1094
+2026-01,Mata Escura,aluguel,19,19,19,2,0,579
+2026-01,Mata Escura,venda,5580,1949,5612,11,1,362
+2026-01,Matatu,aluguel,17,13,20,2,3,977
+2026-01,Matatu,venda,4677,3077,5340,21,9,443
+2026-01,Monte Serrat,venda,,,,1,0,706
+2026-01,MUSSURUNGA,aluguel,28,28,28,2,0,92
+2026-01,MUSSURUNGA,venda,1927,1927,1927,2,0,648
+2026-01,Mussurunga I,aluguel,,,,2,0,1005
+2026-01,Mussurunga I,venda,3753,3642,3872,4,0,1314
+2026-01,Mussurunga II,venda,6422,6300,6422,6,0,389
+2026-01,Narandiba,aluguel,55,51,56,2,0,171
+2026-01,Narandiba,venda,7557,6268,8135,8,1,444
+2026-01,Nazaré,aluguel,36,36,36,8,0,232
+2026-01,Nazaré,venda,3295,2975,3688,31,2,688
+2026-01,Neves (Ilha de Maré),venda,145,145,145,1,0,1049
+2026-01,Nordeste de Amaralina,venda,3011,3011,3011,1,0,228
+2026-01,Nova Brasília,venda,4261,3725,4561,14,1,581
+2026-01,Nova Brasília de Itapuã,venda,2623,2623,2623,1,1,469
+2026-01,Novo Horizonte,venda,5793,5492,5816,7,0,596
+2026-01,Novo Marotinho,venda,2114,1920,2307,1,2,532
+2026-01,Ondina,aluguel,187,159,224,209,31,2263
+2026-01,Ondina,venda,11301,8365,17114,158,43,488
+2026-01,Paralela,aluguel,71,66,78,20,7,228
+2026-01,Paralela,venda,9061,8045,11163,116,19,366
+2026-01,Paripe,venda,,,,2,0,1460
+2026-01,Parque Bela Vista,aluguel,49,40,64,13,6,291
+2026-01,Parque Bela Vista,venda,7085,5166,8620,68,7,631
+2026-01,Patamares,aluguel,68,59,74,15,9,214
+2026-01,Patamares,venda,10001,8984,11578,346,42,327
+2026-01,Pau da Lima,aluguel,41,41,41,1,0,813
+2026-01,Pau da Lima,venda,2749,2749,2749,3,0,828
+2026-01,Pau Miúdo,venda,6483,4705,8261,3,0,325
+2026-01,Pernambués,venda,4949,3083,6199,29,3,945
+2026-01,Pero Vaz,aluguel,42,42,42,1,0,317
+2026-01,Pero Vaz,venda,1000,1000,1000,2,1,963
+2026-01,Piatã,aluguel,47,39,58,11,8,132
+2026-01,Piatã,venda,6748,6014,9366,314,36,421
+2026-01,Pirajá,aluguel,40,40,40,1,0,1642
+2026-01,Pirajá,venda,5418,4546,5748,10,0,1277
+2026-01,Pituaçu,aluguel,73,69,86,6,3,45
+2026-01,Pituaçu,venda,9770,8198,11599,137,16,438
+2026-01,Pituba,aluguel,51,36,64,46,68,485
+2026-01,Pituba,venda,7727,5678,9713,565,148,352
+2026-01,Plataforma,venda,2198,2198,2198,1,0,1429
+2026-01,Politeama,aluguel,28,28,28,1,0,1535
+2026-01,Politeama,venda,2993,2470,3921,6,2,378
+2026-01,Porto Seco Pirajá,aluguel,18,12,20,4,0,451
+2026-01,Porto Seco Pirajá,venda,6583,6240,6681,6,1,603
+2026-01,Praia do Flamengo,aluguel,33,33,34,4,7,32
+2026-01,Praia do Flamengo,venda,6343,5098,8051,79,14,401
+2026-01,Praia Grande,venda,3833,3833,3833,3,0,1024
+2026-01,Resgate,venda,3956,3938,3973,2,1,1353
+2026-01,Retiro,aluguel,64,64,64,1,0,604
+2026-01,Retiro,venda,5730,5240,6220,2,0,724
+2026-01,Ribeira,venda,1978,1870,2139,5,2,806
+2026-01,Rio Vermelho,aluguel,64,41,103,29,21,881
+2026-01,Rio Vermelho,venda,8551,5807,11166,185,36,458
+2026-01,Roma,aluguel,19,19,19,1,0,276
+2026-01,Roma,venda,2083,2083,2083,2,0,918
+2026-01,Saboeiro,aluguel,31,31,31,2,0,455
+2026-01,Saboeiro,venda,6164,3676,6607,8,1,720
+2026-01,Santa Cruz,venda,4395,4131,4660,2,2,1
+2026-01,Santa Mônica,venda,,,,1,0,1178
+2026-01,Santa Teresa,venda,7575,6844,9459,19,2,807
+2026-01,Santo Antônio,aluguel,41,41,41,3,2,114
+2026-01,Santo Antônio,venda,6818,6818,6818,1,0,1151
+2026-01,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,1,795
+2026-01,São Caetano,venda,2301,1991,2387,5,0,591
+2026-01,São Cristóvão,aluguel,51,30,72,9,1,534
+2026-01,São Cristóvão,venda,5868,4589,6151,28,3,700
+2026-01,São João do Cabrito,venda,,,,1,0,1522
+2026-01,São Marcos,venda,4089,3518,4948,4,1,686
+2026-01,São Rafael,venda,5931,4624,7222,11,2,253
+2026-01,São Tomé,venda,844,844,844,1,0,898
+2026-01,Saúde,venda,3126,3055,3196,4,0,633
+2026-01,Sete de Abril,venda,5383,5383,5383,2,0,576
+2026-01,Stella Maris,aluguel,45,42,51,10,3,450
+2026-01,Stella Maris,venda,7133,5319,9026,146,24,381
+2026-01,Stiep,aluguel,55,49,62,3,3,120
+2026-01,Stiep,venda,7115,6032,8380,63,15,381
+2026-01,Sussuarana,aluguel,22,22,22,1,1,216
+2026-01,Sussuarana,venda,4765,2676,5895,18,2,528
+2026-01,Tancredo Neves,aluguel,34,34,34,1,0,2321
+2026-01,Tancredo Neves,venda,2495,2328,2663,2,0,501
+2026-01,Tororó,aluguel,28,28,28,1,0,760
+2026-01,Tororó,venda,2305,2305,2305,3,0,1898
+2026-01,Trobogy,aluguel,78,75,81,1,1,47
+2026-01,Trobogy,venda,7239,3549,8372,19,6,384
+2026-01,Uruguai,aluguel,150,150,150,1,0,81
+2026-01,Uruguai,venda,1484,1484,1484,2,0,1082
+2026-01,Vale dos Lagos,venda,2958,2952,2963,2,1,359
+2026-01,Valéria,aluguel,8,8,8,2,0,828
+2026-01,Valéria,venda,781,769,792,2,1,821
+2026-01,Vila Canária,venda,5548,4836,5926,3,0,1597
+2026-01,Vila Laura,aluguel,15,14,16,4,5,774
+2026-01,Vila Laura,venda,5348,3762,8680,65,13,474
+2026-01,Vila Ruy Barbosa,aluguel,13,13,13,1,0,68
+2026-01,Vila Ruy Barbosa,venda,1867,1701,1929,4,0,908
+2026-01,Vitória,aluguel,154,135,165,15,3,1627
+2026-01,Vitória,venda,17514,12670,22978,63,11,322
+2026-02,Acupe de Brotas,aluguel,55,55,55,4,0,747
+2026-02,Acupe de Brotas,venda,5488,4166,7524,19,2,532
+2026-02,Águas Claras,venda,1600,1600,1600,1,0,2169
+2026-02,ALPHAVILLE2,venda,6097,5829,6219,13,0,454
+2026-02,Alphaville I,aluguel,65,61,72,26,3,340
+2026-02,Alphaville I,venda,10896,9612,12199,200,4,303
+2026-02,Alphaville II,aluguel,45,43,46,9,1,246
+2026-02,Alphaville II,venda,7650,6718,8313,115,1,354
+2026-02,Alto das Pombas,venda,5569,5569,5569,2,0,665
+2026-02,Alto do Cabrito,venda,1633,1633,1633,1,0,1614
+2026-02,Alto do Coqueirinho,aluguel,,,,1,0,1134
+2026-02,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1338
+2026-02,Alto do Peru,venda,2320,2320,2320,3,0,194
+2026-02,Amaralina,aluguel,20,16,26,7,0,392
+2026-02,Amaralina,venda,12151,3688,13664,37,2,276
+2026-02,Aquarius,venda,9377,8877,11101,12,0,191
+2026-02,Areia Branca,venda,4183,3843,4827,11,0,628
+2026-02,Armação,aluguel,29,25,47,17,1,40
+2026-02,Armação,venda,8913,7659,11219,230,18,333
+2026-02,Arraial do Retiro,venda,2642,2642,2642,2,0,1155
+2026-02,Baixa de Quintas,aluguel,13,13,13,2,0,856
+2026-02,Baixa de Quintas,venda,1828,1828,1828,1,0,1011
+2026-02,Barbalho,venda,3930,3384,4769,4,0,721
+2026-02,Barra,aluguel,152,62,196,286,2,1795
+2026-02,Barra,venda,92555,86812,96126,303,16,372
+2026-02,Barragem de Ipitanga,venda,393,393,393,1,0,948
+2026-02,Barreiras,aluguel,11,11,11,1,0,110
+2026-02,Barreiras,venda,2500,2500,2500,2,0,849
+2026-02,Barris,aluguel,38,38,38,2,0,165
+2026-02,Barris,venda,3734,3560,3909,5,0,677
+2026-02,Barroquinha,venda,,,,1,0,1775
+2026-02,Boa Viagem,venda,2579,2579,2579,1,0,804
+2026-02,Boa Vista De Brotas,venda,5774,5213,6336,2,0,117
+2026-02,Boa Vista de São Caetano,venda,,,,1,0,936
+2026-02,Boca da Mata,aluguel,23,23,23,1,0,83
+2026-02,Boca da Mata,venda,1595,1595,1595,2,0,1348
+2026-02,Boca do Rio,aluguel,26,25,27,2,3,196
+2026-02,Boca do Rio,venda,4962,4005,6187,9,1,930
+2026-02,Bonfim,venda,4046,3319,4773,5,0,492
+2026-02,Brotas,aluguel,19,18,22,14,0,358
+2026-02,Brotas,venda,4870,3496,6950,81,11,391
+2026-02,Cabula,aluguel,,,,1,1,11
+2026-02,Cabula,venda,5837,4480,7135,40,3,659
+2026-02,Cabula VI,aluguel,22,22,22,1,0,333
+2026-02,Cabula VI,venda,2539,2347,2936,9,0,294
+2026-02,caixa d´agua,aluguel,,,,1,0,1796
+2026-02,caixa d´agua,venda,2480,2477,2483,2,2,11
+2026-02,Cajazeiras,venda,4062,3515,4684,6,0,1149
+2026-02,Cajazeiras VIII,venda,4688,4688,4688,2,0,1641
+2026-02,Cajazeiras XI,venda,3750,3750,3750,3,0,1249
+2026-02,Calçada,venda,1589,1589,1589,3,0,472
+2026-02,Caminho das Árvores,aluguel,67,53,92,60,16,171
+2026-02,Caminho das Árvores,venda,10434,7986,12893,422,37,356
+2026-02,Caminho de Areia,venda,3387,3357,3417,3,0,330
+2026-02,Campinas de Brotas,venda,6822,6235,8079,3,0,458
+2026-02,Campinas de Pirajá,aluguel,4,4,4,1,0,235
+2026-02,Campo Grande,aluguel,164,62,171,13,0,2000
+2026-02,Campo Grande,venda,5162,4288,5656,16,0,354
+2026-02,Canabrava,venda,2855,2460,3203,14,0,183
+2026-02,Candeal,aluguel,15,12,30,11,2,21
+2026-02,Candeal,venda,6846,5001,7908,92,7,424
+2026-02,Canela,aluguel,18,15,22,3,0,16
+2026-02,Canela,venda,5257,4092,9265,47,2,417
+2026-02,Capelinha,venda,1204,1204,1204,1,0,1034
+2026-02,Cassange,venda,2862,2764,2922,4,1,315
+2026-02,Castelo Branco,venda,5357,5111,6037,11,0,765
+2026-02,Centro,aluguel,11,11,11,4,0,14
+2026-02,Centro,venda,3222,2351,3977,23,3,444
+2026-02,Centro Administrativo da Bahia,venda,,,,1,0,276
+2026-02,Centro Histórico,venda,4897,4329,4943,5,0,99
+2026-02,Chame-Chame,aluguel,26,16,41,4,0,693
+2026-02,Chame-Chame,venda,5217,4110,5596,14,1,413
+2026-02,Chapada do Rio Vermelho,venda,,,,1,0,874
+2026-02,Cidade Jardim,aluguel,20,19,22,2,1,15
+2026-02,Cidade Jardim,venda,8335,7234,9609,45,8,292
+2026-02,Cidade Nova,venda,3104,2157,4052,3,0,329
+2026-02,Comércio,aluguel,28,23,33,4,0,481
+2026-02,Comércio,venda,9131,8434,14947,16,0,464
+2026-02,Corredor Da Vitória,venda,14926,11711,25440,4,0,180
+2026-02,Cosme de Farias,venda,4288,4181,4484,6,0,473
+2026-02,Costa Azul,aluguel,37,34,41,9,0,125
+2026-02,Costa Azul,venda,6537,4602,8962,118,10,434
+2026-02,Coutos,venda,1101,1101,1101,1,0,423
+2026-02,Curuzu,venda,,,,2,0,1521
+2026-02,Daniel Lisboa,aluguel,,,,1,0,23
+2026-02,Daniel Lisboa,venda,4920,4800,5648,7,0,1313
+2026-02,Dois de Julho,aluguel,3603,1817,41101,5,0,492
+2026-02,Dois de Julho,venda,3210,2320,10758,26,0,582
+2026-02,Dom Avelar,venda,5328,5214,5442,2,0,943
+2026-02,Doron,venda,3030,2923,3480,5,2,952
+2026-02,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1059
+2026-02,Engenho Velho de Brotas,aluguel,17,15,19,2,0,630
+2026-02,Engenho Velho de Brotas,venda,2789,2391,3162,20,2,665
+2026-02,Fazenda Grande 2,venda,4404,4214,4593,3,0,1551
+2026-02,Fazenda Grande do Retiro,venda,1288,1288,1288,7,0,796
+2026-02,Fazenda Grande I,venda,3992,3976,4007,5,1,1080
+2026-02,Fazenda Grande IV,venda,4260,3954,4566,4,0,134
+2026-02,Federação,aluguel,37,37,37,7,0,283
+2026-02,Federação,venda,7984,4831,9711,55,4,299
+2026-02,Garcia,aluguel,14,14,14,1,0,14
+2026-02,Garcia,venda,4587,3664,6123,12,0,468
+2026-02,Graça,aluguel,98,26,138,32,3,1026
+2026-02,Graça,venda,6208,4627,11522,146,10,327
+2026-02,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,137
+2026-02,HORTO BELA VISTA,aluguel,34,34,34,1,0,16
+2026-02,HORTO BELA VISTA,venda,7774,7441,8601,42,4,637
+2026-02,Horto Florestal,aluguel,79,47,124,12,2,147
+2026-02,Horto Florestal,venda,12767,10852,14628,295,13,398
+2026-02,IAPI,aluguel,,,,1,0,3626
+2026-02,IAPI,venda,3567,2981,4640,8,1,769
+2026-02,Iguatemi,aluguel,19,19,19,1,0,14
+2026-02,Iguatemi,venda,6346,5389,7340,3,0,1021
+2026-02,Imbuí,aluguel,47,38,52,7,3,181
+2026-02,Imbuí,venda,6896,5918,8115,188,26,411
+2026-02,Ipitanga,venda,4724,4724,4724,1,0,165
+2026-02,Itaigara,aluguel,41,30,53,21,1,179
+2026-02,Itaigara,venda,8180,6338,10873,154,14,336
+2026-02,Itapuã,aluguel,92,70,100,15,0,121
+2026-02,Itapuã,venda,7143,4730,10105,173,20,434
+2026-02,Jaguaribe,aluguel,78,72,83,8,1,82
+2026-02,Jaguaribe,venda,11250,10014,13062,155,13,421
+2026-02,Jaguaripe I,venda,,,,2,0,1431
+2026-02,Jardim Apipema,aluguel,34,18,37,13,0,313
+2026-02,Jardim Apipema,venda,5893,4681,8332,56,3,376
+2026-02,Jardim Armacao,venda,8489,7912,9074,17,5,256
+2026-02,Jardim Cajazeiras,venda,5250,3978,5444,6,0,1014
+2026-02,Jardim das Margaridas,aluguel,30,30,30,1,0,773
+2026-02,Jardim das Margaridas,venda,4571,4003,5000,58,0,836
+2026-02,Jardim Nova Esperança,venda,3293,2971,3635,9,1,788
+2026-02,Jardim Placaford,aluguel,26,26,26,1,0,222
+2026-02,Jardim Placaford,venda,3740,3234,4114,11,5,292
+2026-02,Jardim Santo Inácio,venda,3250,2875,3625,2,0,20
+2026-02,Jardim Tropical,venda,5504,5197,5622,5,2,297
+2026-02,Liberdade,aluguel,98,71,124,2,0,797
+2026-02,Liberdade,venda,2875,2438,2985,6,0,924
+2026-02,Lobato,aluguel,,,,2,0,955
+2026-02,Lobato,venda,1129,1129,1129,1,0,252
+2026-02,Luís Anselmo,aluguel,54,45,63,2,0,107
+2026-02,Luís Anselmo,venda,7421,7400,7484,2,1,60
+2026-02,Luiz Anselmo,aluguel,14,14,14,2,0,14
+2026-02,Luiz Anselmo,venda,5865,3274,7408,14,1,574
+2026-02,Macaúbas,venda,2273,2273,2273,4,0,407
+2026-02,Marechal Rondon,venda,2529,2529,2529,1,0,882
+2026-02,Mares,aluguel,23,23,23,3,0,95
+2026-02,Mares,venda,1980,1980,1980,2,0,469
+2026-02,Massaranduba,venda,,,,1,0,837
+2026-02,Mata Escura,aluguel,19,19,19,2,0,609
+2026-02,Mata Escura,venda,5580,1949,5612,11,1,389
+2026-02,Matatu,aluguel,21,18,24,5,1,324
+2026-02,Matatu,venda,4397,2821,5153,27,2,356
+2026-02,Monte Serrat,venda,3554,3554,3554,1,1,722
+2026-02,MUSSURUNGA,aluguel,26,23,29,3,1,88
+2026-02,MUSSURUNGA,venda,1927,1927,1927,2,0,678
+2026-02,Mussurunga I,aluguel,,,,2,0,1035
+2026-02,Mussurunga I,venda,3753,3642,3872,4,0,1344
+2026-02,Mussurunga II,venda,6422,6300,6422,6,0,419
+2026-02,Narandiba,venda,6983,5370,7945,10,2,384
+2026-02,Nazaré,aluguel,36,36,36,7,0,280
+2026-02,Nazaré,venda,3228,2934,3624,32,0,688
+2026-02,Neves (Ilha de Maré),venda,145,145,145,1,0,1079
+2026-02,Nordeste de Amaralina,venda,3011,3011,3011,1,0,249
+2026-02,Nova Brasília,venda,4047,3642,4561,15,2,575
+2026-02,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,612
+2026-02,Novo Horizonte,venda,5793,5492,5816,7,0,626
+2026-02,Novo Marotinho,venda,2114,1920,2307,3,0,206
+2026-02,Ondina,aluguel,182,150,220,233,3,2059
+2026-02,Ondina,venda,10694,7026,15829,189,8,413
+2026-02,Paralela,aluguel,71,55,83,19,6,224
+2026-02,Paralela,venda,9213,8049,11029,116,7,360
+2026-02,Paripe,venda,,,,1,0,1197
+2026-02,Parque Bela Vista,aluguel,55,39,64,14,7,276
+2026-02,Parque Bela Vista,venda,7286,5086,8605,69,6,587
+2026-02,Patamares,aluguel,67,53,78,19,6,184
+2026-02,Patamares,venda,9906,8714,11579,334,42,320
+2026-02,Pau da Lima,aluguel,41,41,41,1,0,843
+2026-02,Pau da Lima,venda,2749,2749,2749,3,0,858
+2026-02,Pau Miúdo,venda,6483,4705,8261,3,0,355
+2026-02,Pernambués,aluguel,21,21,21,1,1,1
+2026-02,Pernambués,venda,5029,3128,6558,31,4,844
+2026-02,Pero Vaz,aluguel,42,42,42,1,0,347
+2026-02,Pero Vaz,venda,1000,1000,1000,3,0,809
+2026-02,Piatã,aluguel,44,38,61,12,7,104
+2026-02,Piatã,venda,6775,5948,9538,318,27,417
+2026-02,Pirajá,aluguel,40,40,40,1,0,1672
+2026-02,Pirajá,venda,5431,4383,5781,8,0,1444
+2026-02,Pituaçu,aluguel,88,79,90,5,0,56
+2026-02,Pituaçu,venda,9547,7968,11649,135,9,429
+2026-02,Pituba,aluguel,32,20,48,98,8,226
+2026-02,Pituba,venda,7097,4769,9358,619,43,314
+2026-02,Plataforma,venda,2198,2198,2198,1,0,1459
+2026-02,Politeama,aluguel,28,28,28,1,0,1565
+2026-02,Politeama,venda,3464,2693,3666,7,0,261
+2026-02,Porto Seco Pirajá,aluguel,18,12,20,4,0,481
+2026-02,Porto Seco Pirajá,venda,6583,6240,6681,7,0,580
+2026-02,Praia do Flamengo,aluguel,31,30,32,9,3,31
+2026-02,Praia do Flamengo,venda,6390,5183,8016,82,6,397
+2026-02,Praia Grande,venda,3833,3833,3833,3,0,1054
+2026-02,Resgate,venda,4112,3840,4383,3,0,947
+2026-02,Retiro,aluguel,64,64,64,1,0,634
+2026-02,Retiro,venda,5730,5240,6220,2,0,754
+2026-02,Ribeira,venda,3187,2474,4718,5,0,408
+2026-02,Rio Vermelho,aluguel,47,27,79,46,3,570
+2026-02,Rio Vermelho,venda,7787,5119,10915,206,6,424
+2026-02,Roma,aluguel,19,19,19,1,0,306
+2026-02,Roma,venda,2570,2570,2570,1,1,12
+2026-02,Saboeiro,aluguel,33,32,34,2,2,68
+2026-02,Saboeiro,venda,6263,3660,6491,8,3,632
+2026-02,Santa Cruz,venda,4395,4131,4660,2,0,16
+2026-02,Santa Mônica,venda,2692,2692,2692,1,1,12
+2026-02,Santa Teresa,venda,7276,6561,9013,20,0,783
+2026-02,Santo Antônio,aluguel,31,30,32,5,0,96
+2026-02,Santo Antônio,venda,6818,6818,6818,1,0,1181
+2026-02,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,520
+2026-02,São Caetano,venda,2301,1991,2387,5,0,621
+2026-02,São Cristóvão,aluguel,45,29,69,8,0,599
+2026-02,São Cristóvão,venda,5473,4626,6150,31,2,671
+2026-02,São João do Cabrito,venda,,,,1,0,1552
+2026-02,São Marcos,venda,3505,2835,4690,4,1,441
+2026-02,São Rafael,venda,5565,4581,7254,14,3,221
+2026-02,São Tomé,venda,844,844,844,1,0,928
+2026-02,Saúde,venda,3126,3055,3196,4,0,663
+2026-02,Sete de Abril,venda,5852,5852,5852,2,1,591
+2026-02,Stella Maris,aluguel,45,43,48,10,1,442
+2026-02,Stella Maris,venda,6811,5034,8935,159,23,352
+2026-02,Stiep,aluguel,27,21,43,5,1,69
+2026-02,Stiep,venda,6816,5914,8241,71,7,340
+2026-02,Sussuarana,aluguel,22,22,22,2,0,135
+2026-02,Sussuarana,venda,5139,2651,5994,18,1,540
+2026-02,Tancredo Neves,aluguel,34,34,34,1,0,2351
+2026-02,Tancredo Neves,venda,2495,2328,2663,2,0,531
+2026-02,Tororó,aluguel,28,28,28,1,0,790
+2026-02,Tororó,venda,1865,1865,1865,2,0,2165
+2026-02,Trobogy,venda,6235,3478,8359,22,5,349
+2026-02,Uruguai,aluguel,150,150,150,1,0,111
+2026-02,Uruguai,venda,1968,1968,1968,2,1,1045
+2026-02,Vale dos Lagos,venda,2974,2961,2987,3,0,304
+2026-02,Valéria,aluguel,8,8,8,2,0,858
+2026-02,Valéria,venda,448,270,626,3,0,585
+2026-02,Vila Canária,venda,5778,5129,5959,3,0,1775
+2026-02,Vila Laura,aluguel,15,14,16,7,0,463
+2026-02,Vila Laura,venda,4360,3297,7969,69,3,457
+2026-02,Vila Ruy Barbosa,venda,1867,1867,1867,2,0,992
+2026-02,Vitória,aluguel,152,130,164,17,0,1470
+2026-02,Vitória,venda,18017,10351,23812,68,7,277
+2026-03,Acupe de Brotas,aluguel,54,54,54,4,1,746
+2026-03,Acupe de Brotas,venda,5577,4153,7554,20,1,534
+2026-03,Águas Claras,venda,1600,1600,1600,1,0,2198
+2026-03,ALPHAVILLE2,venda,6097,5829,6219,13,0,483
+2026-03,Alphaville I,aluguel,65,61,72,24,4,329
+2026-03,Alphaville I,venda,10945,9722,12233,196,4,325
+2026-03,Alphaville II,aluguel,45,43,46,8,1,271
+2026-03,Alphaville II,venda,7591,6700,8266,116,3,377
+2026-03,Alto das Pombas,venda,5569,5569,5569,2,0,694
+2026-03,Alto do Cabrito,venda,1633,1633,1633,1,0,1643
+2026-03,Alto do Coqueirinho,aluguel,,,,1,0,1163
+2026-03,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1367
+2026-03,Alto do Peru,venda,2320,2320,2320,3,0,223
+2026-03,Amaralina,aluguel,28,26,30,5,0,550
+2026-03,Amaralina,venda,12337,4404,13864,33,1,327
+2026-03,Aquarius,venda,9650,8873,11253,11,1,213
+2026-03,Areia Branca,venda,4262,3564,4833,10,1,669
+2026-03,Armação,aluguel,68,32,136,7,1,55
+2026-03,Armação,venda,8835,7726,11023,221,28,339
+2026-03,Arraial do Retiro,venda,2642,2642,2642,2,0,1184
+2026-03,Baixa de Quintas,aluguel,13,13,13,2,0,885
+2026-03,Baixa de Quintas,venda,1828,1828,1828,1,0,1040
+2026-03,Barbalho,venda,3651,3308,4116,4,1,517
+2026-03,Barra,aluguel,157,105,200,255,3,1944
+2026-03,Barra,venda,15772,10491,19111,296,32,393
+2026-03,Barragem de Ipitanga,venda,393,393,393,1,0,977
+2026-03,Barreiras,aluguel,11,11,11,1,0,137
+2026-03,Barreiras,venda,2500,2500,2500,2,0,878
+2026-03,Barris,aluguel,38,38,38,2,0,256
+2026-03,Barris,venda,3748,3559,3936,5,0,781
+2026-03,Barroquinha,venda,,,,1,0,1804
+2026-03,Boa Viagem,venda,2579,2579,2579,1,0,833
+2026-03,Boa Vista De Brotas,venda,5774,5213,6336,2,0,146
+2026-03,Boa Vista de São Caetano,venda,,,,1,0,965
+2026-03,Boca da Mata,aluguel,23,23,23,1,0,112
+2026-03,Boca da Mata,venda,1595,1595,1595,2,0,1377
+2026-03,Boca do Rio,aluguel,27,26,32,4,1,119
+2026-03,Boca do Rio,venda,5081,4109,6326,10,1,868
+2026-03,Bonfim,venda,4046,3319,4773,5,0,575
+2026-03,Brotas,aluguel,22,21,25,9,0,571
+2026-03,Brotas,venda,4821,3499,7139,84,10,389
+2026-03,Cabula,aluguel,66,64,68,1,2,15
+2026-03,Cabula,venda,5866,4382,7124,38,4,702
+2026-03,Cabula VI,aluguel,25,25,25,1,0,431
+2026-03,Cabula VI,venda,2465,2309,2891,8,0,317
+2026-03,caixa d´agua,aluguel,,,,1,0,1825
+2026-03,caixa d´agua,venda,3195,3150,3241,3,0,26
+2026-03,Cajazeiras,aluguel,59,59,59,1,1,13
+2026-03,Cajazeiras,venda,4062,3515,4684,6,0,1178
+2026-03,Cajazeiras VIII,venda,4688,4688,4688,2,0,1670
+2026-03,Cajazeiras XI,venda,3750,3750,3750,3,0,1278
+2026-03,Calçada,venda,1589,1589,1589,3,0,501
+2026-03,Caminho das Árvores,aluguel,70,52,94,60,15,184
+2026-03,Caminho das Árvores,venda,10626,8174,12953,414,38,366
+2026-03,Caminho de Areia,venda,3387,3357,3417,3,0,359
+2026-03,Campinas de Brotas,venda,6822,6235,8079,3,0,487
+2026-03,Campinas de Pirajá,aluguel,4,4,4,1,0,264
+2026-03,Campo Grande,aluguel,168,149,181,9,0,2672
+2026-03,Campo Grande,venda,5142,4558,5596,15,2,410
+2026-03,Canabrava,venda,2855,2601,3330,11,0,229
+2026-03,Candeal,aluguel,23,20,34,7,3,33
+2026-03,Candeal,venda,6649,4985,7940,86,3,455
+2026-03,Canela,aluguel,18,16,22,3,0,45
+2026-03,Canela,venda,5656,4202,9061,43,3,433
+2026-03,Capelinha,venda,1204,1204,1204,1,0,1063
+2026-03,Cassange,venda,3314,3158,3351,5,0,298
+2026-03,Castelo Branco,venda,5357,5111,6037,11,0,794
+2026-03,Centro,venda,3403,2394,3981,24,0,455
+2026-03,Centro Administrativo da Bahia,venda,1167,1167,1167,1,1,264
+2026-03,Centro Histórico,venda,4897,4329,4943,5,0,128
+2026-03,Chame-Chame,aluguel,29,18,43,3,0,892
+2026-03,Chame-Chame,venda,4910,4260,5696,14,0,382
+2026-03,Chapada do Rio Vermelho,venda,,,,1,0,903
+2026-03,Cidade Jardim,aluguel,24,23,25,1,1,39
+2026-03,Cidade Jardim,venda,8408,7226,9574,47,9,253
+2026-03,Cidade Nova,venda,3104,2157,4052,3,0,358
+2026-03,Comércio,aluguel,28,23,33,4,0,510
+2026-03,Comércio,venda,9359,8127,13741,15,0,511
+2026-03,Corredor Da Vitória,venda,13116,9192,23523,3,0,254
+2026-03,Cosme de Farias,venda,4413,4314,4606,6,0,543
+2026-03,Costa Azul,aluguel,48,44,59,9,2,153
+2026-03,Costa Azul,venda,6858,4690,9360,119,16,424
+2026-03,Coutos,venda,1101,1101,1101,1,0,452
+2026-03,Curuzu,venda,,,,2,0,1550
+2026-03,Daniel Lisboa,aluguel,,,,1,0,52
+2026-03,Daniel Lisboa,venda,4920,4800,5648,7,0,1342
+2026-03,Dois de Julho,aluguel,47343,37666,57019,3,0,868
+2026-03,Dois de Julho,venda,3415,2233,10885,23,1,623
+2026-03,Dom Avelar,venda,5328,5214,5442,2,0,972
+2026-03,Doron,venda,3479,2951,5867,6,0,822
+2026-03,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1088
+2026-03,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1154
+2026-03,Engenho Velho de Brotas,venda,2839,2461,3222,20,0,697
+2026-03,Fazenda Grande 2,venda,4404,4214,4593,3,0,1580
+2026-03,Fazenda Grande do Retiro,venda,1288,1288,1288,7,0,825
+2026-03,Fazenda Grande I,venda,3737,3595,3880,6,0,944
+2026-03,Fazenda Grande IV,venda,4260,3954,4566,4,0,163
+2026-03,Federação,aluguel,50,50,50,4,0,479
+2026-03,Federação,venda,7831,4768,9727,51,3,304
+2026-03,Garcia,venda,4410,3394,4898,11,1,495
+2026-03,Graça,aluguel,112,34,144,29,3,1126
+2026-03,Graça,venda,6221,4687,11572,145,12,345
+2026-03,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,166
+2026-03,HORTO BELA VISTA,aluguel,34,34,34,1,0,45
+2026-03,HORTO BELA VISTA,venda,7803,7376,8652,42,2,670
+2026-03,Horto Florestal,aluguel,90,47,124,12,0,172
+2026-03,Horto Florestal,venda,12906,10946,14819,306,33,394
+2026-03,IAPI,aluguel,38,38,38,1,1,3182
+2026-03,IAPI,venda,3715,3166,4725,9,1,753
+2026-03,Iguatemi,venda,6795,6046,7564,3,0,1277
+2026-03,Imbuí,aluguel,48,38,52,7,3,207
+2026-03,Imbuí,venda,6935,6047,8165,179,22,424
+2026-03,Ipitanga,venda,4724,4724,4724,1,0,194
+2026-03,Itaigara,aluguel,48,38,61,17,4,234
+2026-03,Itaigara,venda,8498,6682,11027,157,24,338
+2026-03,Itapuã,aluguel,99,87,105,12,1,166
+2026-03,Itapuã,venda,7170,4758,10109,177,16,444
+2026-03,Jaguaribe,aluguel,76,67,83,7,5,88
+2026-03,Jaguaribe,venda,11558,10158,13391,157,12,428
+2026-03,Jaguaripe I,venda,,,,2,0,1460
+2026-03,Jardim Apipema,aluguel,36,21,38,11,0,393
+2026-03,Jardim Apipema,venda,6047,4851,8335,55,2,406
+2026-03,Jardim Armacao,venda,8456,7994,9109,20,5,235
+2026-03,Jardim Cajazeiras,venda,5369,4655,5843,7,2,890
+2026-03,Jardim das Margaridas,aluguel,,,,1,0,916
+2026-03,Jardim das Margaridas,venda,4613,4023,5000,60,3,838
+2026-03,Jardim Nova Esperança,venda,3387,3030,3758,9,1,775
+2026-03,Jardim Placaford,aluguel,26,26,26,1,0,251
+2026-03,Jardim Placaford,venda,4021,3498,4484,14,1,254
+2026-03,Jardim Santo Inácio,venda,3250,2875,3625,2,0,49
+2026-03,Jardim Tropical,venda,5447,5007,5606,5,0,290
+2026-03,Liberdade,aluguel,98,71,124,2,0,826
+2026-03,Liberdade,venda,2875,2438,2985,6,0,953
+2026-03,Lobato,aluguel,,,,2,0,984
+2026-03,Lobato,venda,1129,1129,1129,1,0,281
+2026-03,Luís Anselmo,aluguel,35,35,35,1,0,64
+2026-03,Luís Anselmo,venda,8015,7991,8038,1,0,18
+2026-03,Luiz Anselmo,venda,6018,4172,7767,12,0,656
+2026-03,Macaúbas,venda,2273,2273,2273,4,0,436
+2026-03,Marechal Rondon,venda,2529,2529,2529,1,0,911
+2026-03,Mares,aluguel,28,28,28,3,0,141
+2026-03,Mares,venda,1980,1980,1980,2,0,498
+2026-03,Massaranduba,venda,,,,1,0,866
+2026-03,Mata Escura,aluguel,19,19,19,2,0,792
+2026-03,Mata Escura,venda,4522,1948,5636,12,2,389
+2026-03,Matatu,aluguel,28,28,28,3,1,190
+2026-03,Matatu,venda,4413,3100,5248,27,3,376
+2026-03,Monte Serrat,venda,,,,1,0,765
+2026-03,MUSSURUNGA,aluguel,26,22,29,3,0,114
+2026-03,MUSSURUNGA,venda,2416,2157,2674,3,2,488
+2026-03,Mussurunga I,aluguel,,,,2,0,1064
+2026-03,Mussurunga I,venda,3753,3642,3872,4,0,1373
+2026-03,Mussurunga II,venda,6422,6353,6422,5,0,406
+2026-03,Narandiba,venda,7422,5849,8214,10,2,341
+2026-03,Nazaré,aluguel,36,36,36,7,0,313
+2026-03,Nazaré,venda,3319,2977,3681,31,0,732
+2026-03,Neves (Ilha de Maré),venda,145,145,145,1,0,1108
+2026-03,Nordeste de Amaralina,venda,4918,4918,4918,1,1,13
+2026-03,Nova Brasília,venda,3992,3750,4578,16,2,558
+2026-03,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,641
+2026-03,Novo Horizonte,venda,5793,5492,5816,7,0,655
+2026-03,Novo Marotinho,venda,2114,1920,2307,2,0,407
+2026-03,Ondina,aluguel,185,158,225,225,5,2127
+2026-03,Ondina,venda,10825,7104,14972,187,21,416
+2026-03,Paralela,aluguel,74,61,86,20,7,236
+2026-03,Paralela,venda,9690,8081,11167,106,13,392
+2026-03,Paripe,venda,1686,1686,1686,1,1,1086
+2026-03,Parque Bela Vista,aluguel,61,49,68,11,1,371
+2026-03,Parque Bela Vista,venda,7467,5587,8689,72,15,581
+2026-03,Patamares,aluguel,64,55,77,21,5,190
+2026-03,Patamares,venda,10023,8807,11594,340,47,317
+2026-03,Pau da Lima,aluguel,41,41,41,1,0,872
+2026-03,Pau da Lima,venda,2608,2605,2610,4,1,689
+2026-03,Pau Miúdo,venda,6483,4705,8261,3,0,384
+2026-03,Pernambués,aluguel,,,,0,0,
+2026-03,Pernambués,venda,5303,3549,7319,32,2,782
+2026-03,Pero Vaz,aluguel,42,42,42,1,0,376
+2026-03,Pero Vaz,venda,,,,2,0,1152
+2026-03,Piatã,aluguel,48,40,62,11,5,118
+2026-03,Piatã,venda,6786,5884,9499,323,39,424
+2026-03,Pirajá,aluguel,40,40,40,1,0,1701
+2026-03,Pirajá,venda,5431,4383,5781,8,0,1473
+2026-03,Pituaçu,aluguel,80,72,86,4,1,86
+2026-03,Pituaçu,venda,9719,8049,12264,135,13,422
+2026-03,Pituba,aluguel,39,25,56,76,10,317
+2026-03,Pituba,venda,7362,5085,9522,591,68,333
+2026-03,Plataforma,venda,2198,2198,2198,1,0,1488
+2026-03,Politeama,aluguel,28,28,28,1,0,1594
+2026-03,Politeama,venda,3464,2693,3666,7,0,290
+2026-03,Porto Seco Pirajá,aluguel,18,12,20,4,1,467
+2026-03,Porto Seco Pirajá,venda,6583,6240,6681,8,2,539
+2026-03,Praia do Flamengo,aluguel,32,32,33,8,1,59
+2026-03,Praia do Flamengo,venda,6409,5226,7823,80,4,422
+2026-03,Praia Grande,venda,3833,3833,3833,3,0,1083
+2026-03,Resgate,venda,4112,3840,4383,3,0,976
+2026-03,Retiro,aluguel,64,64,64,1,0,663
+2026-03,Retiro,venda,5477,4963,6094,2,1,715
+2026-03,Ribeira,venda,2955,2333,4274,6,1,395
+2026-03,Rio Vermelho,aluguel,47,29,92,41,2,597
+2026-03,Rio Vermelho,venda,7803,5214,10952,209,21,409
+2026-03,Roma,aluguel,19,19,19,1,0,335
+2026-03,Roma,venda,2472,2423,2521,2,1,27
+2026-03,Saboeiro,aluguel,31,31,31,1,0,136
+2026-03,Saboeiro,venda,6290,4366,6516,8,0,613
+2026-03,Santa Cruz,venda,4395,4131,4660,2,0,45
+2026-03,Santa Mônica,venda,2692,2692,2692,1,0,40
+2026-03,Santa Teresa,venda,7592,6556,9042,20,2,774
+2026-03,Santo Antônio,aluguel,37,37,37,4,0,157
+2026-03,Santo Antônio,venda,6818,6818,6818,1,0,1210
+2026-03,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,549
+2026-03,São Caetano,venda,2301,1991,2387,5,0,650
+2026-03,São Cristóvão,aluguel,45,29,69,8,0,628
+2026-03,São Cristóvão,venda,4861,4555,6184,31,0,675
+2026-03,São João do Cabrito,venda,,,,1,0,1581
+2026-03,São Marcos,venda,3959,2911,4817,4,1,403
+2026-03,São Rafael,venda,4985,3806,7181,18,6,191
+2026-03,São Tomé,venda,844,844,844,1,0,957
+2026-03,Saúde,venda,2967,2938,2997,3,0,759
+2026-03,Sete de Abril,venda,5569,5535,5604,3,1,390
+2026-03,Stella Maris,aluguel,45,42,50,9,1,545
+2026-03,Stella Maris,venda,6892,5076,8920,158,15,368
+2026-03,Stiep,aluguel,26,24,30,3,0,96
+2026-03,Stiep,venda,7100,5929,8386,69,7,353
+2026-03,Sussuarana,aluguel,26,26,26,2,1,151
+2026-03,Sussuarana,venda,5442,3077,6036,21,4,505
+2026-03,Tancredo Neves,aluguel,34,34,34,1,0,2380
+2026-03,Tancredo Neves,venda,2495,2328,2663,2,0,560
+2026-03,Tororó,aluguel,28,28,28,1,0,819
+2026-03,Tororó,venda,1865,1865,1865,2,0,2194
+2026-03,Trobogy,aluguel,58,58,58,1,1,6
+2026-03,Trobogy,venda,5816,3835,8384,24,5,333
+2026-03,Uruguai,aluguel,118,118,118,1,1,106
+2026-03,Uruguai,venda,4194,4194,4194,3,0,767
+2026-03,Vale dos Lagos,venda,2974,2961,2987,3,0,333
+2026-03,Valéria,aluguel,8,8,8,2,0,887
+2026-03,Valéria,venda,448,270,626,3,0,614
+2026-03,Vila Canária,venda,5778,5129,5959,3,0,1804
+2026-03,Vila Laura,aluguel,59,59,59,5,1,670
+2026-03,Vila Laura,venda,4324,3400,7896,63,5,482
+2026-03,Vila Ruy Barbosa,venda,1867,1867,1867,2,0,1021
+2026-03,Vitória,aluguel,151,127,162,15,2,1514
+2026-03,Vitória,venda,18738,12168,24425,67,5,282
+2026-04,Acupe de Brotas,aluguel,55,55,55,4,0,807
+2026-04,Acupe de Brotas,venda,5628,4049,7569,19,1,572
+2026-04,Águas Claras,venda,1600,1600,1600,1,0,2229
+2026-04,ALPHAVILLE2,venda,6097,5829,6219,13,0,514
+2026-04,Alphaville I,aluguel,67,63,73,21,2,327
+2026-04,Alphaville I,venda,10992,9847,12275,186,7,349
+2026-04,Alphaville II,aluguel,45,43,46,7,0,228
+2026-04,Alphaville II,venda,7605,6729,8257,112,3,411
+2026-04,Alto das Pombas,venda,4795,4795,4795,2,0,830
+2026-04,Alto do Cabrito,venda,1633,1633,1633,1,0,1674
+2026-04,Alto do Coqueirinho,aluguel,,,,1,0,1194
+2026-04,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1398
+2026-04,Alto do Peru,venda,2320,2320,2320,3,0,254
+2026-04,Amaralina,aluguel,35,27,45,5,2,540
+2026-04,Amaralina,venda,12375,5132,14186,28,2,394
+2026-04,Aquarius,venda,10304,8905,11759,10,0,229
+2026-04,Areia Branca,venda,4350,3534,4838,10,0,722
+2026-04,Armação,aluguel,89,33,159,4,1,83
+2026-04,Armação,venda,8937,7949,10818,214,13,348
+2026-04,Arraial do Retiro,venda,2642,2642,2642,2,0,1215
+2026-04,Baixa de Quintas,aluguel,13,13,13,2,0,916
+2026-04,Baixa de Quintas,venda,1828,1828,1828,1,0,1071
+2026-04,Barbalho,venda,3547,3413,3680,4,0,372
+2026-04,Barra,aluguel,158,112,203,248,3,1978
+2026-04,Barra,venda,16196,11411,19181,287,17,407
+2026-04,Barragem de Ipitanga,venda,393,393,393,1,0,1008
+2026-04,Barreiras,venda,2500,2500,2500,2,0,909
+2026-04,Barris,aluguel,38,38,38,1,0,374
+2026-04,Barris,venda,3786,3562,4010,4,0,850
+2026-04,Barroquinha,venda,,,,1,0,1835
+2026-04,Boa Viagem,venda,2579,2579,2579,1,0,856
+2026-04,Boa Vista De Brotas,venda,5725,5188,6262,2,0,169
+2026-04,Boa Vista de São Caetano,venda,,,,1,0,992
+2026-04,Boca da Mata,aluguel,24,24,24,1,1,109
+2026-04,Boca da Mata,venda,1595,1595,1595,2,0,1408
+2026-04,Boca do Rio,aluguel,26,26,31,4,0,140
+2026-04,Boca do Rio,venda,5114,4370,5955,10,0,882
+2026-04,Bonfim,venda,4046,3319,4773,4,0,672
+2026-04,Brotas,aluguel,26,25,28,7,1,734
+2026-04,Brotas,venda,4765,3486,7117,76,4,428
+2026-04,Cabula,aluguel,66,64,68,2,0,24
+2026-04,Cabula,venda,6078,4391,7171,36,1,743
+2026-04,Cabula VI,aluguel,25,25,25,1,0,458
+2026-04,Cabula VI,venda,2503,2294,2920,7,0,352
+2026-04,caixa d´agua,aluguel,,,,1,0,1856
+2026-04,caixa d´agua,venda,3500,3500,3500,2,0,53
+2026-04,Cajazeiras,aluguel,59,59,59,1,0,42
+2026-04,Cajazeiras,venda,4062,3515,4684,6,0,1209
+2026-04,Cajazeiras VIII,venda,4688,4688,4688,2,0,1701
+2026-04,Cajazeiras XI,venda,3750,3750,3750,3,0,1309
+2026-04,Calçada,venda,1628,1628,1628,3,0,532
+2026-04,Caminho das Árvores,aluguel,72,53,99,56,4,200
+2026-04,Caminho das Árvores,venda,10610,8236,12896,405,37,383
+2026-04,Caminho de Areia,venda,3347,3330,3364,3,0,408
+2026-04,Campinas de Brotas,venda,6589,6052,7722,4,1,444
+2026-04,Campinas de Pirajá,aluguel,4,4,4,1,0,291
+2026-04,Campo Grande,aluguel,170,167,185,8,0,2907
+2026-04,Campo Grande,venda,5136,4741,5590,12,0,491
+2026-04,Canabrava,venda,2870,2841,3419,8,0,270
+2026-04,Candeal,aluguel,29,26,31,3,0,57
+2026-04,Candeal,venda,6592,4929,7920,81,4,482
+2026-04,Canela,aluguel,19,16,22,2,0,76
+2026-04,Canela,venda,5251,4000,8738,39,1,479
+2026-04,Capelinha,venda,1204,1204,1204,1,0,1094
+2026-04,Cassange,venda,3314,3158,3351,5,0,329
+2026-04,Castelo Branco,venda,5357,5111,6037,11,0,825
+2026-04,Centro,venda,3359,2352,3903,22,0,493
+2026-04,Centro Administrativo da Bahia,venda,1167,1167,1167,2,0,179
+2026-04,Centro Histórico,venda,4758,4257,4876,4,0,152
+2026-04,Chame-Chame,aluguel,37,28,46,3,0,941
+2026-04,Chame-Chame,venda,4936,4377,5982,12,0,421
+2026-04,Chapada do Rio Vermelho,venda,,,,1,0,934
+2026-04,Cidade Jardim,aluguel,23,23,23,1,0,76
+2026-04,Cidade Jardim,venda,8348,7239,9365,46,5,260
+2026-04,Cidade Nova,venda,3104,2157,4052,3,0,389
+2026-04,Comércio,aluguel,28,23,33,4,0,541
+2026-04,Comércio,venda,7774,7580,10963,14,1,553
+2026-04,Corredor Da Vitória,venda,12689,11049,14328,2,1,228
+2026-04,Cosme de Farias,venda,4566,4476,4753,5,0,624
+2026-04,Costa Azul,aluguel,63,56,84,6,1,210
+2026-04,Costa Azul,venda,6790,4632,9572,113,8,439
+2026-04,Coutos,venda,1101,1101,1101,1,0,479
+2026-04,Curuzu,venda,,,,2,0,1581
+2026-04,Daniel Lisboa,aluguel,,,,1,0,83
+2026-04,Daniel Lisboa,venda,5017,4637,5674,7,0,1395
+2026-04,Dois de Julho,aluguel,65212,63731,66692,2,1,1208
+2026-04,Dois de Julho,venda,3577,2146,11631,21,2,636
+2026-04,Dom Avelar,venda,5160,5056,5263,2,1,913
+2026-04,Doron,venda,3000,2944,5422,6,0,880
+2026-04,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1119
+2026-04,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1185
+2026-04,Engenho Velho de Brotas,venda,2858,2542,3271,18,0,784
+2026-04,Fazenda Grande 2,venda,4404,4214,4593,3,0,1611
+2026-04,Fazenda Grande do Retiro,venda,1288,1288,1288,7,0,863
+2026-04,Fazenda Grande I,venda,3737,3595,3880,6,0,975
+2026-04,Fazenda Grande IV,venda,4196,3909,4484,3,0,203
+2026-04,Federação,aluguel,52,52,52,4,0,514
+2026-04,Federação,venda,7870,4885,9516,49,3,320
+2026-04,Garcia,venda,4220,3399,4637,11,1,482
+2026-04,Graça,aluguel,123,40,150,28,1,1160
+2026-04,Graça,venda,6366,4913,12306,143,13,364
+2026-04,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,197
+2026-04,HORTO BELA VISTA,aluguel,34,34,34,1,0,76
+2026-04,HORTO BELA VISTA,venda,7826,7374,8741,43,4,669
+2026-04,Horto Florestal,aluguel,93,49,122,12,1,199
+2026-04,Horto Florestal,venda,13075,11014,14932,293,16,418
+2026-04,IAPI,aluguel,38,38,38,2,0,1854
+2026-04,IAPI,venda,3647,3142,4794,9,0,774
+2026-04,Iguatemi,venda,7340,6843,7837,2,0,1583
+2026-04,Imbuí,aluguel,54,42,56,7,1,223
+2026-04,Imbuí,venda,7001,6186,8208,174,8,435
+2026-04,Ipitanga,venda,4724,4724,4724,1,0,225
+2026-04,Itaigara,aluguel,52,41,63,17,6,234
+2026-04,Itaigara,venda,8610,6904,11135,160,15,337
+2026-04,Itapuã,aluguel,95,84,100,13,5,162
+2026-04,Itapuã,venda,6984,4747,9988,174,4,465
+2026-04,Jaguaribe,aluguel,86,84,97,6,0,69
+2026-04,Jaguaribe,venda,11684,10303,13635,155,6,451
+2026-04,Jaguaripe I,venda,,,,2,0,1491
+2026-04,Jardim Apipema,aluguel,35,17,49,9,2,437
+2026-04,Jardim Apipema,venda,6226,5068,8384,51,3,436
+2026-04,Jardim Armacao,aluguel,34,34,34,1,1,8
+2026-04,Jardim Armacao,venda,8608,8026,9084,22,1,239
+2026-04,Jardim Cajazeiras,venda,5444,5250,6019,6,0,1014
+2026-04,Jardim das Margaridas,aluguel,44,43,46,2,2,631
+2026-04,Jardim das Margaridas,venda,4641,4054,5000,60,2,868
+2026-04,Jardim Nova Esperança,venda,3531,3078,3910,8,0,828
+2026-04,Jardim Placaford,aluguel,26,26,26,1,0,282
+2026-04,Jardim Placaford,venda,4019,3487,4505,14,0,275
+2026-04,Jardim Santo Inácio,venda,3250,2875,3625,2,0,80
+2026-04,Jardim Tropical,venda,5520,5256,5624,4,0,357
+2026-04,Liberdade,aluguel,99,72,124,3,1,714
+2026-04,Liberdade,venda,2875,2438,2985,6,0,984
+2026-04,Lobato,aluguel,,,,2,0,1015
+2026-04,Lobato,venda,1129,1129,1129,1,0,312
+2026-04,Luís Anselmo,aluguel,35,35,35,1,0,91
+2026-04,Luís Anselmo,venda,8538,8511,8564,1,1,31
+2026-04,Luiz Anselmo,venda,6068,5331,8056,11,2,700
+2026-04,Macaúbas,venda,2273,2273,2273,4,0,467
+2026-04,Marechal Rondon,venda,2529,2529,2529,1,0,942
+2026-04,Mares,aluguel,35,35,35,2,0,195
+2026-04,Mares,venda,1980,1980,1980,2,0,529
+2026-04,Massaranduba,venda,,,,1,0,897
+2026-04,Mata Escura,aluguel,19,19,19,1,0,1198
+2026-04,Mata Escura,venda,4268,1948,5642,12,0,412
+2026-04,Matatu,aluguel,31,31,31,4,0,184
+2026-04,Matatu,venda,4489,3514,5609,28,1,382
+2026-04,Monte Serrat,venda,,,,1,0,796
+2026-04,MUSSURUNGA,aluguel,27,23,30,3,0,145
+2026-04,MUSSURUNGA,venda,2184,2000,2368,3,0,460
+2026-04,Mussurunga I,aluguel,,,,2,0,1095
+2026-04,Mussurunga I,venda,3642,3512,3783,3,0,1610
+2026-04,Mussurunga II,venda,6422,6392,6422,5,0,406
+2026-04,Narandiba,venda,7168,5621,7892,8,0,433
+2026-04,Nazaré,aluguel,40,40,40,7,2,330
+2026-04,Nazaré,venda,3331,2983,3714,31,2,753
+2026-04,Neves (Ilha de Maré),venda,145,145,145,1,0,1139
+2026-04,Nordeste de Amaralina,venda,4918,4918,4918,1,0,41
+2026-04,Nova Brasília,venda,4183,3848,4638,15,0,613
+2026-04,Nova Brasília de Itapuã,venda,2506,2506,2506,1,1,570
+2026-04,Novo Horizonte,venda,5793,5492,5816,7,0,686
+2026-04,Novo Marotinho,venda,,,,1,0,647
+2026-04,Ondina,aluguel,187,160,226,221,2,2172
+2026-04,Ondina,venda,11257,7253,16186,193,14,393
+2026-04,Paralela,aluguel,74,62,87,19,4,279
+2026-04,Paralela,venda,9577,8109,11030,95,5,436
+2026-04,Paripe,venda,1686,1686,1686,2,0,639
+2026-04,Parque Bela Vista,aluguel,59,49,66,9,1,425
+2026-04,Parque Bela Vista,venda,7052,5717,8749,72,4,580
+2026-04,Patamares,aluguel,62,54,74,20,6,215
+2026-04,Patamares,venda,10087,8907,11586,341,26,324
+2026-04,Pau da Lima,aluguel,51,46,55,2,1,662
+2026-04,Pau da Lima,venda,2634,2632,2637,4,0,757
+2026-04,Pau Miúdo,venda,6483,4705,8261,3,0,415
+2026-04,Pernambués,venda,5635,4277,7852,30,2,782
+2026-04,Pero Vaz,aluguel,42,42,42,1,0,407
+2026-04,Pero Vaz,venda,,,,2,0,1183
+2026-04,Piatã,aluguel,54,42,69,12,3,114
+2026-04,Piatã,venda,6825,5827,9582,312,16,443
+2026-04,Pirajá,aluguel,40,40,40,1,0,1732
+2026-04,Pirajá,venda,5503,4425,5846,8,1,1465
+2026-04,Pituaçu,aluguel,71,50,81,5,0,97
+2026-04,Pituaçu,venda,9833,8118,12442,135,8,436
+2026-04,Pituba,aluguel,42,26,59,64,10,372
+2026-04,Pituba,venda,7744,5541,9785,540,50,361
+2026-04,Plataforma,venda,2198,2198,2198,1,0,1519
+2026-04,Politeama,aluguel,28,28,28,1,0,1625
+2026-04,Politeama,venda,3468,2882,3672,7,0,327
+2026-04,Porto Seco Pirajá,aluguel,18,14,20,5,0,438
+2026-04,Porto Seco Pirajá,venda,6583,6240,6681,8,0,590
+2026-04,Praia do Flamengo,aluguel,36,36,36,6,1,80
+2026-04,Praia do Flamengo,venda,6529,5328,7952,79,3,446
+2026-04,Praia Grande,venda,3833,3833,3833,3,0,1114
+2026-04,Resgate,venda,4115,3846,4390,3,1,998
+2026-04,Retiro,aluguel,64,64,64,1,0,694
+2026-04,Retiro,venda,4750,4166,5730,3,0,550
+2026-04,Ribeira,venda,2787,2230,3953,5,0,313
+2026-04,Rio Vermelho,aluguel,47,30,94,36,1,656
+2026-04,Rio Vermelho,venda,7731,5219,10937,206,17,420
+2026-04,Roma,aluguel,19,19,19,1,0,366
+2026-04,Roma,venda,2394,1951,2482,3,1,45
+2026-04,Saboeiro,aluguel,31,31,31,1,0,167
+2026-04,Saboeiro,venda,6301,5405,6561,7,1,667
+2026-04,Santa Cruz,venda,4395,4131,4660,2,0,76
+2026-04,Santa Mônica,venda,2692,2692,2692,1,0,71
+2026-04,Santa Teresa,venda,7654,6506,9227,19,4,772
+2026-04,Santo Antônio,aluguel,42,42,42,3,0,207
+2026-04,Santo Antônio,venda,6818,6818,6818,1,0,1241
+2026-04,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,580
+2026-04,São Caetano,venda,2180,1886,2261,5,1,650
+2026-04,São Cristóvão,aluguel,45,29,62,8,1,657
+2026-04,São Cristóvão,venda,4686,4390,6076,28,1,701
+2026-04,São João do Cabrito,venda,,,,1,0,1612
+2026-04,São Marcos,venda,4487,3169,4839,5,2,346
+2026-04,São Rafael,venda,4955,3841,7148,20,1,195
+2026-04,São Tomé,venda,844,844,844,1,0,988
+2026-04,Saúde,venda,2570,2570,2570,3,0,901
+2026-04,Sete de Abril,venda,5608,5567,5648,3,0,468
+2026-04,Stella Maris,aluguel,48,45,51,9,3,530
+2026-04,Stella Maris,venda,6838,5035,8881,157,11,383
+2026-04,Stiep,aluguel,28,28,28,1,0,171
+2026-04,Stiep,venda,7335,6002,8453,67,8,365
+2026-04,Sussuarana,aluguel,30,30,30,2,0,172
+2026-04,Sussuarana,venda,5478,3333,6072,19,0,547
+2026-04,Tancredo Neves,aluguel,34,34,34,1,0,2411
+2026-04,Tancredo Neves,venda,2661,2410,2919,2,1,455
+2026-04,Tororó,aluguel,28,28,28,1,0,850
+2026-04,Tororó,venda,1865,1865,1865,2,0,2225
+2026-04,Trobogy,aluguel,56,56,56,1,0,28
+2026-04,Trobogy,venda,6279,3814,8364,21,4,389
+2026-04,Uruguai,aluguel,84,84,84,2,0,100
+2026-04,Uruguai,venda,4194,4194,4194,3,0,798
+2026-04,Vale dos Lagos,venda,2963,2944,2981,3,1,265
+2026-04,Valéria,aluguel,8,8,8,2,0,918
+2026-04,Valéria,venda,448,270,626,3,0,645
+2026-04,Vila Canária,venda,5778,5129,5959,3,0,1835
+2026-04,Vila Laura,aluguel,59,59,59,3,0,1001
+2026-04,Vila Laura,venda,4465,3644,8400,55,3,526
+2026-04,Vila Ruy Barbosa,venda,1867,1867,1867,2,0,1250
+2026-04,Vitória,aluguel,150,119,160,15,0,1529
+2026-04,Vitória,venda,19564,14096,24565,64,7,301
+2026-05,Acupe de Brotas,aluguel,55,55,55,4,0,837
+2026-05,Acupe de Brotas,venda,4260,3118,5902,15,5,630
+2026-05,Águas Claras,venda,1600,1600,1600,1,0,2259
+2026-05,ALPHAVILLE2,venda,6097,5829,6219,13,0,544
+2026-05,Alphaville I,aluguel,68,64,73,20,12,262
+2026-05,Alphaville I,venda,11101,9954,12403,162,21,358
+2026-05,Alphaville II,aluguel,45,43,46,5,1,213
+2026-05,Alphaville II,venda,7776,6889,8329,105,2,445
+2026-05,Alto das Pombas,venda,2948,2948,2948,1,1,1097
+2026-05,Alto do Cabrito,venda,1633,1633,1633,1,0,1704
+2026-05,Alto do Coqueirinho,aluguel,,,,1,0,1224
+2026-05,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1428
+2026-05,Alto do Peru,venda,2320,2320,2320,3,0,284
+2026-05,Amaralina,aluguel,33,28,62,6,0,513
+2026-05,Amaralina,venda,11306,4486,13460,28,4,392
+2026-05,Aquarius,venda,10871,10201,13583,8,3,268
+2026-05,Areia Branca,venda,4350,3534,4838,10,0,752
+2026-05,Armação,aluguel,109,59,150,5,2,48
+2026-05,Armação,venda,9138,7980,11486,191,26,325
+2026-05,Arraial do Retiro,venda,2642,2642,2642,2,0,1300
+2026-05,Baixa de Quintas,aluguel,13,13,13,2,0,946
+2026-05,Baixa de Quintas,venda,1828,1828,1828,1,0,1101
+2026-05,Barbalho,venda,3840,3840,3840,4,1,357
+2026-05,Barra,aluguel,158,111,203,245,5,1998
+2026-05,Barra,venda,16653,11524,19750,265,44,381
+2026-05,Barragem de Ipitanga,venda,393,393,393,1,0,1038
+2026-05,Barreiras,venda,2500,2500,2500,2,0,939
+2026-05,Barris,aluguel,38,38,38,1,0,404
+2026-05,Barris,venda,3899,3649,4149,3,1,672
+2026-05,Barroquinha,venda,,,,1,0,1865
+2026-05,Boca da Mata,aluguel,26,26,26,1,0,21
+2026-05,Boca da Mata,venda,1595,1595,1595,2,0,1438
+2026-05,Boca do Rio,aluguel,26,26,31,4,0,170
+2026-05,Boca do Rio,venda,5629,4958,7306,9,1,926
+2026-05,Bonfim,venda,4046,3319,4773,4,0,702
+2026-05,Brotas,aluguel,26,24,27,6,2,778
+2026-05,Brotas,venda,4428,3230,6274,63,9,457
+2026-05,Cabula,aluguel,70,70,70,1,0,55
+2026-05,Cabula,venda,6582,4456,7322,28,1,801
+2026-05,Cabula VI,venda,2655,2551,3160,6,2,334
+2026-05,caixa d´agua,aluguel,,,,1,0,1886
+2026-05,caixa d´agua,venda,2549,2549,2549,1,0,76
+2026-05,Cajazeiras,aluguel,59,59,59,1,0,72
+2026-05,Cajazeiras,venda,4062,3515,4684,6,0,1239
+2026-05,Cajazeiras VIII,venda,4688,4688,4688,2,0,1731
+2026-05,Cajazeiras XI,venda,3750,3750,3750,3,0,1339
+2026-05,Calçada,venda,1820,1820,1820,3,0,562
+2026-05,Caminho das Árvores,aluguel,77,59,106,48,17,215
+2026-05,Caminho das Árvores,venda,10705,8619,12895,387,57,377
+2026-05,Caminho de Areia,venda,3295,3295,3295,2,0,463
+2026-05,Campinas de Brotas,venda,6451,5943,7511,4,0,431
+2026-05,Campo Grande,aluguel,170,167,185,8,0,2937
+2026-05,Campo Grande,venda,5128,4739,5201,11,2,494
+2026-05,Canabrava,venda,3096,2868,3523,6,0,300
+2026-05,Candeal,aluguel,20,20,20,2,0,79
+2026-05,Candeal,venda,6757,4892,8044,70,6,508
+2026-05,Canela,aluguel,19,16,22,2,0,106
+2026-05,Canela,venda,5243,4090,8743,33,2,533
+2026-05,Capelinha,venda,1204,1204,1204,1,0,1124
+2026-05,Cassange,venda,3480,3349,3591,6,3,313
+2026-05,Castelo Branco,venda,5357,5111,6037,11,0,855
+2026-05,Centro,venda,2587,2135,3709,16,0,564
+2026-05,Centro Administrativo da Bahia,venda,1167,1167,1167,2,0,209
+2026-05,Centro Histórico,venda,4243,3899,4602,4,1,129
+2026-05,Chame-Chame,aluguel,57,56,57,2,1,838
+2026-05,Chame-Chame,venda,4679,4223,6369,11,0,435
+2026-05,Chapada do Rio Vermelho,venda,,,,1,0,964
+2026-05,Cidade Jardim,aluguel,23,23,23,1,0,106
+2026-05,Cidade Jardim,venda,8353,7252,9178,35,5,276
+2026-05,Cidade Nova,venda,3104,2157,4052,3,0,419
+2026-05,Comércio,aluguel,28,23,33,4,0,571
+2026-05,Comércio,venda,7937,7591,11117,12,1,619
+2026-05,Corredor Da Vitória,venda,17076,16648,17504,3,1,122
+2026-05,Cosme de Farias,venda,4156,4080,4312,6,1,568
+2026-05,Costa Azul,aluguel,70,64,99,6,0,218
+2026-05,Costa Azul,venda,7221,4820,9687,105,13,450
+2026-05,Curuzu,venda,,,,2,0,1611
+2026-05,Daniel Lisboa,aluguel,,,,1,0,113
+2026-05,Daniel Lisboa,venda,5284,4190,5746,6,0,1489
+2026-05,Dois de Julho,aluguel,5781,2907,48956,4,3,653
+2026-05,Dois de Julho,venda,3269,2158,9509,20,1,603
+2026-05,Dom Avelar,venda,4698,4622,4774,3,0,696
+2026-05,Doron,venda,5032,4007,6438,5,0,991
+2026-05,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1149
+2026-05,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1215
+2026-05,Engenho Velho de Brotas,venda,2824,2581,3345,17,1,855
+2026-05,Fazenda Grande 2,venda,4404,4214,4593,3,0,1641
+2026-05,Fazenda Grande do Retiro,aluguel,100,100,100,1,1,8
+2026-05,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,914
+2026-05,Fazenda Grande I,venda,3737,3595,3880,6,0,1005
+2026-05,Fazenda Grande IV,aluguel,40,40,40,1,1,9
+2026-05,Fazenda Grande IV,venda,4140,3869,4412,3,0,242
+2026-05,Federação,aluguel,58,50,67,4,2,429
+2026-05,Federação,venda,7963,5129,9492,43,5,314
+2026-05,Garcia,venda,4290,3721,4655,9,0,570
+2026-05,Graça,aluguel,125,45,151,28,3,1203
+2026-05,Graça,venda,6789,5076,13840,136,21,348
+2026-05,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,227
+2026-05,HORTO BELA VISTA,aluguel,34,34,34,1,0,106
+2026-05,HORTO BELA VISTA,venda,7805,7345,8731,43,3,670
+2026-05,Horto Florestal,aluguel,97,40,120,8,1,239
+2026-05,Horto Florestal,venda,13366,11180,15369,246,39,424
+2026-05,IAPI,aluguel,38,38,38,2,0,1884
+2026-05,IAPI,venda,3434,3062,4943,8,0,868
+2026-05,Iguatemi,venda,6994,6670,7664,3,1,1301
+2026-05,Imbuí,aluguel,53,46,57,6,5,224
+2026-05,Imbuí,venda,6942,6134,8202,155,17,457
+2026-05,Ipitanga,venda,4724,4724,4724,1,0,255
+2026-05,Itaigara,aluguel,49,41,63,15,4,202
+2026-05,Itaigara,venda,9251,7527,11459,146,28,331
+2026-05,Itapuã,aluguel,85,72,99,14,4,122
+2026-05,Itapuã,venda,6890,4912,10041,165,18,470
+2026-05,Jaguaribe,aluguel,98,81,102,4,4,35
+2026-05,Jaguaribe,venda,11996,10685,14162,150,24,459
+2026-05,Jaguaripe I,venda,,,,2,0,1521
+2026-05,Jardim Apipema,aluguel,64,34,72,10,1,369
+2026-05,Jardim Apipema,venda,6476,5201,7882,53,17,389
+2026-05,Jardim Armacao,aluguel,31,31,31,1,2,16
+2026-05,Jardim Armacao,venda,8660,8085,9401,20,4,249
+2026-05,Jardim Cajazeiras,venda,5444,5250,6019,6,0,1098
+2026-05,Jardim das Margaridas,aluguel,43,42,44,3,0,412
+2026-05,Jardim das Margaridas,venda,4635,4021,5000,60,2,873
+2026-05,Jardim Nova Esperança,venda,3531,3016,3663,6,0,996
+2026-05,Jardim Placaford,aluguel,26,26,26,1,0,312
+2026-05,Jardim Placaford,venda,4068,3547,5204,14,1,267
+2026-05,Jardim Santo Inácio,venda,3250,2875,3625,2,0,110
+2026-05,Jardim Tropical,venda,5575,5447,5638,4,0,416
+2026-05,Liberdade,aluguel,100,73,125,3,0,601
+2026-05,Liberdade,venda,2875,2438,2985,6,0,1014
+2026-05,Lobato,aluguel,,,,2,0,1045
+2026-05,Lobato,venda,1129,1129,1129,1,0,342
+2026-05,Luís Anselmo,venda,9236,9155,9442,3,2,17
+2026-05,Luiz Anselmo,venda,6089,5936,8188,9,1,650
+2026-05,Macaúbas,venda,2273,2273,2273,4,0,497
+2026-05,Marechal Rondon,venda,2529,2529,2529,1,0,972
+2026-05,Mares,aluguel,35,35,35,2,0,225
+2026-05,Mares,venda,1980,1980,1980,2,0,559
+2026-05,Massaranduba,venda,,,,1,0,927
+2026-05,Mata Escura,aluguel,19,19,19,1,0,1228
+2026-05,Mata Escura,venda,4268,1948,5642,12,0,442
+2026-05,Matatu,aluguel,28,28,28,4,1,203
+2026-05,Matatu,venda,4415,3512,5364,26,3,416
+2026-05,Monte Serrat,venda,,,,1,0,826
+2026-05,MUSSURUNGA,aluguel,30,25,35,2,0,176
+2026-05,MUSSURUNGA,venda,2027,2027,2027,3,1,503
+2026-05,Mussurunga I,aluguel,,,,2,0,1125
+2026-05,Mussurunga I,venda,3545,3398,3705,3,0,1822
+2026-05,Mussurunga II,venda,6422,6392,6422,5,0,436
+2026-05,Narandiba,venda,7033,5438,8669,6,2,482
+2026-05,Nazaré,aluguel,36,36,36,7,1,370
+2026-05,Nazaré,venda,3332,2901,3705,32,3,736
+2026-05,Neves (Ilha de Maré),venda,145,145,145,1,0,1169
+2026-05,Nordeste de Amaralina,venda,4918,4918,4918,1,0,71
+2026-05,Nova Brasília,venda,4550,4136,4976,12,1,764
+2026-05,Nova Brasília de Itapuã,venda,2972,2972,2972,2,0,483
+2026-05,Novo Horizonte,venda,5793,5492,5816,7,0,716
+2026-05,Novo Marotinho,venda,,,,1,0,677
+2026-05,Ondina,aluguel,190,161,227,217,1,2223
+2026-05,Ondina,venda,11899,7280,17126,196,28,362
+2026-05,Paralela,aluguel,73,59,92,13,4,337
+2026-05,Paralela,venda,8994,8108,10785,69,25,452
+2026-05,Paripe,venda,1686,1686,1686,2,0,669
+2026-05,Parque Bela Vista,aluguel,50,43,59,9,3,404
+2026-05,Parque Bela Vista,venda,6834,5323,8757,61,3,635
+2026-05,Patamares,aluguel,68,56,80,21,8,206
+2026-05,Patamares,venda,10167,8957,11616,336,46,324
+2026-05,Pau da Lima,aluguel,59,50,68,2,0,482
+2026-05,Pau da Lima,venda,3210,3210,3210,3,0,971
+2026-05,Pau Miúdo,venda,6483,4705,8261,3,0,445
+2026-05,Pernambués,venda,5577,4694,7584,27,0,854
+2026-05,Pero Vaz,aluguel,42,42,42,1,0,437
+2026-05,Pero Vaz,venda,,,,2,0,1213
+2026-05,Piatã,aluguel,52,40,68,14,5,119
+2026-05,Piatã,venda,6833,5728,9878,282,40,449
+2026-05,Pirajá,aluguel,40,40,40,1,0,1762
+2026-05,Pirajá,venda,5673,4522,6102,9,0,1380
+2026-05,Pituaçu,aluguel,59,48,70,4,0,108
+2026-05,Pituaçu,venda,9906,8306,12380,125,8,450
+2026-05,Pituba,aluguel,43,26,59,58,10,368
+2026-05,Pituba,venda,7790,5580,10028,472,61,362
+2026-05,Plataforma,aluguel,108,108,108,1,1,13
+2026-05,Plataforma,venda,2198,2198,2198,1,0,1549
+2026-05,Politeama,aluguel,28,28,28,1,0,1655
+2026-05,Politeama,venda,3679,3464,4473,8,2,303
+2026-05,Porto Seco Pirajá,aluguel,18,14,20,5,0,468
+2026-05,Porto Seco Pirajá,venda,6583,6240,6681,7,0,670
+2026-05,Praia do Flamengo,aluguel,38,38,38,7,2,91
+2026-05,Praia do Flamengo,venda,6872,5553,8330,70,6,464
+2026-05,Praia Grande,venda,3833,3833,3833,3,0,1144
+2026-05,Resgate,venda,4193,3976,4578,4,0,815
+2026-05,Retiro,aluguel,64,64,64,1,0,724
+2026-05,Retiro,venda,4750,4166,5730,3,0,580
+2026-05,Ribeira,venda,2787,2230,3953,4,0,119
+2026-05,Rio Vermelho,aluguel,46,30,86,31,1,754
+2026-05,Rio Vermelho,venda,7701,5122,11168,197,24,394
+2026-05,Roma,aluguel,19,19,19,1,0,396
+2026-05,Roma,venda,1573,1212,1628,2,0,49
+2026-05,Saboeiro,aluguel,31,31,31,1,1,170
+2026-05,Saboeiro,venda,5381,2428,6309,6,0,733
+2026-05,Santa Cruz,venda,4395,4131,4660,2,0,106
+2026-05,Santa Mônica,venda,2692,2692,2692,1,0,101
+2026-05,Santa Teresa,venda,7297,6276,9253,19,2,707
+2026-05,Santo Antônio,aluguel,42,42,42,3,0,237
+2026-05,Santo Antônio,venda,6818,6818,6818,1,0,1271
+2026-05,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,610
+2026-05,São Caetano,venda,1845,1597,1914,6,0,596
+2026-05,São Cristóvão,aluguel,49,27,67,7,0,712
+2026-05,São Cristóvão,venda,4187,3880,5839,23,0,799
+2026-05,São João do Cabrito,venda,,,,1,0,1642
+2026-05,São Marcos,venda,4475,2971,4897,8,3,247
+2026-05,São Rafael,aluguel,32,32,32,1,1,6
+2026-05,São Rafael,venda,5563,4412,7225,17,2,219
+2026-05,São Tomé,venda,844,844,844,1,0,1018
+2026-05,Saúde,venda,1794,1794,1794,2,0,1106
+2026-05,Sete de Abril,venda,3838,3838,3838,4,2,392
+2026-05,Stella Maris,aluguel,47,41,49,11,4,457
+2026-05,Stella Maris,venda,6859,5060,8806,150,20,383
+2026-05,Stiep,aluguel,31,31,31,1,2,176
+2026-05,Stiep,venda,7349,6032,8669,67,5,372
+2026-05,Sussuarana,aluguel,30,30,31,2,1,175
+2026-05,Sussuarana,venda,5518,2994,6127,17,2,558
+2026-05,Tancredo Neves,aluguel,34,34,34,1,0,2441
+2026-05,Tancredo Neves,venda,3253,3093,3412,1,0,134
+2026-05,Tororó,aluguel,28,28,28,1,0,880
+2026-05,Tororó,venda,1865,1865,1865,2,0,2255
+2026-05,Trobogy,aluguel,50,49,50,2,2,30
+2026-05,Trobogy,venda,6464,3812,8339,19,3,418
+2026-05,Uruguai,aluguel,84,84,84,2,0,130
+2026-05,Uruguai,venda,4194,4194,4194,3,0,828
+2026-05,Vale dos Lagos,venda,2849,2762,2905,2,1,46
+2026-05,Valéria,aluguel,8,8,8,2,0,948
+2026-05,Valéria,venda,448,270,626,3,0,675
+2026-05,Vila Canária,venda,5778,5129,5959,3,0,1865
+2026-05,Vila Laura,aluguel,70,70,70,3,1,989
+2026-05,Vila Laura,venda,4412,3735,8406,49,2,514
+2026-05,Vila Ruy Barbosa,venda,,,,1,0,1825
+2026-05,Vitória,aluguel,153,138,164,13,0,1771
+2026-05,Vitória,venda,19281,14299,24449,56,9,284
+2026-06,Acupe de Brotas,aluguel,55,55,55,4,0,868
+2026-06,Acupe de Brotas,venda,3860,3092,5761,17,1,591
+2026-06,Águas Claras,venda,1600,1600,1600,1,0,2290
+2026-06,ALPHAVILLE2,venda,6097,5829,6219,13,0,575
+2026-06,Alphaville I,aluguel,64,57,70,23,2,146
+2026-06,Alphaville I,venda,11239,10111,12851,162,11,348
+2026-06,Alphaville II,aluguel,47,47,47,3,0,180
+2026-06,Alphaville II,venda,7834,6965,8390,104,1,471
+2026-06,Alto das Pombas,venda,2667,2667,2667,1,0,1179
+2026-06,Alto do Cabrito,venda,1633,1633,1633,1,0,1735
+2026-06,Alto do Coqueirinho,aluguel,,,,1,0,1255
+2026-06,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1459
+2026-06,Alto do Peru,venda,2320,2320,2320,3,0,315
+2026-06,Amaralina,aluguel,33,28,62,6,0,544
+2026-06,Amaralina,venda,11501,5406,13371,29,2,401
+2026-06,Aquarius,aluguel,41,41,41,1,1,6
+2026-06,Aquarius,venda,10582,9594,12750,10,3,234
+2026-06,Areia Branca,venda,4110,3424,4831,11,1,740
+2026-06,Armação,aluguel,89,60,140,7,6,47
+2026-06,Armação,venda,9236,7989,12016,183,15,331
+2026-06,Arraial do Retiro,venda,,,,1,0,1848
+2026-06,Baixa de Quintas,aluguel,13,13,13,2,0,977
+2026-06,Baixa de Quintas,venda,1828,1828,1828,1,0,1132
+2026-06,Barbalho,venda,3879,3879,3879,4,0,370
+2026-06,Barra,aluguel,159,111,204,243,2,2035
+2026-06,Barra,venda,16970,12011,20282,265,14,353
+2026-06,Barragem de Ipitanga,venda,393,393,393,1,0,1069
+2026-06,Barreiras,venda,2500,2500,2500,2,0,970
+2026-06,Barris,aluguel,38,38,38,1,0,435
+2026-06,Barris,venda,3872,3609,4134,3,0,738
+2026-06,Barroquinha,venda,,,,1,0,1896
+2026-06,Boca da Mata,aluguel,26,26,26,1,0,52
+2026-06,Boca da Mata,venda,1595,1595,1595,2,0,1469
+2026-06,Boca do Rio,aluguel,26,26,31,4,0,201
+2026-06,Boca do Rio,venda,5866,5238,7609,8,1,889
+2026-06,Bonfim,venda,4046,3319,4773,4,0,733
+2026-06,Brotas,aluguel,27,25,32,8,1,670
+2026-06,Brotas,venda,4521,3657,6270,66,12,446
+2026-06,Cabula,aluguel,68,63,71,2,2,62
+2026-06,Cabula,venda,6706,4290,7471,27,5,832
+2026-06,Cabula VI,venda,2669,2561,3157,7,1,292
+2026-06,caixa d´agua,aluguel,,,,1,0,1917
+2026-06,Cajazeiras,aluguel,59,59,59,1,0,103
+2026-06,Cajazeiras,venda,3986,3682,4562,7,2,1079
+2026-06,Cajazeiras VIII,venda,4688,4688,4688,2,0,1762
+2026-06,Cajazeiras XI,aluguel,39,35,42,2,2,6
+2026-06,Cajazeiras XI,venda,3750,3750,3750,4,1,1098
+2026-06,Calçada,venda,1820,1820,1820,3,0,593
+2026-06,Caminho das Árvores,aluguel,76,59,103,48,4,209
+2026-06,Caminho das Árvores,venda,10900,8909,13027,391,32,382
+2026-06,Caminho de Areia,aluguel,69,69,69,1,1,15
+2026-06,Caminho de Areia,venda,3295,3295,3295,2,0,494
+2026-06,Campinas de Brotas,venda,6822,6235,8126,3,0,579
+2026-06,Campo Grande,aluguel,170,167,185,8,0,2968
+2026-06,Campo Grande,venda,5128,4995,5150,10,1,523
+2026-06,Canabrava,venda,3243,2987,3619,5,1,301
+2026-06,Candeal,aluguel,10,10,10,1,0,132
+2026-06,Candeal,venda,6606,4844,7935,68,4,514
+2026-06,Canela,aluguel,16,14,17,2,0,137
+2026-06,Canela,venda,5256,4146,8655,34,2,534
+2026-06,Capelinha,venda,1204,1204,1204,1,0,1155
+2026-06,Cassange,venda,3767,3714,3984,8,1,248
+2026-06,Castelo Branco,venda,5658,5250,6200,12,1,836
+2026-06,Centro,aluguel,90,85,95,2,2,12
+2026-06,Centro,venda,2262,2067,3674,13,0,600
+2026-06,Centro Administrativo da Bahia,venda,1167,1167,1167,2,0,240
+2026-06,Centro Histórico,venda,4241,3894,4604,4,0,156
+2026-06,Chame-Chame,aluguel,60,58,63,3,0,687
+2026-06,Chame-Chame,venda,4616,4174,5999,10,0,428
+2026-06,Chapada do Rio Vermelho,venda,,,,1,0,995
+2026-06,Cidade Jardim,aluguel,23,23,23,1,0,129
+2026-06,Cidade Jardim,venda,8327,6639,9195,32,4,287
+2026-06,Cidade Nova,venda,3104,2157,4052,3,0,450
+2026-06,Comércio,aluguel,30,24,36,3,0,688
+2026-06,Comércio,venda,10687,7728,14483,12,0,600
+2026-06,Corredor Da Vitória,venda,17591,16854,18328,3,0,132
+2026-06,Cosme de Farias,venda,4057,3985,4207,6,0,578
+2026-06,Costa Azul,aluguel,68,62,95,6,1,237
+2026-06,Costa Azul,venda,7463,4928,10300,109,13,440
+2026-06,Curuzu,venda,,,,2,0,1642
+2026-06,Daniel Lisboa,aluguel,,,,1,0,144
+2026-06,Daniel Lisboa,venda,5284,4190,5746,6,0,1520
+2026-06,Dois de Julho,aluguel,35,34,44,5,0,504
+2026-06,Dois de Julho,venda,3634,2800,9027,20,2,604
+2026-06,Dom Avelar,venda,4698,4622,4774,3,0,727
+2026-06,Doron,venda,7092,5046,7469,6,1,872
+2026-06,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1180
+2026-06,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1246
+2026-06,Engenho Velho de Brotas,venda,2765,2481,3152,16,1,918
+2026-06,Fazenda Grande 2,venda,4404,4214,4593,3,0,1672
+2026-06,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,31
+2026-06,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,945
+2026-06,Fazenda Grande I,venda,3701,3541,3862,6,0,1036
+2026-06,Fazenda Grande IV,aluguel,40,40,40,1,0,34
+2026-06,Fazenda Grande IV,venda,4140,3869,4412,3,0,273
+2026-06,Federação,aluguel,69,63,76,4,1,413
+2026-06,Federação,venda,8392,5164,9973,45,6,287
+2026-06,Garcia,venda,4472,3700,4666,8,0,684
+2026-06,Graça,aluguel,129,71,153,27,1,1280
+2026-06,Graça,venda,7435,4730,14626,140,13,338
+2026-06,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,258
+2026-06,HORTO BELA VISTA,aluguel,34,34,34,1,0,137
+2026-06,HORTO BELA VISTA,venda,7805,7343,8591,42,1,697
+2026-06,Horto Florestal,aluguel,103,76,116,5,0,360
+2026-06,Horto Florestal,venda,13568,11552,15592,253,16,408
+2026-06,IAPI,aluguel,38,38,38,2,0,1915
+2026-06,IAPI,venda,4050,3164,4926,9,2,805
+2026-06,Iguatemi,venda,7240,6793,7787,2,0,1554
+2026-06,Imbuí,aluguel,46,40,56,8,3,145
+2026-06,Imbuí,venda,7211,6261,8216,147,9,468
+2026-06,Ipitanga,venda,4724,4724,4724,1,0,272
+2026-06,Itaigara,aluguel,57,46,66,16,2,217
+2026-06,Itaigara,venda,9405,7347,11560,149,15,332
+2026-06,Itapuã,aluguel,91,79,111,15,1,147
+2026-06,Itapuã,venda,7187,5227,10455,168,12,470
+2026-06,Jaguaribe,aluguel,90,73,98,5,2,51
+2026-06,Jaguaribe,venda,12542,10886,14463,154,9,438
+2026-06,Jaguaripe I,venda,,,,2,0,1552
+2026-06,Jardim Apipema,aluguel,61,37,72,11,1,374
+2026-06,Jardim Apipema,venda,6398,4943,7789,57,4,351
+2026-06,Jardim Armacao,aluguel,29,26,32,1,1,17
+2026-06,Jardim Armacao,venda,8781,8011,9667,21,1,262
+2026-06,Jardim Cajazeiras,venda,5444,5250,6019,6,0,1129
+2026-06,Jardim das Margaridas,aluguel,42,42,42,2,1,494
+2026-06,Jardim das Margaridas,venda,4635,4023,5000,59,3,913
+2026-06,Jardim Nova Esperança,venda,3587,3121,3761,7,2,922
+2026-06,Jardim Placaford,aluguel,26,26,26,1,0,343
+2026-06,Jardim Placaford,venda,4062,3622,5547,14,1,282
+2026-06,Jardim Santo Inácio,venda,3375,3063,3688,2,0,140
+2026-06,Jardim Tropical,venda,5541,5322,5629,3,1,413
+2026-06,Liberdade,aluguel,100,73,125,3,0,632
+2026-06,Liberdade,venda,2875,2438,2985,6,0,1045
+2026-06,Lobato,aluguel,,,,2,0,1076
+2026-06,Lobato,venda,1129,1129,1129,1,0,373
+2026-06,Luís Anselmo,venda,9183,9122,9434,4,2,38
+2026-06,Luiz Anselmo,venda,6058,5885,7804,8,3,627
+2026-06,Macaúbas,venda,2273,2273,2273,3,0,328
+2026-06,Marechal Rondon,venda,2529,2529,2529,1,0,1003
+2026-06,Mares,aluguel,35,35,35,2,0,256
+2026-06,Mares,venda,1980,1980,1980,2,0,590
+2026-06,Massaranduba,venda,,,,1,0,958
+2026-06,Mata Escura,aluguel,19,19,19,1,0,1259
+2026-06,Mata Escura,venda,4268,1948,5642,12,0,473
+2026-06,Matatu,aluguel,25,25,25,4,0,247
+2026-06,Matatu,venda,4539,3704,5523,26,2,436
+2026-06,Monte Serrat,venda,,,,1,0,857
+2026-06,MUSSURUNGA,aluguel,30,25,35,2,0,207
+2026-06,MUSSURUNGA,venda,3528,2988,4069,3,1,379
+2026-06,Mussurunga I,aluguel,,,,2,0,1156
+2026-06,Mussurunga I,venda,3545,3398,3705,3,0,1853
+2026-06,Mussurunga II,venda,6422,6392,6422,5,0,437
+2026-06,Narandiba,aluguel,77,77,77,1,1,3
+2026-06,Narandiba,venda,7500,5540,9840,7,0,468
+2026-06,Nazaré,aluguel,36,36,36,7,0,376
+2026-06,Nazaré,venda,3298,2880,3688,30,0,754
+2026-06,Neves (Ilha de Maré),venda,145,145,145,1,0,1200
+2026-06,Nordeste de Amaralina,venda,4918,4918,4918,1,0,100
+2026-06,Nova Brasília,venda,4577,4254,4935,13,3,725
+2026-06,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,733
+2026-06,Novo Horizonte,venda,5778,5383,5816,8,1,688
+2026-06,Novo Marotinho,venda,,,,1,0,708
+2026-06,Ondina,aluguel,190,161,226,215,2,2251
+2026-06,Ondina,venda,12012,7605,17594,205,18,348
+2026-06,Paralela,aluguel,70,57,89,12,1,387
+2026-06,Paralela,venda,9129,8205,11285,72,7,415
+2026-06,Paripe,venda,1686,1686,1686,2,0,700
+2026-06,Parque Bela Vista,aluguel,48,39,59,9,1,421
+2026-06,Parque Bela Vista,venda,6856,5280,8742,63,12,600
+2026-06,Patamares,aluguel,64,56,80,21,4,210
+2026-06,Patamares,venda,10222,9032,11768,336,30,331
+2026-06,Pau da Lima,aluguel,59,50,68,2,0,513
+2026-06,Pau da Lima,venda,4048,4048,4048,2,0,1043
+2026-06,Pau Miúdo,venda,6483,4705,8261,3,0,476
+2026-06,Pernambués,venda,5590,4688,7627,26,2,864
+2026-06,Pero Vaz,aluguel,42,42,42,1,0,468
+2026-06,Pero Vaz,venda,,,,2,0,1244
+2026-06,Piatã,aluguel,55,38,68,13,0,150
+2026-06,Piatã,venda,6998,5779,9992,283,19,450
+2026-06,Pirajá,aluguel,40,40,40,1,0,1793
+2026-06,Pirajá,venda,5433,4383,6245,8,0,1457
+2026-06,Pituaçu,aluguel,36,36,36,3,0,132
+2026-06,Pituaçu,venda,10153,8629,12530,119,12,435
+2026-06,Pituba,aluguel,44,31,60,53,11,389
+2026-06,Pituba,venda,7954,5709,10284,478,48,367
+2026-06,Plataforma,aluguel,108,108,108,1,0,41
+2026-06,Plataforma,venda,2198,2198,2198,1,0,1580
+2026-06,Politeama,aluguel,28,28,28,1,0,1686
+2026-06,Politeama,venda,3743,3482,4449,8,0,314
+2026-06,Porto Seco Pirajá,aluguel,18,14,20,5,0,499
+2026-06,Porto Seco Pirajá,venda,6583,6240,6681,7,0,701
+2026-06,Praia do Flamengo,aluguel,38,38,38,6,0,118
+2026-06,Praia do Flamengo,venda,6963,5685,8491,67,4,460
+2026-06,Praia Grande,venda,3833,3833,3833,3,0,1175
+2026-06,Resgate,venda,4090,3820,4384,3,1,1050
+2026-06,Retiro,aluguel,64,64,64,1,0,755
+2026-06,Retiro,venda,4750,4166,5730,3,0,611
+2026-06,Ribeira,venda,2787,2202,3953,4,0,150
+2026-06,Rio Vermelho,aluguel,47,30,88,31,0,787
+2026-06,Rio Vermelho,venda,8142,5472,12098,208,22,374
+2026-06,Roma,aluguel,19,19,19,1,0,427
+2026-06,Roma,venda,841,841,841,1,0,63
+2026-06,Saboeiro,aluguel,31,31,31,1,0,228
+2026-06,Saboeiro,venda,5319,2333,6277,6,1,774
+2026-06,Santa Cruz,venda,4395,4131,4660,2,0,137
+2026-06,Santa Mônica,venda,2692,2692,2692,1,0,132
+2026-06,Santa Teresa,aluguel,43,43,43,1,1,2
+2026-06,Santa Teresa,venda,7542,6303,9229,19,1,731
+2026-06,Santo Antônio,aluguel,42,42,42,3,0,268
+2026-06,Santo Antônio,venda,6818,6818,6818,1,0,1302
+2026-06,Santo Antônio Além do Carmo,venda,4298,4298,4298,3,0,715
+2026-06,São Caetano,venda,1845,1597,1914,6,0,627
+2026-06,São Cristóvão,aluguel,49,27,67,7,0,743
+2026-06,São Cristóvão,venda,4226,3872,6163,21,1,853
+2026-06,São João do Cabrito,venda,,,,1,0,1673
+2026-06,São Marcos,venda,3822,2874,4508,6,0,359
+2026-06,São Rafael,aluguel,32,32,32,2,1,20
+2026-06,São Rafael,venda,5691,4624,7112,18,3,235
+2026-06,São Tomé,venda,844,844,844,1,0,1049
+2026-06,Saúde,venda,1794,1794,1794,2,0,1137
+2026-06,Sete de Abril,venda,3658,3658,3658,4,0,393
+2026-06,Stella Maris,aluguel,42,33,50,13,2,397
+2026-06,Stella Maris,venda,6997,5099,8978,147,16,392
+2026-06,Stiep,aluguel,43,43,44,3,1,83
+2026-06,Stiep,venda,7275,6018,8616,62,6,424
+2026-06,Sussuarana,aluguel,30,29,32,3,0,162
+2026-06,Sussuarana,venda,5515,2992,6130,17,0,590
+2026-06,Tancredo Neves,aluguel,34,34,34,1,0,2472
+2026-06,Tancredo Neves,venda,3548,3536,3560,1,1,58
+2026-06,Tororó,aluguel,28,28,28,1,0,911
+2026-06,Tororó,venda,1865,1865,1865,2,0,2286
+2026-06,Trobogy,aluguel,45,45,45,2,0,32
+2026-06,Trobogy,venda,6642,3978,8262,16,1,427
+2026-06,Uruguai,aluguel,84,84,84,2,0,161
+2026-06,Uruguai,venda,4194,4194,4194,3,0,859
+2026-06,Vale dos Lagos,venda,2685,2583,2788,2,0,46
+2026-06,Valéria,aluguel,8,8,8,2,0,979
+2026-06,Valéria,venda,448,270,626,3,0,706
+2026-06,Vila Canária,venda,5756,5101,5956,3,1,1880
+2026-06,Vila Laura,aluguel,70,70,70,2,0,1379
+2026-06,Vila Laura,venda,4354,3593,7440,45,2,544
+2026-06,Vila Ruy Barbosa,venda,,,,1,0,1856
+2026-06,Vitória,aluguel,154,140,165,13,1,1886
+2026-06,Vitória,venda,19187,14270,24171,57,2,275
+2026-07,Acupe de Brotas,aluguel,55,55,55,4,0,898
+2026-07,Acupe de Brotas,venda,3838,3108,5516,18,2,566
+2026-07,Águas Claras,venda,1600,1600,1600,1,0,2320
+2026-07,ALPHAVILLE2,venda,6097,5829,6219,13,0,605
+2026-07,Alphaville I,aluguel,65,57,77,24,6,157
+2026-07,Alphaville I,venda,11591,10275,13433,162,23,355
+2026-07,Alphaville II,aluguel,47,47,47,3,0,209
+2026-07,Alphaville II,venda,7797,6926,8347,103,4,497
+2026-07,Alto do Cabrito,venda,1633,1633,1633,1,0,1764
+2026-07,Alto do Coqueirinho,aluguel,,,,1,0,1284
+2026-07,Alto do Coqueirinho,venda,2000,2000,2000,2,0,1488
+2026-07,Alto do Peru,venda,2320,2320,2320,3,0,345
+2026-07,Amaralina,aluguel,31,27,49,6,0,602
+2026-07,Amaralina,venda,11732,5479,13808,28,1,428
+2026-07,Aquarius,aluguel,41,41,41,1,0,27
+2026-07,Aquarius,venda,10579,8874,12190,10,0,249
+2026-07,Areia Branca,venda,3960,3289,4840,12,2,675
+2026-07,Armação,aluguel,74,64,140,9,2,51
+2026-07,Armação,venda,9449,7997,12351,187,24,342
+2026-07,Arraial do Retiro,venda,2623,2623,2623,1,1,1695
+2026-07,Baixa de Quintas,aluguel,13,13,13,2,0,1007
+2026-07,Baixa de Quintas,venda,1828,1828,1828,1,0,1162
+2026-07,Barbalho,venda,4101,4028,4174,5,1,359
+2026-07,Barra,aluguel,159,111,203,244,5,2054
+2026-07,Barra,venda,17425,11970,20398,265,34,362
+2026-07,Barragem de Ipitanga,venda,393,393,393,1,0,1099
+2026-07,Barreiras,venda,2500,2500,2500,2,0,1000
+2026-07,Barris,aluguel,38,38,38,1,0,463
+2026-07,Barris,venda,3847,3573,4121,4,1,646
+2026-07,Barroquinha,venda,,,,1,0,1925
+2026-07,Boca da Mata,aluguel,26,26,26,1,0,82
+2026-07,Boca da Mata,venda,1595,1595,1595,2,0,1508
+2026-07,Boca do Rio,aluguel,32,29,35,3,0,216
+2026-07,Boca do Rio,venda,5389,4651,6845,8,1,900
+2026-07,Bonfim,venda,4046,3319,4773,4,0,763
+2026-07,Brotas,aluguel,33,31,36,7,1,763
+2026-07,Brotas,venda,4526,3879,6465,68,8,431
+2026-07,Cabula,aluguel,75,72,78,2,2,66
+2026-07,Cabula,venda,6457,4470,7375,31,7,747
+2026-07,Cabula VI,venda,2764,2571,3130,8,0,301
+2026-07,caixa d´agua,aluguel,,,,1,0,1947
+2026-07,Cajazeiras,aluguel,,,,0,0,
+2026-07,Cajazeiras,venda,3935,3793,4481,8,0,983
+2026-07,Cajazeiras VIII,venda,4688,4688,4688,2,0,1816
+2026-07,Cajazeiras XI,aluguel,39,35,42,2,0,27
+2026-07,Cajazeiras XI,venda,3714,3696,3732,4,1,974
+2026-07,Calçada,venda,1879,1864,1894,4,1,523
+2026-07,Caminho das Árvores,aluguel,78,60,101,52,20,209
+2026-07,Caminho das Árvores,venda,10843,8943,13035,405,51,381
+2026-07,Caminho de Areia,aluguel,58,58,59,2,2,28
+2026-07,Caminho de Areia,venda,3295,3295,3295,2,0,524
+2026-07,Campinas de Brotas,venda,6822,6235,8126,3,0,609
+2026-07,Campo Grande,aluguel,170,167,185,8,0,2998
+2026-07,Campo Grande,venda,5128,4965,5248,11,1,528
+2026-07,Canabrava,venda,3419,3104,3843,5,0,316
+2026-07,Candeal,aluguel,9,9,9,1,1,161
+2026-07,Candeal,venda,6556,4711,8034,66,6,525
+2026-07,Canela,aluguel,13,13,13,1,0,167
+2026-07,Canela,venda,5838,4399,8843,36,6,533
+2026-07,Capelinha,venda,1204,1204,1204,1,0,1185
+2026-07,Cassange,venda,3820,3759,4070,8,1,268
+2026-07,Castelo Branco,venda,5746,5296,6281,12,0,836
+2026-07,Centro,aluguel,90,85,95,2,0,39
+2026-07,Centro,venda,2892,2156,3869,15,1,559
+2026-07,Centro Administrativo da Bahia,venda,1167,1167,1167,2,0,270
+2026-07,Centro Histórico,venda,4240,3909,4587,4,1,182
+2026-07,Chame-Chame,aluguel,56,56,56,2,0,947
+2026-07,Chame-Chame,venda,4717,4253,6569,10,2,388
+2026-07,Chapada do Rio Vermelho,venda,,,,1,0,1024
+2026-07,Cidade Jardim,venda,8376,7213,9393,34,8,284
+2026-07,Cidade Nova,venda,3104,2157,4052,3,0,480
+2026-07,Comércio,aluguel,32,26,38,3,0,755
+2026-07,Comércio,venda,10082,8221,14751,13,1,585
+2026-07,Corredor Da Vitória,venda,17591,16854,18328,3,0,162
+2026-07,Cosme de Farias,venda,3960,3895,4094,7,1,533
+2026-07,Costa Azul,aluguel,68,63,96,6,0,271
+2026-07,Costa Azul,venda,7566,4982,10031,107,9,457
+2026-07,Curuzu,venda,,,,2,0,1671
+2026-07,Daniel Lisboa,aluguel,,,,1,0,174
+2026-07,Daniel Lisboa,venda,5284,4190,5746,6,0,1550
+2026-07,Dois de Julho,aluguel,37,34,43,4,3,747
+2026-07,Dois de Julho,venda,4019,3363,9693,19,0,648
+2026-07,Dom Avelar,venda,4698,4622,4774,3,0,757
+2026-07,Doron,venda,6302,4651,6987,6,1,829
+2026-07,Engenho Velho da Federação,aluguel,22,22,22,1,1,12
+2026-07,Engenho Velho da Federação,venda,3542,3542,3542,5,0,1134
+2026-07,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1276
+2026-07,Engenho Velho de Brotas,venda,2918,2605,3293,16,1,955
+2026-07,Fazenda Grande 2,venda,4404,4214,4593,3,0,1702
+2026-07,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,61
+2026-07,Fazenda Grande do Retiro,venda,1288,1288,1288,6,0,965
+2026-07,Fazenda Grande I,venda,3654,3470,3838,6,0,1114
+2026-07,Fazenda Grande III,venda,2167,2167,2167,1,1,3
+2026-07,Fazenda Grande IV,aluguel,40,40,40,1,0,64
+2026-07,Fazenda Grande IV,venda,4140,3869,4412,3,0,303
+2026-07,Federação,aluguel,30,24,63,6,1,345
+2026-07,Federação,venda,8601,5196,10323,46,3,288
+2026-07,Garcia,venda,4497,3881,4761,9,3,660
+2026-07,Graça,aluguel,133,99,157,24,1,1414
+2026-07,Graça,venda,7629,4890,14803,141,21,354
+2026-07,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,288
+2026-07,HORTO BELA VISTA,aluguel,39,36,41,1,2,137
+2026-07,HORTO BELA VISTA,venda,7792,7343,8540,41,2,732
+2026-07,Horto Florestal,aluguel,117,113,124,5,4,326
+2026-07,Horto Florestal,venda,13653,11650,15781,246,28,414
+2026-07,IAPI,aluguel,37,37,37,2,1,1931
+2026-07,IAPI,venda,4066,3172,4910,9,0,829
+2026-07,Iguatemi,venda,6812,6579,7572,3,1,1261
+2026-07,Imbuí,aluguel,46,37,56,6,2,86
+2026-07,Imbuí,venda,7287,6254,8257,149,33,463
+2026-07,Itaigara,aluguel,57,49,68,14,4,260
+2026-07,Itaigara,venda,9508,7378,11689,147,15,348
+2026-07,Itapuã,aluguel,86,76,105,14,3,167
+2026-07,Itapuã,venda,6989,5189,10313,172,8,478
+2026-07,Jaguaribe,aluguel,93,81,104,8,8,51
+2026-07,Jaguaribe,venda,12768,10997,14645,154,11,461
+2026-07,Jaguaripe I,venda,,,,2,0,1581
+2026-07,Jardim Apipema,aluguel,59,37,72,11,0,395
+2026-07,Jardim Apipema,venda,6430,4997,7763,55,2,355
+2026-07,Jardim Armacao,aluguel,74,73,75,1,1,17
+2026-07,Jardim Armacao,venda,9074,8252,9738,19,3,306
+2026-07,Jardim Cajazeiras,venda,5441,5240,6005,6,0,1166
+2026-07,Jardim das Margaridas,aluguel,41,41,41,2,1,540
+2026-07,Jardim das Margaridas,venda,4650,4045,5051,64,5,875
+2026-07,Jardim Nova Esperança,venda,3667,3531,4130,7,0,884
+2026-07,Jardim Placaford,aluguel,26,26,26,1,0,373
+2026-07,Jardim Placaford,venda,4150,3709,5487,15,1,297
+2026-07,Jardim Santo Inácio,venda,4000,4000,4000,1,0,167
+2026-07,Jardim Tropical,venda,5443,4968,5603,4,0,358
+2026-07,Liberdade,aluguel,100,73,125,3,0,662
+2026-07,Liberdade,venda,2843,2422,2969,6,0,1035
+2026-07,Lobato,aluguel,,,,2,0,1106
+2026-07,Lobato,venda,1129,1129,1129,1,0,403
+2026-07,Luís Anselmo,venda,9135,9074,9577,7,3,45
+2026-07,Luiz Anselmo,venda,6074,5840,9021,10,2,559
+2026-07,Macaúbas,venda,2273,2273,2273,3,0,352
+2026-07,Marechal Rondon,venda,2529,2529,2529,1,0,1032
+2026-07,Mares,aluguel,35,35,35,2,0,286
+2026-07,Mares,venda,1980,1980,1980,2,0,620
+2026-07,Massaranduba,venda,,,,1,0,987
+2026-07,Mata Escura,aluguel,19,19,19,1,0,1288
+2026-07,Mata Escura,venda,5188,2144,5613,11,0,511
+2026-07,Matatu,aluguel,28,27,29,3,1,310
+2026-07,Matatu,venda,4809,3428,5572,25,0,474
+2026-07,Monte Serrat,venda,,,,1,0,887
+2026-07,MUSSURUNGA,aluguel,30,25,35,2,0,237
+2026-07,MUSSURUNGA,venda,4727,3877,5517,4,3,244
+2026-07,Mussurunga I,aluguel,,,,2,0,1186
+2026-07,Mussurunga I,venda,3545,3398,3705,3,0,1883
+2026-07,Mussurunga II,venda,6422,6392,6422,4,1,385
+2026-07,Narandiba,aluguel,77,77,77,1,0,10
+2026-07,Narandiba,venda,7500,5540,9840,7,0,498
+2026-07,Nazaré,aluguel,36,36,36,6,0,357
+2026-07,Nazaré,venda,3303,2881,3695,30,1,790
+2026-07,Neves (Ilha de Maré),venda,145,145,145,1,0,1229
+2026-07,Nova Brasília,venda,4533,3853,4826,15,1,657
+2026-07,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,763
+2026-07,Novo Horizonte,venda,5769,5320,5816,8,0,684
+2026-07,Novo Marotinho,venda,,,,1,0,737
+2026-07,Ondina,aluguel,190,161,228,217,4,2265
+2026-07,Ondina,venda,12000,7791,17334,211,12,354
+2026-07,Paralela,aluguel,69,58,82,12,1,404
+2026-07,Paralela,venda,9536,8314,11424,77,19,399
+2026-07,Paripe,venda,1686,1686,1686,2,0,670
+2026-07,Parque Bela Vista,aluguel,54,44,64,9,2,456
+2026-07,Parque Bela Vista,venda,6803,5335,8417,60,11,600
+2026-07,Patamares,aluguel,81,65,91,29,20,149
+2026-07,Patamares,venda,10343,9051,11798,340,59,343
+2026-07,Pau da Lima,aluguel,54,47,60,4,4,333
+2026-07,Pau da Lima,venda,4048,4048,4048,2,0,1081
+2026-07,Pau Miúdo,venda,6483,4705,8261,3,0,506
+2026-07,Pernambués,venda,6272,4769,7893,25,1,837
+2026-07,Pero Vaz,aluguel,42,42,42,1,0,498
+2026-07,Pero Vaz,venda,,,,2,0,1273
+2026-07,Piatã,aluguel,58,45,69,13,4,174
+2026-07,Piatã,venda,7032,5771,9984,293,32,447
+2026-07,Pirajá,aluguel,40,40,40,1,0,1823
+2026-07,Pirajá,venda,5433,4383,6245,8,0,1487
+2026-07,Pituaçu,aluguel,40,40,40,4,1,126
+2026-07,Pituaçu,venda,10166,8641,12663,125,14,426
+2026-07,Pituba,aluguel,49,32,65,50,14,405
+2026-07,Pituba,venda,8082,5822,10382,488,75,368
+2026-07,Plataforma,aluguel,108,108,108,1,0,71
+2026-07,Plataforma,venda,2198,2198,2198,1,0,1609
+2026-07,Politeama,aluguel,28,28,28,1,0,1716
+2026-07,Politeama,venda,3818,3540,4569,8,0,324
+2026-07,Porto Seco Pirajá,aluguel,18,14,20,5,0,529
+2026-07,Porto Seco Pirajá,venda,6583,6245,6680,7,0,726
+2026-07,Praia do Flamengo,aluguel,38,38,38,6,0,148
+2026-07,Praia do Flamengo,venda,7095,6203,8568,65,4,464
+2026-07,Praia Grande,venda,3929,3929,3929,3,0,1133
+2026-07,Resgate,venda,4112,3840,4383,3,0,1098
+2026-07,Retiro,aluguel,64,64,64,1,0,785
+2026-07,Retiro,venda,4750,4166,5730,3,0,641
+2026-07,Ribeira,venda,2787,2190,3953,4,0,180
+2026-07,Rio Vermelho,aluguel,49,31,91,29,1,845
+2026-07,Rio Vermelho,venda,8745,5659,12642,208,11,394
+2026-07,Roma,aluguel,19,19,19,1,0,457
+2026-07,Roma,venda,799,799,799,1,0,93
+2026-07,Saboeiro,aluguel,31,31,31,1,0,258
+2026-07,Saboeiro,venda,4965,2308,6342,8,2,628
+2026-07,Santa Cruz,aluguel,29,29,29,1,1,6
+2026-07,Santa Cruz,venda,4395,4131,4660,2,0,167
+2026-07,Santa Mônica,venda,2692,2692,2692,1,0,162
+2026-07,Santa Teresa,aluguel,54,54,54,1,2,8
+2026-07,Santa Teresa,venda,7649,6447,9160,21,2,710
+2026-07,Santo Antônio,aluguel,42,42,42,3,0,298
+2026-07,Santo Antônio,venda,6818,6818,6818,1,0,1332
+2026-07,Santo Antônio Além do Carmo,venda,,,,2,0,874
+2026-07,São Caetano,venda,1836,1609,1901,6,0,640
+2026-07,São Cristóvão,aluguel,49,29,67,7,2,734
+2026-07,São Cristóvão,venda,4236,3654,6160,22,1,818
+2026-07,São João do Cabrito,venda,,,,1,0,1702
+2026-07,São Marcos,aluguel,,,,1,1,1
+2026-07,São Marcos,venda,4449,3000,4487,5,0,456
+2026-07,São Rafael,aluguel,32,32,32,2,0,52
+2026-07,São Rafael,venda,5844,4666,7476,18,0,256
+2026-07,São Tomé,venda,844,844,844,1,0,1079
+2026-07,Saúde,venda,1794,1794,1794,2,0,1099
+2026-07,Sete de Abril,venda,3658,3658,3658,4,0,397
+2026-07,Stella Maris,aluguel,38,36,52,14,2,396
+2026-07,Stella Maris,venda,6956,5014,9011,149,15,396
+2026-07,Stiep,aluguel,45,44,45,2,1,140
+2026-07,Stiep,venda,7272,6045,8550,61,8,427
+2026-07,Sussuarana,aluguel,30,29,32,3,0,192
+2026-07,Sussuarana,venda,5498,3093,6108,18,2,594
+2026-07,Tancredo Neves,aluguel,34,34,34,1,0,2502
+2026-07,Tancredo Neves,venda,2866,2513,3219,2,0,53
+2026-07,Tororó,aluguel,25,25,25,2,1,478
+2026-07,Tororó,venda,1865,1865,1865,2,0,2316
+2026-07,Trobogy,aluguel,29,29,29,1,1,44
+2026-07,Trobogy,venda,6610,5458,7958,16,8,415
+2026-07,Uruguai,aluguel,84,84,84,2,0,191
+2026-07,Uruguai,venda,4194,4194,4194,3,0,825
+2026-07,Vale dos Lagos,venda,2669,2557,2780,2,0,76
+2026-07,Valéria,aluguel,8,8,8,2,0,1009
+2026-07,Valéria,venda,448,270,626,3,0,736
+2026-07,Vila Canária,venda,5715,5049,5950,3,0,1880
+2026-07,Vila Laura,aluguel,61,61,61,3,2,1005
+2026-07,Vila Laura,venda,4665,3705,8421,43,2,580
+2026-07,Vila Ruy Barbosa,venda,,,,1,0,1886
+2026-07,Vitória,aluguel,153,139,164,13,0,1840
+2026-07,Vitória,venda,18741,13946,23710,54,2,288
+2026-08,Acupe,venda,4337,4337,4337,1,1,15
+2026-08,Acupe de Brotas,aluguel,55,55,55,4,0,957
+2026-08,Acupe de Brotas,venda,3684,3145,5934,20,4,508
+2026-08,Águas Claras,venda,1600,1600,1600,1,0,2351
+2026-08,Alphaville 2,venda,10072,9317,10335,4,0,787
+2026-08,ALPHAVILLE2,venda,6097,5903,6219,15,0,579
+2026-08,Alphaville I,aluguel,76,62,87,29,4,224
+2026-08,Alphaville I,venda,11666,10310,13390,191,28,373
+2026-08,Alphaville II,aluguel,48,46,50,4,0,248
+2026-08,Alphaville II,venda,8015,7017,8773,121,5,504
+2026-08,Alto das Pombas,venda,2667,2667,2667,1,0,1243
+2026-08,Alto do Peru,venda,2288,2288,2336,3,0,376
+2026-08,Amaralina,aluguel,25,25,26,4,1,576
+2026-08,Amaralina,venda,12105,5686,14002,28,2,379
+2026-08,Aquarius,aluguel,41,41,41,1,0,58
+2026-08,Aquarius,venda,10936,9456,13054,14,6,184
+2026-08,Areia Branca,venda,3927,3269,4836,12,2,675
+2026-08,Armação,aluguel,70,58,105,10,1,118
+2026-08,Armação,venda,9474,8025,12013,193,14,388
+2026-08,Arraial do Retiro,venda,2623,2623,2623,1,0,18
+2026-08,Av. A. C. Magalhães,venda,2820,2820,2820,4,0,207
+2026-08,Baixa de Quintas,aluguel,13,13,13,2,0,1038
+2026-08,Baixa de Quintas,venda,1828,1828,1828,1,0,1193
+2026-08,Barbalho,venda,4439,4359,4684,5,1,224
+2026-08,Barra,aluguel,158,109,202,251,5,2090
+2026-08,Barra,venda,17507,12634,20439,296,22,388
+2026-08,Barragem de Ipitanga,venda,393,393,393,1,0,1130
+2026-08,Barreiras,venda,2500,2500,2500,2,0,1031
+2026-08,Barris,venda,3855,3588,4123,3,2,768
+2026-08,Beiru/ Tancredo Neves,venda,,,,1,0,124
+2026-08,Boa Vista De Brotas,aluguel,21,21,21,1,0,15
+2026-08,Boca da Mata,aluguel,26,26,26,1,0,111
+2026-08,Boca da Mata,venda,1595,1595,1595,1,0,1616
+2026-08,Boca do Rio,aluguel,36,32,39,3,0,467
+2026-08,Boca do Rio,venda,7191,6629,8509,8,2,986
+2026-08,Bonfim,aluguel,23,23,23,1,0,44
+2026-08,Bonfim,venda,4046,3319,4773,4,0,794
+2026-08,Brotas,aluguel,428,239,617,5,0,875
+2026-08,Brotas,venda,4828,3980,7214,73,11,347
+2026-08,Cabula,aluguel,66,63,70,4,2,593
+2026-08,Cabula,venda,6508,4714,7305,34,3,711
+2026-08,Cabula 6,venda,5192,5192,5192,1,0,2318
+2026-08,Cabula VI,aluguel,28,28,28,1,0,21
+2026-08,Cabula VI,venda,2925,2591,3293,9,0,306
+2026-08,caixa d´agua,aluguel,24,24,24,2,1,1184
+2026-08,Cajazeiras,venda,3925,3720,4565,7,0,1133
+2026-08,Cajazeiras VII,aluguel,69,69,69,1,1,5
+2026-08,Cajazeiras VIII,venda,4688,4688,4688,1,0,1872
+2026-08,Cajazeiras XI,aluguel,44,43,44,1,0,59
+2026-08,Cajazeiras XI,venda,3471,3331,3610,3,0,275
+2026-08,Calçada,venda,1911,1887,1935,4,0,499
+2026-08,Caminho das Árvores,aluguel,77,58,95,65,13,304
+2026-08,Caminho das Árvores,venda,10894,8931,13124,430,57,381
+2026-08,Caminho de Areia,aluguel,51,51,52,3,0,48
+2026-08,Caminho de Areia,venda,3295,3295,3295,2,0,555
+2026-08,Campinas de Brotas,venda,6822,6235,8126,3,0,640
+2026-08,Campo Grande,aluguel,170,167,185,8,0,3029
+2026-08,Campo Grande,venda,5148,4929,5443,12,1,516
+2026-08,Canabrava,venda,3315,3119,3525,3,0,438
+2026-08,Candeal,aluguel,29,26,32,3,2,85
+2026-08,Candeal,venda,6462,4742,8218,71,6,491
+2026-08,Canela,aluguel,45,33,56,2,0,145
+2026-08,Canela,venda,6277,4296,8922,40,4,451
+2026-08,Capelinha,venda,1204,1204,1204,1,0,1216
+2026-08,Cassange,venda,3763,3719,4088,10,2,240
+2026-08,Castelo Branco,venda,5321,4920,5683,11,0,814
+2026-08,Centro,aluguel,90,85,95,2,0,70
+2026-08,Centro,venda,3255,2172,3429,15,1,587
+2026-08,Centro Administrativo da Bahia,venda,1167,1167,1167,1,0,438
+2026-08,Centro Histórico,venda,4235,3889,4597,5,0,180
+2026-08,Chame-Chame,aluguel,56,56,56,2,0,978
+2026-08,Chame-Chame,venda,5478,4145,7008,10,0,429
+2026-08,Cidade Jardim,venda,8311,7194,9493,42,6,306
+2026-08,Cidade Nova,venda,3104,2157,4052,3,0,511
+2026-08,Comércio,aluguel,34,28,40,3,0,786
+2026-08,Comércio,venda,12024,8662,16484,16,3,531
+2026-08,Corredor Da Vitória,venda,14126,9526,16518,6,4,111
+2026-08,Cosme de Farias,venda,4044,3982,4167,5,0,376
+2026-08,Costa Azul,aluguel,86,72,103,5,0,300
+2026-08,Costa Azul,venda,7525,4866,10020,108,4,487
+2026-08,Daniel Lisboa,aluguel,,,,1,0,200
+2026-08,Daniel Lisboa,venda,4012,3077,4866,5,1,1802
+2026-08,Dois de Julho,aluguel,41,38,45,3,0,1046
+2026-08,Dois de Julho,venda,3949,3336,13618,19,2,719
+2026-08,Dom Avelar,venda,4698,4622,4774,4,0,714
+2026-08,Doron,venda,3718,3325,5142,3,2,134
+2026-08,Endereço: Rua Rodolpho Coelho Cavalcante - Stiep,venda,3222,3222,3222,1,0,207
+2026-08,Engenho Velho da Federação,venda,3542,3542,3542,1,0,459
+2026-08,Engenho Velho de Brotas,aluguel,21,21,21,1,1,1286
+2026-08,Engenho Velho de Brotas,venda,3427,3219,3871,15,0,934
+2026-08,Fazenda Grande 2,venda,4404,4214,4593,3,0,1733
+2026-08,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,92
+2026-08,Fazenda Grande do Retiro,venda,1288,1288,1288,2,0,901
+2026-08,Fazenda Grande I,venda,3654,3470,3838,4,0,1305
+2026-08,Fazenda Grande III,venda,2167,2167,2167,1,0,22
+2026-08,Fazenda Grande IV,aluguel,40,40,40,1,0,88
+2026-08,Fazenda Grande IV,venda,4140,3869,4412,3,0,334
+2026-08,Federação,aluguel,19,18,58,5,1,683
+2026-08,Federação,venda,8861,5229,11077,46,6,286
+2026-08,Garcia,venda,4825,4466,5241,12,2,496
+2026-08,Graça,aluguel,128,85,157,27,7,1285
+2026-08,Graça,venda,8715,5323,14935,173,14,388
+2026-08,Granjas Rurais Presidente Vargas,venda,4286,4286,4286,2,0,319
+2026-08,HORTO BELA VISTA,aluguel,43,38,48,2,0,130
+2026-08,HORTO BELA VISTA,venda,7795,7343,8538,39,1,747
+2026-08,Horto Florestal,aluguel,98,89,120,9,2,239
+2026-08,Horto Florestal,venda,13775,11742,15751,293,31,405
+2026-08,IAPI,aluguel,35,35,35,2,0,1915
+2026-08,IAPI,venda,4066,3172,4890,9,0,860
+2026-08,Iguatemi,venda,6880,6613,7607,3,0,1346
+2026-08,Imbuí,aluguel,44,39,48,6,5,460
+2026-08,Imbuí,venda,7350,6227,8175,156,24,492
+2026-08,Itaigara,aluguel,57,49,81,14,2,377
+2026-08,Itaigara,venda,9565,7340,11778,156,14,365
+2026-08,Itapuã,aluguel,77,74,96,12,0,204
+2026-08,Itapuã,venda,6970,5268,10073,169,4,488
+2026-08,Jaguaribe,aluguel,95,87,101,10,1,192
+2026-08,Jaguaribe,venda,12914,11211,14867,181,27,455
+2026-08,Jardim Apipema,aluguel,59,39,72,11,0,427
+2026-08,Jardim Apipema,venda,6591,5260,8028,49,5,368
+2026-08,Jardim Armacao,aluguel,77,74,79,2,0,41
+2026-08,Jardim Armacao,venda,9686,8738,12396,21,2,294
+2026-08,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1396
+2026-08,Jardim das Margaridas,aluguel,42,41,43,2,1,496
+2026-08,Jardim das Margaridas,venda,4666,4229,5186,63,6,886
+2026-08,Jardim Nova Esperança,venda,3860,3585,4315,8,0,844
+2026-08,Jardim Placaford,aluguel,26,26,26,2,0,519
+2026-08,Jardim Placaford,venda,4272,3510,5821,15,0,224
+2026-08,Jardim Santo Inácio,venda,4000,4000,4000,1,0,198
+2026-08,Jardim Tropical,aluguel,37,37,37,1,0,21
+2026-08,Jardim Tropical,venda,5319,4639,5510,4,0,354
+2026-08,Jd Nova Esperanca,venda,3654,3654,3654,1,0,2301
+2026-08,Liberdade,aluguel,100,73,125,3,0,693
+2026-08,Liberdade,venda,2641,2441,2841,4,1,552
+2026-08,Lobato,aluguel,,,,1,0,1874
+2026-08,Lobato,venda,1129,1129,1129,1,0,434
+2026-08,Loteamento Aquarios,venda,8750,8750,8750,1,0,49
+2026-08,Luís Anselmo,venda,9380,9069,10039,9,4,63
+2026-08,Luiz Anselmo,aluguel,51,51,51,1,1,10
+2026-08,Luiz Anselmo,venda,6119,5902,10032,11,0,533
+2026-08,Macaúbas,venda,2273,2273,2273,3,0,387
+2026-08,Mares,aluguel,35,35,35,1,0,340
+2026-08,Mares,venda,1980,1980,1980,2,0,651
+2026-08,Mata Escura,venda,5894,2927,5917,8,0,362
+2026-08,Matatu,aluguel,33,30,37,4,1,277
+2026-08,Matatu,venda,4800,3373,5930,22,1,499
+2026-08,Monte Serrat,venda,,,,1,0,918
+2026-08,Morro do Gato ,aluguel,46,46,46,1,0,440
+2026-08,Morro do Gato ,venda,,,,1,0,2575
+2026-08,MUSSURUNGA,aluguel,30,25,35,2,0,268
+2026-08,MUSSURUNGA,venda,4304,3425,5113,5,1,338
+2026-08,Mussurunga I,aluguel,,,,2,0,1217
+2026-08,Mussurunga I,venda,3545,3398,3705,3,0,1914
+2026-08,Mussurunga II,venda,6422,6403,6510,6,4,424
+2026-08,Narandiba,venda,7500,5574,9694,7,0,517
+2026-08,Nazaré,aluguel,31,31,31,7,1,552
+2026-08,Nazaré,venda,3280,2901,3647,30,1,851
+2026-08,Nova Brasília,venda,4465,3578,4949,17,2,653
+2026-08,Nova Brasília de Itapuã,venda,2100,2100,2100,1,0,792
+2026-08,Novo Horizonte,venda,5608,5285,5806,7,0,777
+2026-08,Ondina,aluguel,190,160,226,218,3,2436
+2026-08,Ondina,venda,12142,8461,18061,217,9,368
+2026-08,Paralela,aluguel,69,57,80,17,5,430
+2026-08,Paralela,venda,10276,8467,11531,103,10,420
+2026-08,Paramana (Ilha dos Frades),venda,281,281,281,1,1,15
+2026-08,Paripe,venda,1686,1686,1686,1,0,144
+2026-08,Parque Bela Vista,aluguel,62,48,72,11,2,457
+2026-08,Parque Bela Vista,venda,6540,5080,8112,54,5,619
+2026-08,Patamares,aluguel,72,61,77,32,8,245
+2026-08,Patamares,venda,10651,9236,12065,407,70,342
+2026-08,Pau da Lima,aluguel,57,49,64,6,0,214
+2026-08,Pau da Lima,venda,,,,1,0,1187
+2026-08,Pau Miúdo,aluguel,,,,1,0,825
+2026-08,Pau Miúdo,venda,3952,3723,4181,2,0,667
+2026-08,Pedra do Sal,venda,,,,1,0,1969
+2026-08,Pernambués,venda,6626,4774,8000,23,0,878
+2026-08,Pero Vaz,aluguel,42,42,42,1,0,529
+2026-08,Piatã,aluguel,65,59,73,11,2,164
+2026-08,Piatã,venda,7163,5827,10037,298,21,454
+2026-08,Pirajá,aluguel,40,40,40,1,0,1854
+2026-08,Pirajá,venda,5180,4249,5882,7,0,1693
+2026-08,Pituaçu,aluguel,50,49,51,4,2,284
+2026-08,Pituaçu,venda,10444,8773,13055,149,28,431
+2026-08,Pituba,aluguel,47,34,65,54,8,498
+2026-08,Pituba,venda,8196,6081,10443,546,62,366
+2026-08,Plataforma,aluguel,108,108,108,1,0,97
+2026-08,Politeama,aluguel,28,28,28,1,0,1747
+2026-08,Politeama,venda,4138,3853,5010,5,0,215
+2026-08,Porto Seco Pirajá,aluguel,18,14,20,5,0,560
+2026-08,Porto Seco Pirajá,venda,6583,6406,6629,5,0,595
+2026-08,Praia do Flamengo,aluguel,39,38,40,7,3,133
+2026-08,Praia do Flamengo,venda,7043,5695,8537,65,6,493
+2026-08,Praia Grande,venda,4823,4823,4823,1,0,493
+2026-08,Resgate,venda,3922,3703,4141,3,0,1160
+2026-08,Retiro,aluguel,64,64,64,1,0,810
+2026-08,Retiro,venda,5098,4547,5904,3,0,766
+2026-08,Ribeira,venda,3630,3137,4593,5,0,403
+2026-08,Rio Vermelho,aluguel,51,37,88,32,3,816
+2026-08,Rio Vermelho,venda,9338,5933,12977,232,20,410
+2026-08,Roma,aluguel,19,19,19,1,0,488
+2026-08,Roma,venda,1642,1642,1642,1,0,124
+2026-08,Saboeiro,aluguel,31,31,31,1,0,289
+2026-08,Saboeiro,venda,5011,2539,6177,9,1,625
+2026-08,Santa Cruz,aluguel,29,29,29,1,0,15
+2026-08,Santa Cruz,venda,4395,4131,4660,2,0,198
+2026-08,Santa Mônica,venda,2692,2692,2692,1,0,193
+2026-08,Santa Teresa,aluguel,59,59,59,2,0,21
+2026-08,Santa Teresa,venda,7272,6057,9010,20,3,548
+2026-08,Santo Antônio,aluguel,37,37,37,4,1,259
+2026-08,Santo Antônio,venda,6818,6818,6818,1,0,1363
+2026-08,São Caetano,venda,1748,1718,1778,5,0,522
+2026-08,São Cristóvão,aluguel,53,40,61,9,1,977
+2026-08,São Cristóvão,venda,4603,4254,6154,22,1,789
+2026-08,São Marcos,aluguel,100,100,100,1,1,16
+2026-08,São Marcos,venda,4426,3000,4454,5,0,489
+2026-08,São Rafael,aluguel,32,32,32,1,0,89
+2026-08,São Rafael,venda,6438,4684,7674,16,0,238
+2026-08,São Tomé,venda,844,844,844,1,0,1110
+2026-08,Saúde,venda,1794,1794,1794,1,0,496
+2026-08,Sete de Abril,aluguel,42,42,42,1,0,140
+2026-08,Sete de Abril,venda,3658,3658,3658,3,0,183
+2026-08,Stella Maris,aluguel,50,41,57,12,1,372
+2026-08,Stella Maris,venda,7137,5146,9146,153,10,390
+2026-08,Stiep,aluguel,41,38,43,3,1,110
+2026-08,Stiep,venda,7568,6522,8729,69,11,432
+2026-08,Sussuarana,aluguel,30,29,32,3,0,225
+2026-08,Sussuarana,venda,5476,3168,6088,17,0,605
+2026-08,Tancredo Neves,aluguel,34,34,34,1,0,2533
+2026-08,Tancredo Neves,venda,2866,2513,3219,2,0,84
+2026-08,Tororó,aluguel,25,25,25,2,0,527
+2026-08,Tororó,venda,1865,1865,1865,2,0,2347
+2026-08,Trobogy,aluguel,29,29,29,2,0,46
+2026-08,Trobogy,venda,6716,4747,8255,24,3,362
+2026-08,Uruguai,aluguel,84,84,84,2,0,222
+2026-08,Uruguai,venda,3883,3883,3883,2,0,262
+2026-08,Vale dos Lagos,venda,2669,2557,2780,2,0,107
+2026-08,Valéria,aluguel,8,8,8,1,0,1692
+2026-08,Valéria,venda,448,270,626,4,0,1306
+2026-08,Vila Canária,venda,5935,5411,6259,4,1,1421
+2026-08,Vila Laura,aluguel,48,46,50,6,4,694
+2026-08,Vila Laura,venda,5096,3703,8842,41,2,654
+2026-08,Vila Ruy Barbosa,venda,,,,1,0,1917
+2026-08,Vitória,aluguel,153,131,164,13,0,1854
+2026-08,Vitória,venda,19204,14325,23849,65,1,340
+2026-09,Acupe,venda,3132,3132,3132,2,1,30
+2026-09,Acupe de Brotas,aluguel,6386,5859,6914,4,1,922
+2026-09,Acupe de Brotas,venda,3905,3161,7391,20,0,512
+2026-09,Águas Claras,aluguel,23,23,23,1,1,0
+2026-09,Águas Claras,venda,1636,1636,1636,1,1,2302
+2026-09,Alphaville 2,venda,10072,9317,10335,4,0,816
+2026-09,ALPHAVILLE2,venda,6097,5914,6219,15,0,608
+2026-09,Alphaville I,aluguel,80,70,91,28,4,181
+2026-09,Alphaville I,venda,11686,10314,13432,199,26,360
+2026-09,Alphaville II,aluguel,47,45,49,4,1,264
+2026-09,Alphaville II,venda,8128,7136,8936,125,6,516
+2026-09,Alto do Peru,venda,1986,1986,2487,3,0,407
+2026-09,Amaralina,aluguel,42,33,59,6,1,455
+2026-09,Amaralina,venda,12064,5866,13557,24,2,367
+2026-09,Aquarius,aluguel,41,41,41,1,0,89
+2026-09,Aquarius,venda,12546,10000,13524,17,6,147
+2026-09,Areia Branca,venda,3843,3128,4840,14,2,626
+2026-09,Armação,aluguel,80,65,112,8,3,134
+2026-09,Armação,venda,9482,8036,12643,172,9,410
+2026-09,Arraial do Retiro,venda,2623,2623,2623,1,0,49
+2026-09,Av. A. C. Magalhães,venda,2820,2820,2820,4,0,236
+2026-09,Baixa de Quintas,aluguel,13,13,13,2,0,1069
+2026-09,Baixa de Quintas,venda,1828,1828,1828,1,0,1224
+2026-09,Barbalho,venda,4893,4772,5015,3,0,101
+2026-09,Barra,aluguel,158,108,204,251,2,2128
+2026-09,Barra,venda,17660,12786,20562,286,26,383
+2026-09,Barragem de Ipitanga,venda,393,393,393,1,0,1161
+2026-09,Barreiras,venda,3383,2942,3825,2,1,932
+2026-09,Barris,aluguel,,,,1,2,5
+2026-09,Barris,venda,3847,3573,4121,3,1,810
+2026-09,Beiru/ Tancredo Neves,venda,,,,1,0,153
+2026-09,Boa Vista De Brotas,aluguel,21,21,21,1,0,44
+2026-09,Boca do Rio,aluguel,37,34,40,3,2,563
+2026-09,Boca do Rio,venda,7345,6084,7614,10,3,781
+2026-09,Bonfim,aluguel,23,23,23,1,0,73
+2026-09,Bonfim,venda,4046,3319,4773,4,0,825
+2026-09,Brotas,aluguel,50,50,50,4,1,826
+2026-09,Brotas,venda,5183,3991,7617,65,2,385
+2026-09,Cabula,aluguel,57,45,65,6,2,484
+2026-09,Cabula,venda,6296,4748,7059,31,1,786
+2026-09,Cabula 6,venda,5192,5192,5192,1,0,2347
+2026-09,Cabula VI,aluguel,28,28,28,1,0,50
+2026-09,Cabula VI,venda,3230,2831,3526,6,1,216
+2026-09,caixa d´agua,aluguel,22,22,22,3,1,854
+2026-09,Caixa D' Água,aluguel,17,17,17,1,0,18
+2026-09,Cajazeiras,venda,3956,3664,4602,7,0,1224
+2026-09,Cajazeiras VI,venda,2140,2140,2140,1,1,9
+2026-09,Cajazeiras VII,aluguel,69,69,69,1,0,25
+2026-09,Cajazeiras VIII,venda,4594,4594,4594,1,1,1839
+2026-09,Cajazeiras XI,aluguel,38,37,40,2,2,67
+2026-09,Cajazeiras XI,venda,3471,3331,3610,3,0,306
+2026-09,Calçada,venda,1911,1887,1935,4,0,530
+2026-09,Caminho das Árvores,aluguel,77,59,98,59,9,311
+2026-09,Caminho das Árvores,venda,10914,8974,13164,441,50,369
+2026-09,Caminho de Areia,aluguel,51,51,52,3,0,79
+2026-09,Caminho de Areia,venda,3295,3295,3295,2,0,586
+2026-09,Campinas de Brotas,venda,8735,8387,9083,2,0,886
+2026-09,Campo Grande,aluguel,170,167,185,8,0,3060
+2026-09,Campo Grande,venda,5179,4927,5815,12,1,467
+2026-09,Canabrava,venda,3657,3657,3657,2,0,463
+2026-09,Candeal,aluguel,40,33,41,3,0,96
+2026-09,Candeal,venda,6747,4765,8453,69,4,494
+2026-09,Canela,aluguel,73,73,73,1,1,63
+2026-09,Canela,venda,7091,4099,8943,38,3,456
+2026-09,Capelinha,venda,1204,1204,1204,1,0,1247
+2026-09,Cassange,venda,3422,3275,3611,9,1,238
+2026-09,Castelo Branco,venda,5073,4696,5397,12,1,808
+2026-09,Centro,aluguel,89,84,94,2,1,99
+2026-09,Centro,venda,3278,2411,3486,14,3,540
+2026-09,Centro Administrativo da Bahia,venda,,,,1,0,489
+2026-09,Centro Histórico,venda,4867,4181,5465,5,0,211
+2026-09,Chame-Chame,aluguel,56,56,56,2,0,1009
+2026-09,Chame-Chame,venda,5371,4073,7191,9,1,465
+2026-09,Cidade Jardim,venda,8390,7046,9618,42,4,288
+2026-09,Cidade Nova,venda,3104,2157,4052,3,0,542
+2026-09,Comércio,aluguel,34,28,40,3,0,817
+2026-09,Comércio,venda,13279,9596,18460,17,1,505
+2026-09,Corredor Da Vitória,venda,16718,14887,20193,5,0,100
+2026-09,Cosme de Farias,venda,4051,4022,4079,4,1,383
+2026-09,Costa Azul,aluguel,78,65,98,4,1,328
+2026-09,Costa Azul,venda,7554,4907,10209,101,9,481
+2026-09,Daniel Lisboa,venda,3824,2912,4736,6,0,1461
+2026-09,Dois de Julho,aluguel,50,49,51,2,1,1225
+2026-09,Dois de Julho,venda,3925,3322,14327,20,2,721
+2026-09,Dom Avelar,aluguel,13,13,13,2,2,8
+2026-09,Dom Avelar,venda,4698,4622,4774,4,0,734
+2026-09,Doron,venda,3786,3553,5143,3,1,75
+2026-09,Endereço: Rua Rodolpho Coelho Cavalcante - Stiep,venda,3222,3222,3222,1,0,236
+2026-09,Engenho Velho da Federação,venda,3542,3542,3542,1,0,486
+2026-09,Engenho Velho de Brotas,aluguel,21,21,21,1,0,1338
+2026-09,Engenho Velho de Brotas,venda,3422,3231,3823,15,0,971
+2026-09,Fazenda Grande 2,venda,4404,4214,4593,3,0,1764
+2026-09,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,123
+2026-09,Fazenda Grande do Retiro,venda,1288,1288,1288,2,0,932
+2026-09,Fazenda Grande I,venda,4366,4143,4590,4,0,1430
+2026-09,Fazenda Grande III,venda,2167,2167,2167,1,0,53
+2026-09,Fazenda Grande IV,venda,3420,3420,3420,2,0,371
+2026-09,Federação,aluguel,38,28,70,5,2,418
+2026-09,Federação,venda,8733,5787,10317,46,3,293
+2026-09,Garcia,venda,4921,4467,5475,12,0,477
+2026-09,Graça,aluguel,130,80,159,26,0,1344
+2026-09,Graça,venda,9838,5466,15444,159,16,406
+2026-09,Granjas Rurais Presidente Vargas,venda,4499,4393,4606,3,1,244
+2026-09,HORTO BELA VISTA,aluguel,34,34,34,1,0,236
+2026-09,HORTO BELA VISTA,venda,7805,7301,8497,33,1,833
+2026-09,Horto Florestal,aluguel,107,90,122,8,1,265
+2026-09,Horto Florestal,venda,14196,12026,15975,297,25,399
+2026-09,IAPI,aluguel,35,35,35,2,0,1946
+2026-09,IAPI,venda,3870,3081,4586,9,0,930
+2026-09,Iguatemi,venda,7340,6843,7837,2,0,1736
+2026-09,Imbuí,aluguel,47,39,52,8,7,298
+2026-09,Imbuí,venda,7344,6464,8223,154,18,484
+2026-09,Itaigara,aluguel,55,46,92,13,2,427
+2026-09,Itaigara,venda,9536,7065,11806,149,8,386
+2026-09,Itapuã,aluguel,81,71,99,13,3,221
+2026-09,Itapuã,venda,7055,5378,9994,159,10,532
+2026-09,Jaguaribe,aluguel,87,83,89,6,1,179
+2026-09,Jaguaribe,venda,13232,11544,15125,194,32,421
+2026-09,Jardim Apipema,aluguel,58,39,72,11,0,465
+2026-09,Jardim Apipema,venda,7116,5643,8848,52,11,334
+2026-09,Jardim Armacao,aluguel,77,74,79,2,0,72
+2026-09,Jardim Armacao,venda,9705,8774,13952,21,3,313
+2026-09,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1427
+2026-09,Jardim das Margaridas,aluguel,37,37,37,2,0,568
+2026-09,Jardim das Margaridas,venda,4667,4211,5117,60,3,930
+2026-09,Jardim Nova Esperança,venda,3805,3505,4163,7,0,1029
+2026-09,Jardim Placaford,aluguel,26,26,26,1,0,406
+2026-09,Jardim Placaford,venda,4161,3373,5790,15,0,244
+2026-09,Jardim Santo Inácio,venda,4000,4000,4000,1,0,229
+2026-09,Jardim Tropical,aluguel,37,37,37,1,0,50
+2026-09,Jardim Tropical,venda,5107,4533,5404,3,0,390
+2026-09,Jd Nova Esperanca,venda,3654,3654,3654,1,0,2330
+2026-09,Liberdade,aluguel,100,73,125,3,0,724
+2026-09,Liberdade,venda,2664,2481,2846,4,0,550
+2026-09,Lobato,aluguel,,,,1,0,2014
+2026-09,Lobato,venda,1129,1129,1129,1,0,465
+2026-09,Loteamento Aquarios,venda,8750,8750,8750,1,0,78
+2026-09,Luís Anselmo,venda,9425,9074,10187,11,2,73
+2026-09,Luiz Anselmo,aluguel,51,51,51,1,0,32
+2026-09,Luiz Anselmo,venda,6430,5733,9635,9,0,748
+2026-09,Macaúbas,venda,2273,2273,2273,3,0,419
+2026-09,Mares,aluguel,35,35,35,2,1,280
+2026-09,Mares,venda,1980,1980,1980,2,0,682
+2026-09,Mata Escura,venda,5965,3012,5989,8,0,400
+2026-09,Matatu,aluguel,32,29,34,4,0,329
+2026-09,Matatu,venda,4550,3257,5702,21,0,557
+2026-09,Monte Serrat,venda,,,,1,0,949
+2026-09,Morro do Gato ,aluguel,46,46,46,1,0,469
+2026-09,Morro do Gato ,venda,,,,1,0,2604
+2026-09,MUSSURUNGA,aluguel,30,25,35,2,0,299
+2026-09,MUSSURUNGA,venda,4953,4485,5345,5,1,231
+2026-09,Mussurunga I,aluguel,,,,2,0,1248
+2026-09,Mussurunga I,venda,3545,3398,3705,3,0,1945
+2026-09,Mussurunga II,venda,6434,6422,6702,8,1,231
+2026-09,Narandiba,venda,7289,5464,8277,8,3,469
+2026-09,Nazaré,aluguel,33,33,33,8,1,874
+2026-09,Nazaré,venda,3125,2851,3467,27,0,930
+2026-09,Nova Brasília,venda,4492,4135,4777,12,1,862
+2026-09,Nova Brasília de Itapuã,venda,2200,2200,2200,1,1,6
+2026-09,Novo Horizonte,venda,5541,5271,5796,7,1,806
+2026-09,Ondina,aluguel,191,161,226,219,3,2481
+2026-09,Ondina,venda,12217,8614,18171,210,19,369
+2026-09,Paralela,aluguel,62,54,72,14,4,385
+2026-09,Paralela,venda,10263,8458,11625,97,13,421
+2026-09,Paramana (Ilha dos Frades),venda,281,281,281,1,0,45
+2026-09,Paripe,venda,1686,1686,1686,1,0,175
+2026-09,Parque Bela Vista,aluguel,59,49,69,10,2,481
+2026-09,Parque Bela Vista,venda,6246,4799,8028,53,8,633
+2026-09,Patamares,aluguel,66,58,77,26,10,243
+2026-09,Patamares,venda,10840,9461,12331,434,70,316
+2026-09,Pau da Lima,aluguel,59,50,68,5,1,287
+2026-09,Pau da Lima,venda,,,,1,0,1218
+2026-09,Pau Miúdo,aluguel,,,,1,0,847
+2026-09,Pau Miúdo,venda,3157,3120,3194,3,1,589
+2026-09,Pedra do Sal,venda,,,,1,0,1998
+2026-09,Periperi,aluguel,40,40,40,1,1,0
+2026-09,Pernambués,venda,6221,4627,7961,21,2,921
+2026-09,Pero Vaz,aluguel,42,42,42,1,0,560
+2026-09,Piatã,aluguel,53,50,58,7,5,107
+2026-09,Piatã,venda,7107,5831,10037,270,31,442
+2026-09,Pirajá,aluguel,40,40,40,1,0,1885
+2026-09,Pirajá,venda,5327,4327,5995,8,1,1611
+2026-09,Pituaçu,aluguel,47,40,52,5,1,247
+2026-09,Pituaçu,venda,10546,8792,13153,160,18,405
+2026-09,Pituba,aluguel,45,35,60,56,13,522
+2026-09,Pituba,venda,8301,6169,10485,540,79,355
+2026-09,Politeama,aluguel,28,28,28,1,0,1778
+2026-09,Politeama,venda,4057,3822,4460,4,0,184
+2026-09,Porto Seco Pirajá,aluguel,18,14,20,5,0,589
+2026-09,Porto Seco Pirajá,venda,6614,6406,6694,5,0,626
+2026-09,Praia do Flamengo,aluguel,40,38,41,6,0,135
+2026-09,Praia do Flamengo,venda,6927,5350,8244,62,4,495
+2026-09,Praia Grande,venda,4823,4823,4823,1,0,524
+2026-09,Resgate,venda,3131,3131,3131,2,0,1321
+2026-09,Retiro,venda,5730,5240,6220,2,0,967
+2026-09,Ribeira,venda,3335,2806,4369,5,0,366
+2026-09,Rio Vermelho,aluguel,56,40,104,34,1,806
+2026-09,Rio Vermelho,venda,9944,6172,13365,229,22,391
+2026-09,Roma,aluguel,19,19,19,1,0,519
+2026-09,Roma,venda,2711,2711,2711,1,0,156
+2026-09,Saboeiro,aluguel,31,31,31,1,0,313
+2026-09,Saboeiro,venda,5616,3202,6448,8,0,701
+2026-09,Santa Cruz,aluguel,29,29,29,1,1,2
+2026-09,Santa Cruz,venda,4395,4131,4660,2,0,229
+2026-09,Santa Mônica,venda,2692,2692,2692,1,0,220
+2026-09,Santa Teresa,aluguel,59,59,59,2,0,52
+2026-09,Santa Teresa,venda,7407,6178,8887,18,1,529
+2026-09,Santo Antônio,aluguel,37,37,37,4,0,280
+2026-09,Santo Antônio,venda,6818,6818,6818,1,0,1394
+2026-09,São Caetano,venda,1709,1671,1747,4,0,583
+2026-09,São Cristóvão,aluguel,51,37,66,6,0,1354
+2026-09,São Cristóvão,venda,5518,4512,6447,20,0,827
+2026-09,São Marcos,aluguel,82,82,82,3,3,28
+2026-09,São Marcos,venda,3796,3000,4524,6,0,499
+2026-09,São Rafael,aluguel,32,32,32,1,0,120
+2026-09,São Rafael,venda,6283,4946,7466,11,0,292
+2026-09,São Tomé,venda,844,844,844,1,0,1141
+2026-09,Saúde,venda,1734,1734,1734,1,1,132
+2026-09,Sete de Abril,aluguel,42,42,42,1,0,169
+2026-09,Sete de Abril,venda,3658,3658,3658,3,0,214
+2026-09,Stella Maris,aluguel,49,40,56,11,5,404
+2026-09,Stella Maris,venda,7222,5266,9239,148,10,406
+2026-09,Stiep,aluguel,46,39,48,6,6,73
+2026-09,Stiep,venda,7755,6793,8763,67,15,403
+2026-09,Sussuarana,aluguel,26,26,26,2,0,293
+2026-09,Sussuarana,venda,5655,3900,6230,14,0,692
+2026-09,Tancredo Neves,aluguel,34,34,34,1,0,2564
+2026-09,Tancredo Neves,venda,3030,2760,3301,2,0,152
+2026-09,Tororó,aluguel,26,26,26,2,0,826
+2026-09,Tororó,venda,1865,1865,1865,2,0,2378
+2026-09,Trobogy,aluguel,,,,1,0,58
+2026-09,Trobogy,venda,7062,5270,8973,24,4,345
+2026-09,Uruguai,aluguel,84,84,84,2,0,253
+2026-09,Uruguai,venda,3288,3288,3288,2,0,313
+2026-09,Vale dos Lagos,venda,2720,2635,2806,2,0,142
+2026-09,Valéria,aluguel,8,8,8,2,1,1365
+2026-09,Valéria,venda,448,270,626,4,0,1417
+2026-09,Vila Canária,venda,5959,5453,6303,5,0,1218
+2026-09,Vila Laura,aluguel,40,38,43,7,1,507
+2026-09,Vila Laura,venda,5354,3640,8768,39,2,677
+2026-09,Vila Ruy Barbosa,venda,,,,1,0,1944
+2026-09,Vitória,aluguel,153,130,164,13,0,1882
+2026-09,Vitória,venda,19169,14301,23884,61,6,341
+2026-10,Acupe,venda,3018,3018,3018,2,0,59
+2026-10,Acupe de Brotas,aluguel,3748,1902,5595,5,0,797
+2026-10,Acupe de Brotas,venda,4088,3215,7750,18,1,579
+2026-10,Águas Claras,aluguel,23,23,23,1,0,16
+2026-10,Águas Claras,venda,2133,2133,2133,2,0,1214
+2026-10,Alphaville 2,venda,9802,9149,10312,5,1,716
+2026-10,ALPHAVILLE2,venda,6097,5914,6219,15,0,638
+2026-10,Alphaville I,aluguel,78,71,89,29,12,174
+2026-10,Alphaville I,venda,12014,10648,13705,200,26,335
+2026-10,Alphaville II,aluguel,43,41,44,5,0,252
+2026-10,Alphaville II,venda,8122,7066,8845,122,6,524
+2026-10,Alto do Peru,venda,1986,1986,2487,3,0,437
+2026-10,Amaralina,aluguel,49,36,61,5,1,534
+2026-10,Amaralina,venda,11974,5565,13003,17,2,336
+2026-10,Aquarius,aluguel,41,41,41,1,0,119
+2026-10,Aquarius,venda,12362,10076,13578,20,4,154
+2026-10,Areia Branca,venda,4092,3013,4891,11,1,714
+2026-10,Armação,aluguel,118,60,131,7,1,118
+2026-10,Armação,venda,9499,8092,13308,145,18,417
+2026-10,Arraial do Retiro,venda,2623,2623,2623,1,0,79
+2026-10,Av. A. C. Magalhães,venda,2820,2820,2820,4,0,266
+2026-10,Baixa de Quintas,aluguel,13,13,13,2,0,1099
+2026-10,Baixa de Quintas,venda,1828,1828,1828,1,0,1252
+2026-10,Barbalho,venda,4984,4984,4984,2,0,152
+2026-10,Barra,aluguel,159,108,207,251,4,2156
+2026-10,Barra,venda,17832,13036,20650,254,15,376
+2026-10,Barragem de Ipitanga,venda,393,393,393,1,0,1191
+2026-10,Barreiras,venda,,,,0,0,
+2026-10,Barris,aluguel,,,,2,0,27
+2026-10,Barris,venda,3847,3573,4121,4,0,673
+2026-10,Beiru/ Tancredo Neves,venda,,,,0,0,
+2026-10,Boa Vista De Brotas,aluguel,21,21,21,1,0,74
+2026-10,Boca do Rio,aluguel,34,33,34,3,0,461
+2026-10,Boca do Rio,venda,6878,5660,7583,9,0,949
+2026-10,Bonfim,aluguel,23,23,23,1,0,103
+2026-10,Bonfim,venda,3972,3381,4564,5,1,697
+2026-10,Brotas,aluguel,54,54,54,4,1,497
+2026-10,Brotas,venda,6385,4294,9206,51,5,404
+2026-10,Cabula,aluguel,46,36,61,5,1,595
+2026-10,Cabula,venda,6084,5025,6658,22,1,884
+2026-10,Cabula 6,venda,5192,5192,5192,1,0,2377
+2026-10,Cabula VI,aluguel,28,28,28,1,0,80
+2026-10,Cabula VI,venda,4056,4000,4111,2,0,86
+2026-10,caixa d´agua,aluguel,24,24,24,2,0,1054
+2026-10,Caixa D' Água,aluguel,17,17,17,1,1,33
+2026-10,Cajazeiras,venda,3948,3423,4545,5,0,1604
+2026-10,Cajazeiras IV,venda,,,,1,1,11
+2026-10,Cajazeiras VI,venda,2140,2140,2140,1,0,34
+2026-10,Cajazeiras VII,aluguel,69,69,69,1,0,55
+2026-10,Cajazeiras VIII,venda,3288,3288,3288,2,0,975
+2026-10,Cajazeiras X,aluguel,59,59,59,1,1,11
+2026-10,Cajazeiras XI,aluguel,42,42,42,1,0,120
+2026-10,Cajazeiras XI,venda,3191,3191,3191,5,4,57
+2026-10,Calçada,venda,1911,1887,1935,4,0,560
+2026-10,Caminho das Árvores,aluguel,76,57,98,49,14,331
+2026-10,Caminho das Árvores,venda,10989,8904,13118,408,44,369
+2026-10,Caminho de Areia,aluguel,48,40,49,4,1,87
+2026-10,Caminho de Areia,venda,3295,3295,3295,2,0,616
+2026-10,Campinas de Brotas,venda,9431,9431,9431,1,0,1086
+2026-10,Campo Grande,aluguel,170,167,185,8,0,3090
+2026-10,Campo Grande,venda,5250,4926,6349,12,0,402
+2026-10,Canabrava,venda,3657,3657,3657,1,0,520
+2026-10,Candeal,aluguel,30,28,32,3,1,130
+2026-10,Candeal,venda,6987,4810,8696,64,9,486
+2026-10,Canela,aluguel,69,69,69,1,0,24
+2026-10,Canela,venda,8224,4707,9510,38,5,425
+2026-10,Capelinha,venda,1204,1204,1204,1,0,1277
+2026-10,Cassange,venda,2742,2647,2838,4,0,326
+2026-10,Castelo Branco,venda,5283,4836,5641,10,0,881
+2026-10,Centro,aluguel,68,65,72,3,0,92
+2026-10,Centro,venda,3243,2327,3768,13,1,548
+2026-10,Centro Administrativo da Bahia,venda,,,,1,0,519
+2026-10,Centro Histórico,venda,5939,4738,6970,4,0,274
+2026-10,Chame-Chame,aluguel,56,56,56,2,0,1039
+2026-10,Chame-Chame,venda,5738,4142,8617,10,2,405
+2026-10,Cidade Jardim,venda,8585,7010,9611,44,8,235
+2026-10,Cidade Nova,venda,3104,2157,4052,3,0,572
+2026-10,Comércio,aluguel,33,27,39,4,2,737
+2026-10,Comércio,venda,12692,9827,17491,16,2,574
+2026-10,Corredor Da Vitória,venda,17646,13395,21335,4,0,89
+2026-10,Cosme de Farias,venda,4141,4141,4141,3,0,214
+2026-10,Costa Azul,aluguel,64,57,94,5,0,306
+2026-10,Costa Azul,venda,8167,5148,9953,89,4,492
+2026-10,Daniel Lisboa,venda,3824,2912,4736,6,0,1491
+2026-10,Dois de Julho,aluguel,49,46,53,4,1,739
+2026-10,Dois de Julho,venda,6990,3445,13693,22,2,676
+2026-10,Dom Avelar,aluguel,12,12,12,2,2,23
+2026-10,Dom Avelar,venda,4881,4794,4967,4,0,821
+2026-10,Doron,venda,3500,3481,5000,3,0,69
+2026-10,Endereço: Rua Rodolpho Coelho Cavalcante - Stiep,venda,3222,3222,3222,1,0,266
+2026-10,Engenho Velho de Brotas,aluguel,,,,0,0,
+2026-10,Engenho Velho de Brotas,venda,4275,4144,4700,9,0,842
+2026-10,Fazenda Grande 2,venda,4404,4214,4593,2,0,1848
+2026-10,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,153
+2026-10,Fazenda Grande do Retiro,venda,,,,1,0,259
+2026-10,Fazenda Grande I,venda,6000,6000,6000,3,0,1753
+2026-10,Fazenda Grande III,venda,2167,2167,2167,1,0,83
+2026-10,Fazenda Grande IV,venda,3182,3182,3182,1,0,353
+2026-10,Federação,aluguel,46,40,67,4,1,305
+2026-10,Federação,venda,8399,6010,9674,39,1,322
+2026-10,Garcia,venda,4986,4479,5598,11,1,516
+2026-10,Graça,aluguel,135,83,159,25,0,1443
+2026-10,Graça,venda,11885,5713,16755,154,19,378
+2026-10,Granjas Rurais Presidente Vargas,venda,4744,4744,4744,2,0,151
+2026-10,HORTO BELA VISTA,aluguel,29,29,29,2,1,144
+2026-10,HORTO BELA VISTA,venda,7841,7350,8331,28,1,928
+2026-10,Horto Florestal,aluguel,91,84,115,9,1,268
+2026-10,Horto Florestal,venda,14453,12399,16421,277,17,385
+2026-10,IAPI,aluguel,38,37,38,3,2,1497
+2026-10,IAPI,venda,3625,2813,4488,3,0,1525
+2026-10,Iguatemi,venda,7340,6843,7837,2,0,1766
+2026-10,Imbuí,aluguel,43,37,49,10,4,248
+2026-10,Imbuí,venda,7376,6500,8315,138,17,482
+2026-10,Itaigara,aluguel,52,42,110,11,1,334
+2026-10,Itaigara,venda,9840,7315,12038,135,15,393
+2026-10,Itapuã,aluguel,82,63,89,11,4,228
+2026-10,Itapuã,venda,7596,5697,10610,139,14,558
+2026-10,Jaguaribe,aluguel,73,73,73,3,2,102
+2026-10,Jaguaribe,venda,13363,11549,15205,192,18,407
+2026-10,Jardim Apipema,aluguel,52,38,73,10,0,519
+2026-10,Jardim Apipema,venda,7266,5288,9370,51,8,293
+2026-10,Jardim Armacao,aluguel,77,74,79,2,0,102
+2026-10,Jardim Armacao,venda,9705,8826,13221,18,2,278
+2026-10,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1457
+2026-10,Jardim das Margaridas,aluguel,37,37,37,2,0,598
+2026-10,Jardim das Margaridas,venda,4741,4357,5000,40,1,1210
+2026-10,Jardim Nova Esperança,venda,3531,3216,3657,4,0,1598
+2026-10,Jardim Placaford,aluguel,26,26,26,1,0,465
+2026-10,Jardim Placaford,venda,4224,3268,6168,13,1,273
+2026-10,Jardim Santo Inácio,venda,4000,4000,4000,1,0,259
+2026-10,Jardim Tropical,aluguel,40,39,41,1,1,63
+2026-10,Jardim Tropical,venda,4829,4394,5265,2,0,427
+2026-10,Jd Nova Esperanca,venda,3654,3654,3654,1,0,2360
+2026-10,Liberdade,aluguel,100,73,125,3,0,754
+2026-10,Liberdade,venda,2664,2481,2846,4,0,580
+2026-10,Lobato,aluguel,,,,1,0,2044
+2026-10,Lobato,venda,1129,1129,1129,1,0,495
+2026-10,Loteamento Aquarios,venda,8750,8750,8750,1,0,108
+2026-10,Luís Anselmo,venda,9845,9074,10275,12,2,78
+2026-10,Luiz Anselmo,venda,6623,5077,8263,4,0,1208
+2026-10,Macaúbas,venda,2273,2273,2273,2,0,345
+2026-10,Mares,aluguel,35,35,35,2,0,217
+2026-10,Mares,venda,1980,1980,1980,2,0,712
+2026-10,Mata Escura,venda,5975,5964,6000,5,0,522
+2026-10,Matatu,aluguel,26,26,26,4,1,339
+2026-10,Matatu,venda,4441,3692,5450,17,1,533
+2026-10,Monte Serrat,venda,,,,1,0,979
+2026-10,Morro do Gato ,aluguel,46,46,46,1,0,499
+2026-10,Morro do Gato ,venda,,,,1,0,2634
+2026-10,MUSSURUNGA,aluguel,30,25,35,2,0,329
+2026-10,MUSSURUNGA,venda,5401,5174,5564,5,0,250
+2026-10,Mussurunga I,aluguel,,,,2,0,1278
+2026-10,Mussurunga I,venda,3545,3398,3705,3,0,1975
+2026-10,Mussurunga II,venda,6472,6422,6860,9,0,241
+2026-10,Narandiba,venda,7331,5528,7500,7,1,498
+2026-10,Nazaré,aluguel,29,26,33,7,2,726
+2026-10,Nazaré,venda,2945,2852,3354,21,0,1068
+2026-10,Nova Brasília,venda,4338,4018,4561,8,0,1174
+2026-10,Nova Brasília de Itapuã,venda,2200,2200,2200,1,0,27
+2026-10,Novo Horizonte,venda,5400,5240,5769,7,1,832
+2026-10,Ondina,aluguel,190,160,225,219,2,2506
+2026-10,Ondina,venda,12436,8334,18374,192,11,342
+2026-10,Paralela,aluguel,60,52,67,12,5,366
+2026-10,Paralela,venda,10304,8430,11753,89,10,417
+2026-10,Paramana (Ilha dos Frades),venda,281,281,281,1,0,75
+2026-10,Paripe,aluguel,100,100,100,1,1,5
+2026-10,Paripe,venda,1686,1686,1686,1,0,205
+2026-10,Parque Bela Vista,aluguel,54,45,65,6,1,235
+2026-10,Parque Bela Vista,venda,6187,5012,7740,45,3,655
+2026-10,Patamares,aluguel,68,60,80,22,4,273
+2026-10,Patamares,venda,10848,9500,12234,434,43,290
+2026-10,Pau da Lima,aluguel,56,48,64,4,1,328
+2026-10,Pau da Lima,venda,,,,1,0,1248
+2026-10,Pau Miúdo,aluguel,,,,1,0,877
+2026-10,Pau Miúdo,venda,3369,3369,3369,2,0,540
+2026-10,Pedra do Sal,venda,,,,1,0,2028
+2026-10,Periperi,aluguel,40,40,40,1,0,16
+2026-10,Pernambués,venda,5304,4208,7581,20,1,904
+2026-10,Pero Vaz,aluguel,42,42,42,1,0,579
+2026-10,Piatã,aluguel,52,42,62,11,5,83
+2026-10,Piatã,venda,7320,5861,10059,269,42,427
+2026-10,Pirajá,aluguel,40,40,40,1,0,1915
+2026-10,Pirajá,venda,5143,4229,6233,7,0,1558
+2026-10,Pituaçu,aluguel,61,56,65,4,3,211
+2026-10,Pituaçu,venda,11545,8814,13194,148,18,376
+2026-10,Pituba,aluguel,43,33,62,55,14,542
+2026-10,Pituba,venda,8381,6312,10478,506,65,337
+2026-10,Plataforma,venda,9800,9800,9800,1,1,7
+2026-10,Politeama,aluguel,28,28,28,1,0,1808
+2026-10,Politeama,venda,4057,3822,4460,4,0,214
+2026-10,Porto Seco Pirajá,aluguel,18,16,20,4,0,611
+2026-10,Porto Seco Pirajá,venda,6675,6406,6825,5,0,656
+2026-10,Praia do Flamengo,aluguel,43,43,43,3,0,177
+2026-10,Praia do Flamengo,venda,7190,6326,8569,52,1,517
+2026-10,Praia Grande,venda,,,,0,0,
+2026-10,Resgate,venda,3131,3131,3131,2,0,1351
+2026-10,Retiro,venda,4750,4750,4750,1,0,1452
+2026-10,Ribeira,venda,2787,2190,3953,4,0,272
+2026-10,Rio Vermelho,aluguel,54,39,100,35,5,773
+2026-10,Rio Vermelho,venda,10074,6635,13886,213,18,398
+2026-10,Roma,aluguel,19,19,19,1,0,549
+2026-10,Roma,venda,2682,2682,2682,1,0,186
+2026-10,Saboeiro,venda,6402,5611,7071,7,1,749
+2026-10,Santa Cruz,aluguel,29,29,29,1,0,20
+2026-10,Santa Cruz,venda,4395,4131,4660,2,0,259
+2026-10,Santa Teresa,aluguel,59,59,59,1,0,79
+2026-10,Santa Teresa,venda,7058,5791,8247,15,0,630
+2026-10,Santo Antônio,aluguel,37,37,37,4,0,310
+2026-10,Santo Antônio,venda,6818,6818,6818,1,0,1424
+2026-10,São Caetano,venda,1344,1344,1344,3,0,577
+2026-10,São Cristóvão,aluguel,58,40,66,6,1,1313
+2026-10,São Cristóvão,venda,6513,5377,6909,17,1,842
+2026-10,São Marcos,aluguel,49,40,57,4,1,28
+2026-10,São Marcos,venda,4398,3627,4941,4,1,537
+2026-10,São Rafael,aluguel,32,32,32,1,0,150
+2026-10,São Rafael,venda,5403,4875,6851,8,0,353
+2026-10,São Tomé,venda,844,844,844,1,0,1171
+2026-10,Saúde,venda,1711,1711,1711,1,0,37
+2026-10,Sete de Abril,aluguel,42,42,42,1,0,198
+2026-10,Sete de Abril,venda,3658,3658,3658,3,0,244
+2026-10,Stella Maris,aluguel,44,39,51,11,1,372
+2026-10,Stella Maris,venda,6898,5004,8870,129,8,409
+2026-10,Stiep,aluguel,47,44,48,8,1,36
+2026-10,Stiep,venda,7754,6853,8729,67,8,363
+2026-10,Sussuarana,aluguel,29,29,29,1,0,150
+2026-10,Sussuarana,venda,6036,5641,6472,9,0,605
+2026-10,Tancredo Neves,aluguel,34,34,34,1,0,2594
+2026-10,Tancredo Neves,venda,,,,0,0,
+2026-10,Tororó,aluguel,26,26,26,2,0,856
+2026-10,Tororó,venda,1865,1865,1865,2,0,2408
+2026-10,Trobogy,aluguel,,,,1,0,88
+2026-10,Trobogy,venda,7806,6489,10542,18,2,423
+2026-10,Uruguai,aluguel,84,84,84,2,0,283
+2026-10,Uruguai,venda,1333,1333,1333,1,0,412
+2026-10,Vale dos Lagos,venda,2891,2891,2891,1,0,189
+2026-10,Valéria,aluguel,8,8,8,2,0,940
+2026-10,Valéria,venda,448,270,626,4,0,1447
+2026-10,Vila Canária,venda,5959,5453,6303,4,0,1488
+2026-10,Vila Laura,aluguel,41,39,44,7,0,500
+2026-10,Vila Laura,venda,7193,4115,8825,32,1,710
+2026-10,Vitória,aluguel,154,140,166,12,0,2033
+2026-10,Vitória,venda,19328,14540,23998,57,4,346
+2026-11,Acupe,venda,2966,2966,2966,2,0,90
+2026-11,Acupe de Brotas,aluguel,3748,1902,5595,5,0,828
+2026-11,Acupe de Brotas,venda,4473,3146,7752,18,1,595
+2026-11,Águas Claras,aluguel,23,23,23,1,0,40
+2026-11,Águas Claras,venda,2133,2133,2133,2,0,1245
+2026-11,Alphaville 2,venda,9723,9100,10305,5,0,709
+2026-11,ALPHAVILLE2,venda,6097,5914,6219,15,0,669
+2026-11,Alphaville I,aluguel,75,70,79,28,4,156
+2026-11,Alphaville I,venda,11913,10689,13766,188,25,336
+2026-11,Alphaville II,aluguel,40,38,42,4,0,277
+2026-11,Alphaville II,venda,8100,7100,8951,118,4,537
+2026-11,Alto do Peru,venda,1986,1986,2487,3,0,468
+2026-11,Amaralina,aluguel,46,35,60,5,1,544
+2026-11,Amaralina,venda,12246,5544,13650,17,1,355
+2026-11,Aquarius,aluguel,41,41,41,1,0,141
+2026-11,Aquarius,venda,12139,9799,13629,22,5,161
+2026-11,Areia Branca,venda,4350,3189,4941,12,0,705
+2026-11,Armação,aluguel,92,67,124,6,2,153
+2026-11,Armação,venda,9548,8063,14051,133,16,430
+2026-11,Arraial do Retiro,venda,2623,2623,2623,1,0,110
+2026-11,Av. A. C. Magalhães,venda,2820,2820,2820,4,0,297
+2026-11,Baixa de Quintas,aluguel,13,13,13,2,0,1130
+2026-11,Baixa de Quintas,venda,1828,1828,1828,1,1,5
+2026-11,Barbalho,venda,4984,4984,4984,2,0,183
+2026-11,Barra,aluguel,163,110,204,254,4,2156
+2026-11,Barra,venda,17710,13168,20816,248,21,388
+2026-11,Barragem de Ipitanga,venda,393,393,393,1,0,1222
+2026-11,Barris,aluguel,,,,1,0,62
+2026-11,Barris,venda,3847,3573,4121,3,0,922
+2026-11,Boa Vista De Brotas,aluguel,21,21,21,1,0,105
+2026-11,Boca do Rio,aluguel,35,35,35,3,1,423
+2026-11,Boca do Rio,venda,7383,6872,7960,8,2,1027
+2026-11,Bonfim,aluguel,23,23,23,1,0,123
+2026-11,Bonfim,venda,3967,3386,4549,5,0,717
+2026-11,Brotas,aluguel,51,51,51,5,0,471
+2026-11,Brotas,venda,6310,4365,8518,48,2,421
+2026-11,Cabula,aluguel,47,42,59,4,1,756
+2026-11,Cabula,venda,5927,5079,6474,19,5,851
+2026-11,Cabula 6,venda,5192,5192,5192,1,0,2408
+2026-11,Cabula VI,aluguel,28,28,28,1,0,111
+2026-11,Cabula VI,venda,4167,4167,4167,2,0,85
+2026-11,caixa d´agua,aluguel,24,24,24,2,0,1085
+2026-11,Caixa D' Água,aluguel,17,17,17,1,0,60
+2026-11,Cajazeiras,venda,3948,3423,4545,5,0,1635
+2026-11,Cajazeiras IV,aluguel,68,68,68,1,1,1
+2026-11,Cajazeiras IV,venda,,,,1,0,31
+2026-11,Cajazeiras VI,venda,2140,2140,2140,1,0,65
+2026-11,Cajazeiras VII,aluguel,69,69,69,1,0,86
+2026-11,Cajazeiras VIII,venda,3288,3288,3288,2,0,1006
+2026-11,Cajazeiras X,aluguel,65,63,67,1,1,20
+2026-11,Cajazeiras X,venda,,,,1,1,10
+2026-11,Cajazeiras XI,aluguel,42,42,42,1,0,151
+2026-11,Cajazeiras XI,venda,3191,3191,3191,4,0,102
+2026-11,Calçada,venda,1911,1887,1935,4,0,591
+2026-11,Caminho das Árvores,aluguel,79,58,100,52,12,316
+2026-11,Caminho das Árvores,venda,11064,8940,13116,401,48,361
+2026-11,Caminho de Areia,aluguel,47,40,49,4,0,116
+2026-11,Caminho de Areia,venda,3180,3116,3244,2,1,553
+2026-11,Campinas de Brotas,venda,9431,9431,9431,1,0,1117
+2026-11,Campinas de Pirajá,venda,2500,2500,2500,1,2,7
+2026-11,Campo Grande,aluguel,170,167,185,8,0,3121
+2026-11,Campo Grande,venda,5250,4931,6434,10,0,444
+2026-11,Canabrava,venda,3657,3657,3657,1,0,537
+2026-11,Candeal,aluguel,33,32,34,3,1,137
+2026-11,Candeal,venda,6831,4636,8591,60,2,468
+2026-11,Canela,aluguel,69,69,69,1,0,55
+2026-11,Canela,venda,8266,4788,10645,34,1,428
+2026-11,Capelinha,venda,1204,1204,1204,1,0,1308
+2026-11,Cassange,venda,2298,2241,2356,4,1,385
+2026-11,Castelo Branco,venda,5283,4836,5641,10,0,912
+2026-11,Centro,aluguel,78,74,82,3,0,139
+2026-11,Centro,venda,3457,2422,4940,14,1,557
+2026-11,Centro Administrativo da Bahia,venda,,,,1,0,550
+2026-11,Centro Histórico,venda,5918,4733,6937,4,0,313
+2026-11,Chame-Chame,aluguel,56,56,56,2,0,1070
+2026-11,Chame-Chame,venda,6415,4106,11195,11,2,297
+2026-11,Cidade Jardim,venda,8540,6991,9635,45,4,240
+2026-11,Cidade Nova,aluguel,28,28,28,1,1,1
+2026-11,Cidade Nova,venda,3104,2157,4052,3,0,603
+2026-11,Comércio,aluguel,31,27,35,5,0,516
+2026-11,Comércio,venda,11932,9303,16144,17,0,562
+2026-11,Corredor Da Vitória,venda,17620,13354,21335,4,0,120
+2026-11,Cosme de Farias,venda,4141,4141,4141,3,0,245
+2026-11,Costa Azul,aluguel,59,55,69,4,0,350
+2026-11,Costa Azul,venda,8616,5765,10629,80,8,497
+2026-11,Daniel Lisboa,venda,3824,2912,4736,6,0,1569
+2026-11,Dois de Julho,aluguel,66,58,74,4,3,734
+2026-11,Dois de Julho,venda,7607,3486,13897,22,0,685
+2026-11,Dom Avelar,aluguel,11,11,11,3,1,22
+2026-11,Dom Avelar,venda,5328,5214,5442,3,0,991
+2026-11,Doron,venda,3500,3481,5000,3,0,100
+2026-11,Endereço: Rua Rodolpho Coelho Cavalcante - Stiep,venda,3222,3222,3222,1,0,297
+2026-11,Engenho Velho de Brotas,venda,4275,4144,4700,9,0,873
+2026-11,Fazenda Grande 2,venda,4404,4214,4593,2,0,1879
+2026-11,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,184
+2026-11,Fazenda Grande do Retiro,venda,,,,1,0,290
+2026-11,Fazenda Grande I,venda,6000,6000,6000,2,0,1575
+2026-11,Fazenda Grande III,venda,2167,2167,2167,1,0,114
+2026-11,Fazenda Grande IV,venda,3182,3182,3182,1,0,384
+2026-11,Federação,aluguel,48,43,63,4,1,295
+2026-11,Federação,venda,8264,5785,9478,43,5,311
+2026-11,Garcia,venda,5215,4663,5699,9,1,586
+2026-11,Graça,aluguel,129,78,158,27,4,1383
+2026-11,Graça,venda,12594,5787,16725,153,6,379
+2026-11,Granjas Rurais Presidente Vargas,venda,4744,4744,4744,2,0,182
+2026-11,HORTO BELA VISTA,aluguel,31,31,31,2,0,225
+2026-11,HORTO BELA VISTA,venda,7926,7480,8556,28,4,918
+2026-11,Horto Florestal,aluguel,86,76,101,9,2,243
+2026-11,Horto Florestal,venda,14564,12481,16604,275,24,385
+2026-11,IAPI,aluguel,40,39,41,4,2,950
+2026-11,IAPI,venda,4197,3124,5014,4,1,1259
+2026-11,Iguatemi,venda,7340,6843,7837,2,0,1797
+2026-11,Imbuí,aluguel,42,38,49,14,3,212
+2026-11,Imbuí,venda,7463,6451,8420,121,10,532
+2026-11,Itaigara,aluguel,55,43,100,12,1,331
+2026-11,Itaigara,venda,9455,7355,11913,118,12,376
+2026-11,Itapuã,aluguel,80,69,86,8,0,201
+2026-11,Itapuã,venda,8108,5603,10754,135,9,567
+2026-11,Jaguaribe,aluguel,111,111,111,1,4,157
+2026-11,Jaguaribe,venda,13239,11445,15287,200,28,403
+2026-11,Jardim Apipema,aluguel,54,35,74,10,0,570
+2026-11,Jardim Apipema,venda,7210,5121,9141,51,4,301
+2026-11,Jardim Armacao,aluguel,77,74,79,2,0,133
+2026-11,Jardim Armacao,venda,9705,8841,14849,17,3,303
+2026-11,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1488
+2026-11,Jardim das Margaridas,aluguel,37,37,37,2,0,629
+2026-11,Jardim das Margaridas,venda,4812,4430,5000,41,1,1212
+2026-11,Jardim Nova Esperança,venda,3531,3216,3657,4,0,1629
+2026-11,Jardim Placaford,aluguel,26,26,26,1,0,486
+2026-11,Jardim Placaford,venda,4022,3276,6004,13,0,272
+2026-11,Jardim Santo Inácio,venda,4000,4000,4000,1,0,290
+2026-11,Jardim Tropical,aluguel,44,40,47,2,0,70
+2026-11,Jardim Tropical,venda,4829,4394,5265,2,0,458
+2026-11,Jd Nova Esperanca,venda,3654,3654,3654,1,0,2391
+2026-11,Liberdade,aluguel,87,58,119,3,1,693
+2026-11,Liberdade,venda,2664,2481,2846,4,0,611
+2026-11,Lobato,aluguel,,,,1,0,2075
+2026-11,Lobato,venda,1129,1129,1129,1,0,526
+2026-11,Loteamento Aquarios,venda,8750,8750,8750,1,0,139
+2026-11,Luís Anselmo,venda,9761,9155,10896,7,0,97
+2026-11,Luiz Anselmo,venda,6748,5266,8049,4,1,1172
+2026-11,Macaúbas,venda,2273,2273,2273,2,0,376
+2026-11,Mares,aluguel,35,35,35,2,0,248
+2026-11,Mares,venda,1980,1980,1980,2,0,743
+2026-11,Mata Escura,venda,5975,5964,6000,5,0,553
+2026-11,Matatu,aluguel,26,26,26,4,0,353
+2026-11,Matatu,venda,4940,3811,5835,16,1,554
+2026-11,Monte Serrat,venda,,,,1,0,1010
+2026-11,Morro do Gato ,aluguel,46,46,46,1,0,530
+2026-11,Morro do Gato ,venda,,,,1,0,2665
+2026-11,MUSSURUNGA,aluguel,29,24,35,2,0,364
+2026-11,MUSSURUNGA,venda,5422,5287,5557,5,0,286
+2026-11,Mussurunga I,aluguel,,,,2,0,1309
+2026-11,Mussurunga I,venda,3545,3398,3705,3,0,2006
+2026-11,Mussurunga II,venda,6472,6422,6860,9,0,272
+2026-11,Narandiba,venda,7392,5586,7570,7,1,506
+2026-11,Nazaré,aluguel,25,23,28,8,0,409
+2026-11,Nazaré,venda,3123,2864,3474,22,3,993
+2026-11,Nova Brasília,venda,4338,4018,4561,8,0,1205
+2026-11,Nova Brasília de Itapuã,venda,2200,2200,2200,1,0,58
+2026-11,Nova Esperança,venda,4474,4474,4474,1,1,5
+2026-11,Novo Horizonte,venda,5400,5240,5769,6,0,706
+2026-11,Ondina,aluguel,191,161,229,222,3,2507
+2026-11,Ondina,venda,12424,8436,19185,181,3,371
+2026-11,Paralela,aluguel,63,56,69,12,4,326
+2026-11,Paralela,venda,10709,8682,12762,97,16,391
+2026-11,Paramana (Ilha dos Frades),venda,281,281,281,1,0,106
+2026-11,Paripe,aluguel,100,100,100,1,0,25
+2026-11,Paripe,venda,1686,1686,1686,1,0,236
+2026-11,Parque Bela Vista,aluguel,43,36,55,4,0,214
+2026-11,Parque Bela Vista,venda,6258,4974,7843,38,1,741
+2026-11,Patamares,aluguel,71,59,81,15,5,351
+2026-11,Patamares,venda,10869,9464,12291,413,41,280
+2026-11,Pau da Lima,aluguel,49,43,56,5,0,311
+2026-11,Pau da Lima,venda,,,,1,0,1279
+2026-11,Pau Miúdo,aluguel,,,,1,0,908
+2026-11,Pau Miúdo,venda,3369,3369,3369,2,0,571
+2026-11,Pedra do Sal,venda,,,,1,0,2059
+2026-11,Periperi,aluguel,40,40,40,1,0,47
+2026-11,Pernambués,venda,4977,4186,7216,20,1,932
+2026-11,Piatã,aluguel,51,43,74,12,8,77
+2026-11,Piatã,venda,7560,6033,10091,260,28,439
+2026-11,Pirajá,aluguel,40,40,40,1,0,1946
+2026-11,Pirajá,venda,5143,4229,6233,7,0,1589
+2026-11,Pituaçu,aluguel,64,62,68,7,3,112
+2026-11,Pituaçu,venda,11687,8799,13180,141,19,377
+2026-11,Pituba,aluguel,43,34,64,57,12,546
+2026-11,Pituba,venda,8460,6329,10548,492,60,335
+2026-11,Plataforma,venda,9800,9800,9800,1,0,29
+2026-11,Politeama,aluguel,28,28,28,1,0,1839
+2026-11,Politeama,venda,3902,3705,4177,4,2,215
+2026-11,Porto Seco Pirajá,aluguel,18,16,20,4,0,642
+2026-11,Porto Seco Pirajá,venda,6675,6406,6825,5,0,687
+2026-11,Praia do Flamengo,aluguel,43,43,43,3,0,210
+2026-11,Praia do Flamengo,venda,7132,6330,8327,52,11,525
+2026-11,Resgate,venda,3131,3131,3131,2,0,1382
+2026-11,Retiro,venda,4750,4750,4750,1,0,1483
+2026-11,Ribeira,venda,2787,2190,3953,4,0,303
+2026-11,Rio Vermelho,aluguel,48,39,100,35,1,786
+2026-11,Rio Vermelho,venda,10043,6702,14007,218,13,397
+2026-11,Roma,aluguel,21,21,21,2,1,333
+2026-11,Roma,venda,2685,2685,2685,1,0,217
+2026-11,Saboeiro,venda,6434,5651,7184,7,0,757
+2026-11,Santa Cruz,aluguel,29,29,29,1,0,51
+2026-11,Santa Cruz,venda,4395,4131,4660,2,0,290
+2026-11,Santa Teresa,aluguel,59,58,59,2,2,69
+2026-11,Santa Teresa,venda,7104,5761,8438,14,2,680
+2026-11,Santo Antônio,aluguel,33,33,33,3,0,328
+2026-11,Santo Antônio,venda,6818,6818,6818,1,0,1455
+2026-11,São Caetano,venda,1344,1344,1344,3,0,608
+2026-11,São Cristóvão,aluguel,53,42,62,5,0,1149
+2026-11,São Cristóvão,venda,6219,5275,6620,17,2,838
+2026-11,São Marcos,aluguel,54,47,60,3,0,60
+2026-11,São Marcos,venda,4414,3578,5005,4,0,613
+2026-11,São Rafael,aluguel,32,32,32,1,0,181
+2026-11,São Rafael,venda,5960,4676,6815,7,0,364
+2026-11,São Tomé,venda,844,844,844,1,0,1202
+2026-11,Saúde,venda,1711,1711,1711,1,0,68
+2026-11,Sete de Abril,venda,3658,3658,3658,3,0,275
+2026-11,Stella Maris,aluguel,45,43,48,8,0,502
+2026-11,Stella Maris,venda,6616,5049,8922,117,9,438
+2026-11,Stiep,aluguel,45,44,45,6,2,50
+2026-11,Stiep,venda,7578,6735,8623,62,7,378
+2026-11,Sussuarana,aluguel,29,29,29,1,0,181
+2026-11,Sussuarana,venda,5972,5379,6388,10,2,551
+2026-11,Tancredo Neves,aluguel,34,34,34,1,0,2625
+2026-11,Tororó,aluguel,27,27,27,1,0,1034
+2026-11,Tororó,venda,1865,1865,1865,2,0,2439
+2026-11,Trobogy,aluguel,,,,1,0,119
+2026-11,Trobogy,venda,7036,6104,9681,16,3,479
+2026-11,Uruguai,aluguel,84,84,84,2,0,314
+2026-11,Uruguai,venda,1247,1247,1247,1,0,444
+2026-11,Vale dos Lagos,venda,2891,2891,2891,1,0,220
+2026-11,Valéria,aluguel,8,8,8,1,0,1517
+2026-11,Valéria,venda,448,270,626,4,0,1478
+2026-11,Vila Canária,venda,5959,5453,6303,4,0,1577
+2026-11,Vila Laura,aluguel,38,36,42,6,0,601
+2026-11,Vila Laura,venda,6179,4098,8772,33,4,711
+2026-11,Vila Ruy Barbosa,venda,4190,4190,4190,1,1,9
+2026-11,Vitória,aluguel,154,142,166,12,1,2082
+2026-11,Vitória,venda,19147,14533,24217,53,2,371
+2026-12,Acupe,venda,2906,2906,2906,2,0,105
+2026-12,Acupe de Brotas,aluguel,55,55,55,4,0,954
+2026-12,Acupe de Brotas,venda,4667,3386,7734,19,0,581
+2026-12,Águas Claras,venda,2133,2133,2133,2,0,1260
+2026-12,Alphaville 2,venda,9723,9100,10305,5,0,724
+2026-12,ALPHAVILLE2,venda,6097,5914,6219,15,0,684
+2026-12,Alphaville I,aluguel,73,68,78,28,0,162
+2026-12,Alphaville I,venda,11997,10815,13767,185,0,328
+2026-12,Alphaville II,aluguel,34,34,34,2,0,192
+2026-12,Alphaville II,venda,7940,6952,8713,104,0,542
+2026-12,Alto do Peru,venda,1986,1986,2487,3,0,483
+2026-12,Amaralina,aluguel,36,30,59,6,0,479
+2026-12,Amaralina,venda,12241,5527,13783,17,0,362
+2026-12,Aquarius,venda,11637,9439,13552,23,0,164
+2026-12,Areia Branca,venda,4350,3189,4941,12,0,720
+2026-12,Armação,aluguel,82,46,123,7,1,150
+2026-12,Armação,venda,9518,8095,13570,137,1,425
+2026-12,Arraial do Retiro,venda,2623,2623,2623,1,0,125
+2026-12,Av. A. C. Magalhães,venda,2820,2820,2820,4,0,312
+2026-12,Baixa de Quintas,aluguel,13,13,13,2,0,1145
+2026-12,Baixa de Quintas,venda,1828,1828,1828,1,0,11
+2026-12,Barbalho,venda,4984,4984,4984,2,0,198
+2026-12,Barra,aluguel,164,111,208,252,0,2177
+2026-12,Barra,venda,17488,12937,20822,254,2,387
+2026-12,Barragem de Ipitanga,venda,393,393,393,1,0,1237
+2026-12,Barris,aluguel,,,,1,0,77
+2026-12,Barris,venda,3847,3573,4121,3,0,937
+2026-12,Boa Vista De Brotas,aluguel,21,21,21,1,0,120
+2026-12,Boca do Rio,aluguel,39,39,39,4,0,364
+2026-12,Boca do Rio,venda,7314,6921,7798,9,0,915
+2026-12,Bonfim,venda,3967,3386,4549,5,0,732
+2026-12,Brotas,aluguel,51,51,51,5,0,486
+2026-12,Brotas,venda,6423,4433,9416,47,1,428
+2026-12,Cabula,aluguel,70,70,70,3,0,880
+2026-12,Cabula,venda,5796,4958,6257,17,0,859
+2026-12,Cabula 6,venda,5192,5192,5192,1,0,2423
+2026-12,Cabula VI,aluguel,28,28,28,1,0,126
+2026-12,Cabula VI,venda,4167,4167,4167,1,0,68
+2026-12,caixa d´agua,aluguel,24,24,24,2,0,1100
+2026-12,Caixa D' Água,aluguel,17,17,17,1,0,83
+2026-12,Cajazeiras,venda,3948,3423,4545,5,0,1650
+2026-12,Cajazeiras IV,aluguel,68,68,68,1,0,3
+2026-12,Cajazeiras VI,venda,1980,1980,1980,1,0,80
+2026-12,Cajazeiras VII,aluguel,69,69,69,1,0,101
+2026-12,Cajazeiras VIII,venda,3288,3288,3288,2,0,1021
+2026-12,Cajazeiras X,aluguel,60,60,60,1,0,25
+2026-12,Cajazeiras X,venda,,,,1,0,20
+2026-12,Cajazeiras XI,aluguel,42,42,42,1,0,166
+2026-12,Cajazeiras XI,venda,3191,3191,3191,2,0,155
+2026-12,Calçada,venda,1911,1887,1935,4,0,606
+2026-12,Caminho das Árvores,aluguel,75,55,98,56,1,298
+2026-12,Caminho das Árvores,venda,11066,8872,13168,416,3,351
+2026-12,Caminho de Areia,aluguel,47,40,49,4,0,131
+2026-12,Caminho de Areia,venda,3030,2882,3178,3,0,446
+2026-12,Campinas de Brotas,venda,9431,9431,9431,1,0,1132
+2026-12,Campinas de Pirajá,venda,,,,1,0,14
+2026-12,Campo Grande,aluguel,170,167,185,8,0,3136
+2026-12,Campo Grande,venda,5189,4979,6399,11,1,419
+2026-12,Candeal,aluguel,35,32,37,3,0,125
+2026-12,Candeal,venda,7031,4833,8750,61,1,454
+2026-12,Canela,aluguel,69,69,69,1,0,70
+2026-12,Canela,venda,8359,4892,10971,32,0,447
+2026-12,Capelinha,venda,1204,1204,1204,1,0,1323
+2026-12,Cassange,venda,1323,1323,1323,4,0,356
+2026-12,Castelo Branco,venda,5283,4836,5641,10,0,927
+2026-12,Centro,aluguel,90,85,95,2,0,177
+2026-12,Centro,venda,3308,2256,3761,13,0,592
+2026-12,Centro Administrativo da Bahia,venda,,,,1,0,565
+2026-12,Centro Histórico,venda,5918,4733,6937,4,0,328
+2026-12,Chame-Chame,aluguel,56,56,56,2,0,1085
+2026-12,Chame-Chame,venda,5357,4118,11111,11,0,281
+2026-12,Cidade Jardim,venda,8745,6939,9606,46,0,242
+2026-12,Cidade Nova,aluguel,28,28,28,1,0,3
+2026-12,Cidade Nova,venda,3104,2157,4052,3,0,618
+2026-12,Comércio,aluguel,31,27,36,5,0,552
+2026-12,Comércio,venda,11932,9303,16144,17,0,577
+2026-12,Corredor Da Vitória,venda,17620,13354,21335,4,0,135
+2026-12,Cosme de Farias,venda,4141,4141,4141,3,0,260
+2026-12,Costa Azul,aluguel,53,51,54,5,1,297
+2026-12,Costa Azul,venda,8615,5805,10818,78,0,503
+2026-12,Daniel Lisboa,venda,3824,2912,4736,5,0,1824
+2026-12,Dois de Julho,aluguel,80,77,83,3,0,905
+2026-12,Dois de Julho,venda,7780,3538,14255,21,0,694
+2026-12,Dom Avelar,aluguel,,,,2,0,41
+2026-12,Dom Avelar,venda,5328,5214,5442,3,0,1006
+2026-12,Doron,venda,3500,3481,5000,3,0,115
+2026-12,Endereço: Rua Rodolpho Coelho Cavalcante - Stiep,venda,3222,3222,3222,1,0,312
+2026-12,Engenho Velho de Brotas,venda,4275,4144,4700,9,0,888
+2026-12,Fazenda Grande 2,venda,4404,4214,4593,2,0,1894
+2026-12,Fazenda Grande do Retiro,aluguel,100,100,100,1,0,199
+2026-12,Fazenda Grande do Retiro,venda,,,,1,0,305
+2026-12,Fazenda Grande I,venda,6000,6000,6000,2,0,1469
+2026-12,Fazenda Grande III,venda,2167,2167,2167,1,0,129
+2026-12,Fazenda Grande IV,venda,3182,3182,3182,1,0,399
+2026-12,Federação,aluguel,47,41,71,4,0,337
+2026-12,Federação,venda,8250,5516,9553,47,0,298
+2026-12,Garcia,venda,5442,4774,5881,10,0,551
+2026-12,Graça,aluguel,125,72,156,28,0,1331
+2026-12,Graça,venda,12508,5592,16727,152,0,392
+2026-12,Granjas Rurais Presidente Vargas,venda,4744,4744,4744,2,0,197
+2026-12,HORTO BELA VISTA,aluguel,34,34,34,1,0,312
+2026-12,HORTO BELA VISTA,venda,8045,7580,8673,30,0,880
+2026-12,Horto Florestal,aluguel,82,73,96,8,1,245
+2026-12,Horto Florestal,venda,14562,12517,16644,287,2,374
+2026-12,IAPI,aluguel,40,40,41,4,0,1033
+2026-12,IAPI,venda,4371,3219,5175,4,0,1184
+2026-12,Iguatemi,venda,7340,6843,7837,2,0,1812
+2026-12,Imbuí,aluguel,42,41,48,13,0,234
+2026-12,Imbuí,venda,7510,6515,8566,120,2,539
+2026-12,Itaigara,aluguel,55,43,99,12,0,349
+2026-12,Itaigara,venda,9012,7154,11764,121,0,369
+2026-12,Itapuã,aluguel,78,72,84,7,0,183
+2026-12,Itapuã,venda,8184,5502,10873,132,0,583
+2026-12,Jaguaribe,aluguel,112,111,113,4,0,52
+2026-12,Jaguaribe,venda,13044,11148,15256,209,0,395
+2026-12,Jardim Apipema,aluguel,56,32,75,9,0,609
+2026-12,Jardim Apipema,venda,7123,5002,8923,51,0,305
+2026-12,Jardim Armacao,aluguel,77,74,79,2,0,148
+2026-12,Jardim Armacao,venda,9705,8838,16340,18,0,293
+2026-12,Jardim Cajazeiras,venda,5347,4932,5588,5,0,1503
+2026-12,Jardim das Margaridas,aluguel,37,37,37,2,0,644
+2026-12,Jardim das Margaridas,venda,4815,4432,5000,41,0,1227
+2026-12,Jardim Nova Esperança,venda,3531,3216,3657,4,0,1644
+2026-12,Jardim Placaford,venda,3840,3281,6076,13,0,280
+2026-12,Jardim Santo Inácio,venda,4000,4000,4000,1,0,305
+2026-12,Jardim Tropical,aluguel,44,40,47,2,0,85
+2026-12,Jardim Tropical,venda,4829,4394,5265,2,0,473
+2026-12,Jd Nova Esperanca,venda,3654,3654,3654,1,0,2406
+2026-12,Liberdade,aluguel,73,42,113,4,0,604
+2026-12,Liberdade,venda,2664,2481,2846,4,0,626
+2026-12,Lobato,aluguel,,,,1,0,2090
+2026-12,Lobato,venda,1129,1129,1129,1,0,541
+2026-12,Loteamento Aquarios,venda,8750,8750,8750,1,0,154
+2026-12,Luís Anselmo,venda,10163,9219,10951,6,0,112
+2026-12,Luiz Anselmo,venda,7091,5786,7461,5,0,1005
+2026-12,Macaúbas,venda,2273,2273,2273,2,0,391
+2026-12,Mares,aluguel,35,35,35,2,0,263
+2026-12,Mares,venda,1980,1980,1980,2,0,758
+2026-12,Mata Escura,venda,5975,5964,6000,5,0,568
+2026-12,Matatu,aluguel,26,26,26,4,0,368
+2026-12,Matatu,venda,5237,3848,6017,15,0,591
+2026-12,Monte Serrat,venda,,,,1,0,1025
+2026-12,Morro do Gato ,aluguel,46,46,46,1,0,545
+2026-12,Morro do Gato ,venda,,,,1,0,2680
+2026-12,MUSSURUNGA,aluguel,29,24,35,2,0,381
+2026-12,MUSSURUNGA,venda,5422,5287,5557,5,0,301
+2026-12,Mussurunga I,aluguel,,,,2,0,1324
+2026-12,Mussurunga I,venda,3545,3398,3705,3,0,2021
+2026-12,Mussurunga II,venda,6472,6422,6860,9,0,287
+2026-12,Narandiba,venda,7438,5715,7763,8,0,472
+2026-12,Nazaré,aluguel,25,23,28,7,0,426
+2026-12,Nazaré,venda,3258,2880,3515,23,0,907
+2026-12,Nova Brasília,venda,4338,4018,4561,8,0,1220
+2026-12,Nova Brasília de Itapuã,venda,2200,2200,2200,1,0,73
+2026-12,Nova Esperança,venda,4474,4474,4474,1,0,11
+2026-12,Novo Horizonte,venda,5400,5240,5769,6,0,658
+2026-12,Ondina,aluguel,192,162,230,221,0,2530
+2026-12,Ondina,venda,12277,8222,19525,175,0,393
+2026-12,Paralela,aluguel,62,53,67,12,0,338
+2026-12,Paralela,venda,10771,8713,12992,96,0,403
+2026-12,Paramana (Ilha dos Frades),venda,281,281,281,1,0,121
+2026-12,Paripe,aluguel,100,100,100,1,0,40
+2026-12,Paripe,venda,1686,1686,1686,1,0,251
+2026-12,Parque Bela Vista,aluguel,43,36,55,4,0,229
+2026-12,Parque Bela Vista,venda,5990,4830,7682,35,0,795
+2026-12,Patamares,aluguel,73,61,80,16,0,344
+2026-12,Patamares,venda,10961,9481,12444,411,1,279
+2026-12,Pau da Lima,aluguel,49,43,56,5,0,326
+2026-12,Pau da Lima,venda,,,,1,0,1294
+2026-12,Pau Miúdo,aluguel,,,,1,0,923
+2026-12,Pau Miúdo,venda,3369,3369,3369,2,0,586
+2026-12,Pedra do Sal,venda,,,,1,0,2074
+2026-12,Periperi,aluguel,40,40,40,1,0,62
+2026-12,Pernambués,venda,4953,4433,6999,18,0,1055
+2026-12,Piatã,aluguel,46,40,93,14,2,70
+2026-12,Piatã,venda,7528,6037,10084,255,1,448
+2026-12,Pirajá,aluguel,40,40,40,1,0,1961
+2026-12,Pirajá,venda,5143,4229,6233,7,0,1604
+2026-12,Pituaçu,aluguel,64,63,68,7,0,115
+2026-12,Pituaçu,venda,11593,8738,13179,145,0,360
+2026-12,Pituba,aluguel,42,33,62,59,0,541
+2026-12,Pituba,venda,8449,6335,10602,495,1,329
+2026-12,Plataforma,venda,9800,9800,9800,1,0,44
+2026-12,Politeama,aluguel,28,28,28,1,0,1854
+2026-12,Politeama,venda,3908,3563,4206,5,0,169
+2026-12,Porto Seco Pirajá,aluguel,18,16,20,4,0,657
+2026-12,Porto Seco Pirajá,venda,6675,6406,6825,5,0,702
+2026-12,Praia do Flamengo,aluguel,43,43,43,3,0,225
+2026-12,Praia do Flamengo,venda,7130,6341,8400,59,0,472
+2026-12,Resgate,venda,3131,3131,3131,2,0,1397
+2026-12,Retiro,venda,4750,4750,4750,1,0,1498
+2026-12,Ribeira,venda,2787,2190,3953,4,0,318
+2026-12,Rio Vermelho,aluguel,47,38,102,34,0,817
+2026-12,Rio Vermelho,venda,10030,6724,14025,222,0,402
+2026-12,Roma,aluguel,21,21,21,2,0,310
+2026-12,Roma,venda,2670,2670,2670,1,0,232
+2026-12,Saboeiro,venda,6434,5651,7184,7,0,772
+2026-12,Santa Cruz,aluguel,29,29,29,1,0,66
+2026-12,Santa Cruz,venda,4395,4131,4660,2,0,305
+2026-12,Santa Teresa,aluguel,55,54,57,3,0,50
+2026-12,Santa Teresa,venda,6695,5587,8367,14,0,707
+2026-12,Santo Antônio,aluguel,32,32,32,3,0,342
+2026-12,Santo Antônio,venda,6818,6818,6818,1,0,1470
+2026-12,São Caetano,venda,1344,1344,1344,3,0,623
+2026-12,São Cristóvão,aluguel,55,44,66,4,0,1232
+2026-12,São Cristóvão,venda,6229,5295,6556,17,0,833
+2026-12,São Marcos,aluguel,59,59,59,2,0,80
+2026-12,São Marcos,venda,4449,3474,5137,3,0,723
+2026-12,São Rafael,aluguel,32,32,32,1,0,196
+2026-12,São Rafael,venda,6022,4654,6811,7,0,377
+2026-12,São Tomé,venda,844,844,844,1,0,1217
+2026-12,Saúde,venda,1711,1711,1711,1,0,83
+2026-12,Sete de Abril,venda,3658,3658,3658,3,0,290
+2026-12,Stella Maris,aluguel,47,44,49,7,0,572
+2026-12,Stella Maris,venda,6624,5129,9125,113,0,446
+2026-12,Stiep,aluguel,47,47,47,5,0,56
+2026-12,Stiep,venda,7559,6751,8577,63,1,360
+2026-12,Sussuarana,aluguel,29,29,29,1,0,196
+2026-12,Sussuarana,venda,5948,5379,6358,11,0,537
+2026-12,Tancredo Neves,aluguel,34,34,34,1,0,2640
+2026-12,Tororó,aluguel,28,28,28,1,0,1079
+2026-12,Tororó,venda,1865,1865,1865,2,0,2454
+2026-12,Trobogy,aluguel,,,,1,0,134
+2026-12,Trobogy,venda,7436,5991,9335,17,0,468
+2026-12,Uruguai,aluguel,84,84,84,2,0,329
+2026-12,Uruguai,venda,1166,1166,1166,1,0,459
+2026-12,Vale dos Lagos,venda,2891,2891,2891,1,0,235
+2026-12,Valéria,aluguel,8,8,8,1,0,1896
+2026-12,Valéria,venda,448,270,626,4,0,1493
+2026-12,Vila Canária,venda,5959,5453,6303,4,0,1592
+2026-12,Vila Laura,aluguel,38,36,42,6,0,616
+2026-12,Vila Laura,venda,6417,4174,8773,33,0,718
+2026-12,Vila Ruy Barbosa,venda,4000,4000,4000,1,0,18
+2026-12,Vitória,aluguel,153,130,164,13,0,1946
+2026-12,Vitória,venda,19146,14621,24259,52,0,378
